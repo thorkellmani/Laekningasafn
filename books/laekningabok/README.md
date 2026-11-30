@@ -16,7 +16,6 @@
 | `source/` | The original PDF, separate from transcription and commentary |
 | `transcription/` | Editable front matter, chapters I–X, indexes, plant register, recipes, errata and closing pages |
 | `reference/` | This book's differences from the shared character glossary and detailed user rulings |
-| `archive/` | Earlier chunks, page ledger, review reports, source crops and assembly scripts in `review.zip`; pre-migration README |
 
 The [transcription guide](transcription/README.md) explains which files to edit and how to preserve source numbering. The full [book-specific reading decisions](reference/glossary-differences.md) take precedence over applying Grasnytjar's typeface conventions by analogy.
 
@@ -24,7 +23,7 @@ The [transcription guide](transcription/README.md) explains which files to edit 
 
 The prior review records report transcription of all 261 pages followed by an independent word-by-word comparison with the scan. The user resolved outstanding readings on **2026-11-17 and 2026-11-18**. A 12-page sample audit on 2026-11-18 found two residual errors in approximately 3,300 words, both subsequently corrected. Further errors are corrected when found; this sample is not a guarantee about the rest of the book.
 
-The current chapter files were split from the reviewed complete transcription during migration. Their exact concatenation reproduces that text, apart from updated navigational links. The [review ZIP](archive/review.zip) preserves earlier working chunks; they are not the current editable text.
+The current chapter files were split from the reviewed complete transcription during migration. Their exact concatenation reproduces that text, apart from updated navigational links. Earlier working chunks and reports are recoverable from Git history. Current editable chapters and the detailed reading decisions in `reference/` are maintained here.
 
 ## Source integrity and license
 

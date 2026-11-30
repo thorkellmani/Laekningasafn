@@ -17,7 +17,6 @@ books/
     source/          Original PDF scan
     transcription/   Editable text parts and assembled complete.md
     reference/       Character glossary, source crops and Latin cross-references
-    archive/         Earlier review records and their provenance
     book.json        Edition, source URL, checksums and text assembly order
   laekningabok/
     source/          Original PDF scan
@@ -25,14 +24,13 @@ books/
       chapters/      The ten chapters, I–X
       back-matter/   Index, plant register, recipes, errata and closing pages
     reference/       Book-specific reading conventions
-    archive/         Earlier review records and their provenance
     book.json
 tools/              Text assembly and source-verification scripts
 ```
 
 Each book has its own structure. *Grasnytjar* is organized by plant entries rather than numbered chapters; its body, front matter, afterword and registers remain separate editable parts. *Lækningabók* is split into its ten original chapters and back matter.
 
-Edit the parts listed in each `book.json`. `transcription/complete.md` is a generated reading copy, assembled in order without changing or inserting text. The parts are the editing source of truth; archived review files are history.
+Edit the parts listed in each `book.json`. `transcription/complete.md` is a generated reading copy, assembled in order without changing or inserting text. The parts are the editing source of truth. Earlier working records are recoverable from Git history.
 
 ## PDFs and Git LFS
 
@@ -60,7 +58,7 @@ Python 3.9 or newer is sufficient; the maintenance scripts have no third-party d
 ```sh
 python3 tools/build_transcriptions.py          # rebuild complete reading copies
 python3 tools/build_transcriptions.py --check  # detect stale assembled copies
-python3 tools/verify_sources.py               # check downloaded PDF/archive hashes
+python3 tools/verify_sources.py               # check downloaded source binary hashes
 python3 tools/verify_sources.py --require-lfs # require all source binaries locally
 ```
 
@@ -72,7 +70,7 @@ Game-specific ailments, symptom mappings, patient manifestations and animation d
 
 The digitized editions come from **Bækur.is**, the digital book collection of the National and University Library of Iceland. Thank you to the library for providing access to the scans. Source links are retained above and in each book guide so readers can verify the transcription against the edition used.
 
-The texts and review material were migrated from the transcription work in St Vincent's Snow Patrol. Existing glossaries, review archives, cross-references and source crops are retained. Only navigational links were adjusted for this repository's layout; the historical wording was not modernized.
+The texts and review material were migrated from the transcription work in St Vincent's Snow Patrol. Current glossaries, cross-references and the source crops supporting them are retained. Obsolete working archives were removed from the current tree and remain recoverable through Git history. Only navigational links were adjusted for this repository's layout; the historical wording was not modernized.
 
 ## License
 

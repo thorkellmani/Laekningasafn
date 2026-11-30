@@ -55,7 +55,7 @@ Key decisions include:
 - Errata are transcribed as their own text. Do not silently apply them to the body. Literal body and erratum can disagree.
 - Letterspacing is not a semantic annotation. An ingredient set solid stays plain; a spaced name in a footnote is bold.
 - Index and recipe spellings, repeated-page dashes and apothecary signs require the specific rulings above. Modern medical or botanical expectations are not transcription evidence.
-- Earlier chunks and reports in [review.zip](../archive/review.zip) predate corrections. Current editable chapters, not archived chunks, are authoritative.
+- Earlier chunks and review reports predate corrections and are recoverable through Git history. The current editable chapters are authoritative.
 - Recorded complete coverage and the 12-page audit are review history, not proof of zero residual errors.
 
 ## Corrections and verification

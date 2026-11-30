@@ -16,15 +16,14 @@
 | `source/` | Original PDF, separate from all text and commentary |
 | `transcription/` | Front matter, plant entries, afterword, registers and end matter; assembled complete text |
 | `reference/` | Character glossary, source-image comparisons and Latin cross-reference table |
-| `archive/` | Earlier review ledger, review log and crops in `review.zip`; pre-migration README |
 
-The transcription guide is the starting point for editing. The [character glossary](reference/character-glossary.md) carries the detailed source comparisons and reading decisions, including decisions that supersede earlier readings. Neither archived records nor modern plant names override the scan.
+The transcription guide is the starting point for editing. The [character glossary](reference/character-glossary.md) carries the detailed source comparisons and reading decisions, including decisions that supersede earlier readings. Modern plant names do not override the scan.
 
 ## Review history
 
 The prior review records report a second visual review, a full rereview of all 305 scan pages, a dedicated glossary-image audit, and reconciliation of all 306 Latin-register rows. A further pass completed on **2026-11-16** recorded 24 local source-text corrections and no unresolved readings from that pass. This is review provenance, not a guarantee that the text contains no errors. Provisional interpretations remain labeled in the glossary.
 
-Original review files remain in [archive/review.zip](archive/review.zip). Their internal paths describe the earlier workspace. The [previous README](archive/previous-README.md) is preserved as historical documentation, with its old paths explicitly marked.
+Earlier working logs and review crops were removed from the current tree. The relevant reading decisions and supporting images remain in `reference/`; the old records are recoverable from Git history.
 
 ## Source integrity and license
 

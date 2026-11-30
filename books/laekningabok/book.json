@@ -32,10 +32,6 @@
     "assembled": "complete.md",
     "note": "Edit the listed parts; complete.md is assembled by tools/build_transcriptions.py without inserted separators."
   },
-  "review_archive": {
-    "path": "archive/review.zip",
-    "sha256": "5331e8029d2e7a707ef412326221031dc3d1495fa7e95f2b9e1da17ba242449b"
-  },
   "migration": {
     "from_repository": "https://github.com/thorkellmani/st-vincents-snow-patrol",
     "original_directory": "resources/laekningabok",

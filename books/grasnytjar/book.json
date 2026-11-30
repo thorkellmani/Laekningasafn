@@ -21,10 +21,6 @@
     "assembled": "complete.md",
     "note": "Edit the listed parts; complete.md is assembled by tools/build_transcriptions.py without inserted separators."
   },
-  "review_archive": {
-    "path": "archive/review.zip",
-    "sha256": "c8b7986fc38c7faa7d25cd7166626553acecdb2c0b9842023d9aeb3a68f889d5"
-  },
   "migration": {
     "from_repository": "https://github.com/thorkellmani/st-vincents-snow-patrol",
     "original_directory": "resources/grasnytjar",

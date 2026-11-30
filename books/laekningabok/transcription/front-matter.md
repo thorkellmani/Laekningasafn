@@ -1,6 +1,6 @@
 # Lækningabók fyrir almúga (1834) — historical transcription
 
-All 261 scan pages transcribed and independently reviewed against the [scan](../source/Laekningabok_fyrir.pdf); every unresolved reading was ruled on by the user. Rulings and book-specific reading conventions are in [glossary-differences.md](../reference/glossary-differences.md); letter forms are in the [Grasnytjar character glossary](../../grasnytjar/reference/character-glossary.md). Review records are in [archive/review.zip](../archive/review.zip).
+All 261 scan pages transcribed and independently reviewed against the [scan](../source/Laekningabok_fyrir.pdf); every unresolved reading was ruled on by the user. Rulings and book-specific reading conventions are in [glossary-differences.md](../reference/glossary-differences.md); letter forms are in the [Grasnytjar character glossary](../../grasnytjar/reference/character-glossary.md).
 
 Printed page numbers come first; PDF numbers identify physical scan order, including misnumbered pages. Page boundaries and split-word continuations are preserved. Long s is rendered as s; bold records letterspacing; single emphasis records roman type; `>` lines are footnotes (`> [framh.]` continues a footnote from the previous page). Catchwords, ornaments and sheet signatures are omitted. Editorial notes by the transcribers (running heads, `[…]` notes, descriptions of blank and binding pages) are in English.
 

@@ -402,4 +402,4 @@ The glossary records current reading guidance. Unverified case/typeface forms ar
 
 ### User-confirmed f in ørfar: printed93 (PDF108)
 
-The user resolves **ørfar blódslát qvenna**, correcting `ørsar`. Compare the actual [source crop](glossary-images/printed-093-orsar.png), including f in `hefir`, `fyri` and `yfir`. Modern **örvar** (incites, quickens) explains the verb; retain historical **ørfar**. Check other occurrences individually, without a global replacement. The current pass records the decision in [current-review.md](../archive/review.zip).
+The user resolves **ørfar blódslát qvenna**, correcting `ørsar`. Compare the actual [source crop](glossary-images/printed-093-orsar.png), including f in `hefir`, `fyri` and `yfir`. Modern **örvar** (incites, quickens) explains the verb; retain historical **ørfar**. Check other occurrences individually, without a global replacement.

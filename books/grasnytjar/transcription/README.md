@@ -36,7 +36,7 @@ In particular, preserve the established **B/V heading distinction**, **Yfiar/Ýf
 - The Latin register includes printed spelling differences and wrong cross-references. The cross-reference CSV explains probable intended links without changing historical text. Blank `idem` references inherit an earlier number for analysis only.
 - The 69 differences originally found in the Latin-register comparison included both transcription errors and genuine source differences. Do not treat the whole difference list as corrections to apply.
 - Provisional lexical interpretations and unverified letter forms remain explicitly provisional in the glossary. Do not convert a possible meaning into a verified transcription decision.
-- Earlier editorial text may mention retired review filenames. The original records are now inside [review.zip](../archive/review.zip), with their original paths retained.
+- Earlier editorial text may mention retired review filenames. These describe historical working records, now recoverable through Git history; use the current glossary and source images for active reading decisions.
 - A completed review does not prove every word correct. The recorded 2026-11-16 full pass is provenance, not a substitute for checking a disputed reading against the scan.
 
 ## Correction workflow
