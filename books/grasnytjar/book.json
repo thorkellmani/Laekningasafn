@@ -1,0 +1,34 @@
+{
+  "title": "Grasnytjar",
+  "author": "Björn Halldórsson",
+  "edition_year": 1783,
+  "language": "is",
+  "digitization_provider": "Bækur.is",
+  "source": {
+    "url": "https://baekur.is/bok/5a8eb85a-396f-4a31-90c0-0ba113c2c581",
+    "pdf": "source/Grasnytjar.pdf",
+    "pdf_pages": 305,
+    "sha256": "a608475acdfa4a8cb8406826e0b1cd0d3a18797c6fb7696f530791f5d4faa437"
+  },
+  "transcription": {
+    "parts": [
+      "front-matter.md",
+      "plant-entries.md",
+      "eftirmali.md",
+      "indexes.md",
+      "end-matter.md"
+    ],
+    "assembled": "complete.md",
+    "note": "Edit the listed parts; complete.md is assembled by tools/build_transcriptions.py without inserted separators."
+  },
+  "review_archive": {
+    "path": "archive/review.zip",
+    "sha256": "c8b7986fc38c7faa7d25cd7166626553acecdb2c0b9842023d9aeb3a68f889d5"
+  },
+  "migration": {
+    "from_repository": "https://github.com/thorkellmani/st-vincents-snow-patrol",
+    "original_directory": "resources/grasnytjar",
+    "original_transcription_sha256": "0571154ea2c5112a12886eb653492ffc70b3a09548446a8b100b27667935a7c7",
+    "text_changes": "Relative Markdown links updated for the new layout; historical wording and page order preserved."
+  }
+}

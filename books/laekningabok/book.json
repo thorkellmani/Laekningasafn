@@ -1,0 +1,45 @@
+{
+  "title": "Lækningabók fyrir almúga",
+  "author": "Jón Pétursson",
+  "edition_year": 1834,
+  "language": "is",
+  "digitization_provider": "Bækur.is",
+  "source": {
+    "url": "https://baekur.is/bok/48e797f0-2c3d-412f-ba22-c6a9884fb3cf",
+    "pdf": "source/Laekningabok_fyrir.pdf",
+    "pdf_pages": 261,
+    "sha256": "78c8a123d867945344c6369484f62eab9053260d418a8acc879a52d442c26c02"
+  },
+  "transcription": {
+    "parts": [
+      "front-matter.md",
+      "chapters/01.md",
+      "chapters/02.md",
+      "chapters/03.md",
+      "chapters/04.md",
+      "chapters/05.md",
+      "chapters/06.md",
+      "chapters/07.md",
+      "chapters/08.md",
+      "chapters/09.md",
+      "chapters/10.md",
+      "back-matter/index.md",
+      "back-matter/plant-register.md",
+      "back-matter/recipes.md",
+      "back-matter/errata.md",
+      "back-matter/closing-pages.md"
+    ],
+    "assembled": "complete.md",
+    "note": "Edit the listed parts; complete.md is assembled by tools/build_transcriptions.py without inserted separators."
+  },
+  "review_archive": {
+    "path": "archive/review.zip",
+    "sha256": "5331e8029d2e7a707ef412326221031dc3d1495fa7e95f2b9e1da17ba242449b"
+  },
+  "migration": {
+    "from_repository": "https://github.com/thorkellmani/st-vincents-snow-patrol",
+    "original_directory": "resources/laekningabok",
+    "original_transcription_sha256": "548b187d1b25ed4dc41be2aa7d30fd37fca08427e3828e30795655bb9f39f362",
+    "text_changes": "Relative Markdown links updated for the new layout; historical wording and page order preserved."
+  }
+}
