@@ -20,15 +20,15 @@ This is a generated, portable publication of the current text and source-backed 
 | `books` | Edition metadata, source links and scan checksums |
 | `text_parts` | The editable transcription parts, in order |
 | `pages` | All 566 transcribed PDF pages, with printed labels and text |
-| `symptoms` | The 354 directly supported normalized terms |
-| `symptom_evidence` | Their 708 exact page-level source records |
+| `symptoms` | The 400 directly supported normalized terms |
+| `symptom_evidence` | Their 810 exact page-level source records |
 | `plants` | 216 Grasnytjar source entries and cross-references |
 | `plant_names` | 1,187 historical name records with their source lines/pages |
 | `laekningabok_sections` | 389 source units, including sections, recipes, indexes and errata |
 | `laekningabok_plants` | 51 literal plant-register entries |
-| `ailment_attestations` | 334 exact historical name occurrences, without modernized grouping |
-| `ailment_symptoms` | 603 reviewed, qualified source associations; includes 166 from fresh extraction |
-| `source_reviews` | 119 bounded source-review records, including explicit deferrals and passages with no additions |
+| `ailment_attestations` | 342 exact historical name occurrences, without modernized grouping |
+| `ailment_symptoms` | 700 reviewed, qualified source associations; includes 263 from fresh extraction |
+| `source_reviews` | 188 bounded source-review records, including explicit deferrals and passages with no additions |
 
 The `symptom_sources` view joins terms to their books and citations for lookup. The `ailment_symptom_sources` view additionally exposes the reviewed associations, including exact qualification quotes; these are contextual historical descriptions rather than universal disease profiles:
 

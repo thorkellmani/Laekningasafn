@@ -71,7 +71,7 @@ The source evidence remains searchable even where a relationship was excluded. H
 
 ## Fresh extraction beyond the inherited candidates
 
-The current catalogue contains **354 concepts, 708 evidence records and 603 qualified associations**. The completed inherited-candidate review above is a historical milestone, not the current total.
+The current catalogue contains **400 concepts, 810 evidence records and 700 qualified associations**. The completed inherited-candidate review above is a historical milestone, not the current total.
 
 The first fresh pass read all **41 previously uncited sections in Lækningabók chapter I**, measured against revision `3859cab`, plus a targeted reread of §55 to resolve §56's gland reference. It added **20 concepts, 65 citations and 49 associations**. This is a bounded gap pass, not a complete rereview of every childhood section or either entire book. Existing citations do not imply exhaustive extraction of their sections. That first pass did not cover later chapters or Grasnytjar; the chapter-II continuation is recorded below.
 
@@ -95,7 +95,7 @@ Bloodletting-attributed weakness and poor digestion (§72), the symptomatic-peri
 
 ### Chapter III, §108–146
 
-This pass read **all 39 sections from §108 through §146**, covering the rectal/nasal bleeding, Qvefsótt, lung/chest, Tak and throat topics. It added **46 concepts, 93 citations and 93 qualified relationships**. The ledger adds 18 records with additions, 14 with no additions, and seven with explicit deferrals. There are now 119 distinct source units in the fresh-review ledger. The rest of chapter III (§147–216), later chapters, Grasnytjar and the remaining chapter-I sections are outside this pass.
+This pass read **all 39 sections from §108 through §146**, covering the rectal/nasal bleeding, Qvefsótt, lung/chest, Tak and throat topics. It added **46 concepts, 93 citations and 93 qualified relationships**. The ledger adds 18 records with additions, 14 with no additions, and seven with explicit deferrals. That pass brought the fresh-review ledger to 119 distinct source units. That pass ends at §146; the continuation below completes chapter III.
 
 The index contains both broad concepts and finer directly supported observations; these are not mutually exclusive groups or a finished taxonomy. A new dry-cough entry can coexist with an inherited general cough citation. This pass does not normalize the game's manifestation or animation tables.
 
@@ -106,6 +106,16 @@ Back-only and affected-side-only lying tolerance belong to different described c
 The §138 editorial proposal **Flugtak-sótt** is kept separate from the author's narrower Tak discussion. Instrumental throat drainage, prescribed shouting/riding/steam inhalation, intentional plaster blistering and postmortem coloration are not made spontaneous live-patient manifestations. In §145 the airway-obstruction note belongs to the preceding severe throat discussion, not to the adjacent gold-ring treatment story.
 
 Deferrals include older **sina-teygjur**, **qvidar**, **sóttarsnertur/kølda**, **hvøss** eyes, anatomical **brínguteinar**, and the diagnostic meaning of historical labels such as **sullahús** and **Flugtak-sótt**. The literal observations are preserved where justified, without filling those gaps with modern diagnoses, a parasite species, a particular bone or production artwork.
+
+### Chapter III, §147–216
+
+The continuation read **69 sections (§147–216; no §162 is printed)** and adds **46 concepts, 102 citations and 97 qualified relationships**. All 108 main sections of chapter III have now been read for this extraction pass; this is extraction from the existing transcription, not a new transcription or an approval of every interpretation. The ledger now covers 188 main sections across chapters I–III. Remaining chapter-I sections, chapters IV–X and Grasnytjar remain to be processed.
+
+Direct additions include hard-only wound edges, difficulty evacuating stool and hand assistance, rectal pressure and blood/pus admixture, transient warning symptoms, passive limb drop on lifting, source-defined distributions of paralysis, difficulty using fingers for small tasks, and changing stool/pulse/awareness findings. These are observations explicitly in the text; they do not create gameplay animations, examination mechanics or a modern diagnosis.
+
+Material and scope distinctions remain explicit: yellow nails (§201) are evidence-only because the source warns that yellow appearance alone does not establish Gula. White urine sediment is not whiteness of the entire urine sample. Staining sweat has an unspecified stain color. Complete disappearance of yellow color is not automatically recovery. Eye soreness does not assert intraocular pain; felt coldness does not establish cold skin on touch. A perceived narrow-tube passage does not establish a stone passing. The late soft-center/hard-rim swelling remains a conditional finding, not a proved stone or abscess.
+
+Some observations have no new ailment link, including a separate calf-ulcer example, thin/weak hospital patients of unspecified diagnosis, nonspecific stomach contractions/upward fluid, ear pain without a redundant self-profile, and convalescent weak limbs. Existing entries and transcribed wording are preserved. Older words and causal claims noted as deferred remain in context rather than being silently mapped to speech, a temperature measurement, a modern stroke subtype or a new anatomy model.
 
 ## Editing and verification
 

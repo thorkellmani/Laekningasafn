@@ -6,7 +6,7 @@ Structured access to the historical text, separate from interpretation for a gam
 | --- | --- | --- |
 | [sections.json](sections.json) | 389 units, including 319 numbered sections, ten chapter introductions, 30 recipes, indexes, plant register and errata | Generated from the assembled transcription |
 | [plant_register.csv](plant_register.csv) | 51 printed plant-register entries, retaining Latin and `see` wording | Generated from the register |
-| [ailment_attestations.csv](ailment_attestations.csv) | 182 exact historical ailment-name occurrences and their citations | Reviewed source annotations |
+| [ailment_attestations.csv](ailment_attestations.csv) | 190 exact historical ailment-name occurrences and their citations | Reviewed source annotations |
 
 The database exposes the first two as `laekningabok_sections` and `laekningabok_plants`; this book's raw ailment names appear in `ailment_attestations`.
 
@@ -39,7 +39,7 @@ The detailed letter forms, half sign, clean misprints and formatting decisions r
 
 ## Reviewed symptom associations
 
-The shared [association catalogue](../../../catalogue/README.md#reviewed-associations) contains 599 reviewed associations from this book. Heading-based, same-unit and explicit cross-unit connections retain their exact evidence and qualifications. Five additional name occurrences anchor descriptive passages directly, including continued Fransós footnotes and the specific childhood chest-illness passage. Notes continuing alongside a new body topic do not inherit that new topic. Historical subtypes, alternatives, severity and temporal sequence are preserved; a shared section alone does not admit an association.
+The shared [association catalogue](../../../catalogue/README.md#reviewed-associations) contains 696 reviewed associations from this book. Heading-based, same-unit and explicit cross-unit connections retain their exact evidence and qualifications. Five additional name occurrences anchor descriptive passages directly, including continued Fransós footnotes and the specific childhood chest-illness passage. Notes continuing alongside a new body topic do not inherit that new topic. Historical subtypes, alternatives, severity and temporal sequence are preserved; a shared section alone does not admit an association.
 
 ## First fresh extraction pass
 
@@ -51,7 +51,7 @@ The unexplained §31 case, older contested cough classification, and unnormalize
 
 ## Chapter II source review
 
-All 38 sections (§70–107) were read in the next pass, including already cited passages. The ledger records 48 new citations, 24 new relationships and the contexts/deferrals of sections with no additions. The current book total is 182 historical name occurrences and 599 qualified relationships.
+All 38 sections (§70–107) were read in the next pass, including already cited passages. The ledger records 48 new citations, 24 new relationships and the contexts/deferrals of sections with no additions. The current book total is 190 historical name occurrences and 696 qualified relationships.
 
 Important reading decisions: §72 assigns several problems to bloodletting, not simply to the menstrual condition. §75 says a woman spýtti blódi; the index preserves spitting blood without deciding its source. §81 distinguishes slow and weak pulse in a historical humor-based subgroup; these findings are not assigned to a disease by heading proximity alone. §82's body describes irregular discharge despite a stopped-flow heading; its existing clotting citation now has a body-passage anchor. §85's existing weakness citation now has the governing excessive-flow subject.
 
@@ -66,3 +66,11 @@ The urinary-bleeding name Hæmorrhoides vesicæ (§108) is a separate historical
 In §121–122 Óráð is a state word, not evidence of vocalized confused remarks; head heaviness is not silently renamed headache. Different pulse patterns and position restrictions are qualified by their phases. §124 output trends and §128 below-diaphragm warning remain visible. Pulse not felt does not prove absent heartbeat; reported odor has an unspecified route. Brínguteinar and sullahús are retained without a modern bone or parasite identification.
 
 The editorial proposed Flugtak-sótt name (§138) has a wider pain scope than the author's Tak. §143's throbbing pain and suppuration precede instrumental drainage; no spontaneous purulent coughing or vomiting is inferred from that procedure. §145's continued note describes occasional airway obstruction in severe throat disease. Care instructions, intentional blistering, environmental odor and postmortem findings are not silently added to the live-patient profile.
+
+## Chapter III completed extraction range
+
+The §147–216 continuation adds 102 citations and 97 qualified links from 69 main sections (the source has no §162). Together with §108–146, all 108 chapter-III sections have now been read for additional catalogue observations. No transcription wording was changed.
+
+Scope decisions preserve different forms, temporal stages and subject identity. §149–150 author/editor disagreements do not approve modern equivalences among Ama, Ristill, Hettusótt and Svínaþroti. §159 explicitly connects an existing urge observation to several named settings; §160 has a separate rectal-ulcer subject. §170 warning symptoms may resolve spontaneously, and §171's falling limb is observed after lifting rather than voluntarily dropped. §173's mental dulling belongs to the accompanying Slag disorders, not all paralysis. §175 fine-task difficulty does not assert fumbled/dropped objects or sleeplessness.
+
+The jaundice passages retain their diagnostic warning (§201), uncertainty about stones (§202/214), unspecified sweat stain color (§203) and convalescent context (§213). Yellow appearance, a tube-passage sensation, white sediment and disappearance of visible yellow color do not acquire additional diagnoses, routes or recovery flags. Deferred older terms remain as written and their status is recorded in the extraction ledger.
