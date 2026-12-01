@@ -6,7 +6,7 @@ Structured access to the historical text, separate from interpretation for a gam
 | --- | --- | --- |
 | [sections.json](sections.json) | 389 units, including 319 numbered sections, ten chapter introductions, 30 recipes, indexes, plant register and errata | Generated from the assembled transcription |
 | [plant_register.csv](plant_register.csv) | 51 printed plant-register entries, retaining Latin and `see` wording | Generated from the register |
-| [ailment_attestations.csv](ailment_attestations.csv) | 168 exact historical ailment-name occurrences and their citations | Reviewed source annotations |
+| [ailment_attestations.csv](ailment_attestations.csv) | 176 exact historical ailment-name occurrences and their citations | Reviewed source annotations |
 
 The database exposes the first two as `laekningabok_sections` and `laekningabok_plants`; this book's raw ailment names appear in `ailment_attestations`.
 
@@ -39,4 +39,12 @@ The detailed letter forms, half sign, clean misprints and formatting decisions r
 
 ## Reviewed symptom associations
 
-The shared [association catalogue](../../../catalogue/README.md#reviewed-associations) contains 433 reviewed associations from this book. Heading-based, same-unit and explicit cross-unit connections retain their exact evidence and qualifications. Five additional name occurrences anchor descriptive passages directly, including continued Fransós footnotes and the specific childhood chest-illness passage. Notes continuing alongside a new body topic do not inherit that new topic. Historical subtypes, alternatives, severity and temporal sequence are preserved; a shared section alone does not admit an association.
+The shared [association catalogue](../../../catalogue/README.md#reviewed-associations) contains 482 reviewed associations from this book. Heading-based, same-unit and explicit cross-unit connections retain their exact evidence and qualifications. Five additional name occurrences anchor descriptive passages directly, including continued Fransós footnotes and the specific childhood chest-illness passage. Notes continuing alongside a new body topic do not inherit that new topic. Historical subtypes, alternatives, severity and temporal sequence are preserved; a shared section alone does not admit an association.
+
+## First fresh extraction pass
+
+The [source-review ledger](../../../catalogue/source_review.csv) records the 41 chapter-I sections lacking symptom citations at revision `3859cab`, plus a targeted §55 context reread: 65 new descriptive citations and 49 relationships. Other already cited sections have not thereby been exhaustively rereviewed, and later chapters remain for a subsequent fresh pass.
+
+Reading decisions include preserving the author's disagreement with the popular Adsókn attribution (§19); distinguishing ordinary/newborn material and postmortem coloration from live-patient disease findings (§9, §12); retaining the unrelated adult editorial case spanning §31 and §34; and keeping treatment-induced vomit and venesection specimens explicitly procedural. The §53 mouth eruptions have white/yellow versus darker/pitted descriptions, not an inferred mandatory color sequence. Bólur is retained as spots/eruptions rather than automatically converted to fluid blisters.
+
+The unexplained §31 case, older contested cough classification, and unnormalized terms noted in the ledger remain unresolved where indicated. In §68 the author reports worms appearing after stool has stood for days: that does not establish that they passed from the patient. The new citation preserves the timing, and is not attached to a patient worm diagnosis.

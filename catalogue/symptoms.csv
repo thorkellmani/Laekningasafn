@@ -40,6 +40,7 @@ breath_obstruction,Andarteppa
 bruise_colours,Litabreyting í mari
 burn_scar,Ör eftir bruna
 burning_skin,Brennandi tilfinning í húð
+cannot_rise,Getur ekki staðið upp
 cannot_stand_walk,Getur hvorki staðið né gengið
 chest_discomfort,Óþægindi og þyngsli fyrir brjósti
 chest_pain,Verkur í brjósti eða síðu
@@ -51,14 +52,19 @@ clotted_menses,"Svartlifruð, þykk og slímfull tíðablæðing"
 cold_drowsiness,Syfja
 cold_extremities,Kaldar hendur og fætur
 cold_sweat,Kaldur sviti
+collapse,Hnígur eða fellur niður
 confused_remarks,Talar höfuðóra
 constipation,Tregar hægðir
+contracted_legs,Fótleggir krepptir
 cough,Hósti
 cracked_lips,Sprungnar varir
 crackling_wound,Krakandi hljóð í sári
+crust_in_stools,Hrúður í hægðum
 crusted_blisters,Bólur verða að skorpu
 crusted_head_rash,Útsláttur með hrúðri á höfði
+curdled_milk_vomit,Samankekkjuð mjólk í uppköstum
 curdled_stools,Hægðir sem líkjast ystingi
+dark_pitted_mouth_spots,Dekkri og holóttari munnbólur
 dark_watery_sputum,Dökkleitur vatnskenndur uppgangur
 difficult_breathing,Þungur andardráttur
 dizziness,Svimi
@@ -73,6 +79,8 @@ eye_pain,Augnaverkur
 fainting,Óngvit
 fatigue,Þreyta
 fatty_urine_film,Fitukennd himna á þvagi
+fear,Ótti
+feeding_difficulty,Erfiðleikar við að nærast
 fever_heat,Hiti
 finger_hand_red_swelling,Bólginn og rauður fingur eða hönd
 flared_nostrils,Útþandar nasir
@@ -86,6 +94,7 @@ foul_breath,Andfýla
 foul_sputum,Illa lyktandi uppgangur
 foul_stools,Illa lyktandi hægðir
 foul_wound_discharge,Illa lyktandi sáravökvi
+frequent_small_meals,Borðar litla bita ítrekað
 frequent_stools,Tíðar hægðir
 frost_sores,Vætlandi sár
 frothy_stools,Froða á hægðum
@@ -131,12 +140,15 @@ legs_drawn_up,Kreppir fætur að kviði
 lice_present,Lús á líkama
 limb_paralysis,Lamaður útlimur
 lip_rash,Útsláttur á vörum
+listlessness,Dáðleysi
 long_thick_red_uvula,"Langur, digur og rauður úfur"
 long_thin_grey_uvula,"Langur, mjór og gráleitur úfur"
 loose_stools,Þunnar hægðir
 loose_teeth,Lausar tennur
 lost_rumination,Jórturfall
+loud_sounds,Hávær hljóð
 lumbar_pain,Lendarverkur
+mouth_crust,Hrúður á munnbólum
 mouth_nose_sores,Útsláttur eða sár við munn og nasir
 mouth_stays_closed,Opnar ekki munninn
 mucus_only_stools,Tómt slím án blóðs í hægðum
@@ -210,6 +222,7 @@ skin_freckles,Freknur
 skin_swelling,Bólga í húð
 skin_tear,Skinnspretta
 sleeplessness,Svefnleysi
+slimy_blood,Slímríkt blóð
 small_thin_worms,Litlir og mjóir ormar
 sore_gums,Sárt tannhold
 sore_throat,Særindi í hálsi
@@ -227,6 +240,7 @@ swelling,Bólga
 swollen_eyelid,Bólgið augnlok lokar auga
 swollen_eyes,Þrútin augu
 swollen_face,Þroti í andliti
+swollen_glands,Bólgnir eitlar
 swollen_gums,Bólgið tannhold
 swollen_hands,Bólgnir fingur og handarbök
 swollen_joints,Þrútin liðamót
@@ -235,15 +249,18 @@ swollen_neck_veins,Þrútnar hálsæðar
 swollen_protruding_tongue,Bólgin tunga hangir út á höku
 swollen_udder_cracks,Bólga og sprungur í júgri
 teeth_grinding,Gnístir tönnum
+thick_blood,Þykkt blóð
 thick_urine,Þykkt þvag
 thigh_hip_pain,Verkur í lærum og mjöðmum
 thigh_hip_swelling,Bólga í lærum og mjöðmum
+thin_body,Grannvaxinn
 thirst,Þorsti
 thumbs_clenched,Kreppir þumalfingur í lófa og fingur utan um
 tired_limbs,Lúnir limir og veikar sinar
 tongue_weakness,Vanmegn í tungu
 tooth_deposit,Hraðberg á tönnum
 tooth_pain,Tannverkur
+touch_intolerance,Þolir ekki snertingu
 unclean_tongue,Óhrein tunga
 unconsciousness,Meðvitundarleysi
 undigested_stools,Ómelt fæða í hægðum
@@ -260,12 +277,15 @@ weakness,Máttleysi
 white_discharge_pressure,Hvít vilsa kemur við þrýsting
 white_genital_discharge,Hvítt slím frá móðurlífi
 white_gums,Hvítt tannhold
+white_mouth_coating,Hvít skán í munni
 white_mouth_crust,Hvít skorpa í munni
 white_mucous_tongue,Hvít og slímfull tunga
 white_stools,Hvítar hægðir
+white_yellow_mouth_spots,Hvítar eða gulleitar munnbólur
 white_yellow_throat_spot,Hvítgul bóla í hálsi
 whitish_urine,Hvítleitt þvag
 whooping_inspiration,Galandi hljóð við innöndun
+worms_in_standing_stool,Ormar sjást í hægðum sem hafa staðið
 wound_bleeding,Blæðing úr sári
 wound_overgrowth,Ofholdgun í sári
 wound_swelling,Bólga við sár

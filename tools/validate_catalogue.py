@@ -122,6 +122,58 @@ def validate_associations(root, associations, evidence, page_cache):
     return errors
 
 
+def validate_source_reviews(root, reviews, evidence, associations):
+    """Validate the bounded extraction ledger; missing units imply no review claim."""
+    errors = []
+    units = {}
+    for book in (root / 'books').iterdir():
+        for name in ['sections.json', 'plant_entries.json']:
+            path = book / 'indexes' / name
+            if path.is_file():
+                units.update({u['id']: (book.name, u) for u in json.loads(path.read_text())})
+    evidence_by_id = {r['evidence_id']: r for r in evidence}
+    associations_by_id = {r['association_id']: r for r in associations}
+    seen = set()
+    for row in reviews:
+        key = (row['book'], row['source_unit_id'], row['review_scope'])
+        if key in seen or not row['review_scope'].strip() or not row['notes'].strip():
+            errors.append(f'Duplicate or incomplete source review: {key}')
+        seen.add(key)
+        located = units.get(row['source_unit_id'])
+        if (located is None or located[0] != row['book']
+                or str(located[1].get('section_number') or '') != row['section_number']):
+            errors.append(f'Source review has an invalid source locator: {key}')
+            continue
+        lists = {}
+        for field in ['evidence_ids', 'association_ids']:
+            try:
+                ids = json.loads(row[field])
+            except (TypeError, ValueError):
+                ids = None
+            if (not isinstance(ids, list) or any(not isinstance(x, str) for x in ids)
+                    or len(set(ids)) != len(ids)):
+                errors.append(f'Source review has an invalid citation list: {key}')
+                lists[field] = []
+            else:
+                lists[field] = ids
+        status = row['review_status']
+        if status not in {'reviewed_added', 'reviewed_no_addition', 'reviewed_with_deferrals'}:
+            errors.append(f'Unknown source-review status: {key}')
+        if (status == 'reviewed_added' and not lists['evidence_ids']) or (status == 'reviewed_no_addition' and any(lists.values())):
+            errors.append(f'Source-review status disagrees with its additions: {key}')
+        for eid in lists['evidence_ids']:
+            citation = evidence_by_id.get(eid)
+            if (citation is None or citation['book'] != row['book']
+                    or citation['section_number'] != row['section_number']
+                    or (row['book'] == 'grasnytjar' and citation['entry_number'] != str(located[1].get('entry_number') or ''))):
+                errors.append(f'Source review cites evidence from another unit: {key}')
+        for aid in lists['association_ids']:
+            association = associations_by_id.get(aid)
+            if association is None or association['symptom_evidence_id'] not in lists['evidence_ids']:
+                errors.append(f'Source review cites an unknown or unrelated association: {key}')
+    return errors
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path(__file__).resolve().parents[1])
@@ -132,6 +184,7 @@ def main():
     symptoms = read_csv(folder / 'symptoms.csv')
     evidence = read_csv(folder / 'symptom_evidence.csv')
     associations = read_csv(folder / 'ailment_symptoms.csv')
+    reviews = read_csv(folder / 'source_review.csv')
     errors = []
     labels = {}
     for row in symptoms:
@@ -197,11 +250,12 @@ def main():
     for sid in sorted(set(labels) - backed):
         errors.append(f'Symptom has no valid direct source evidence: {sid}')
     errors.extend(validate_associations(root, associations, evidence, page_cache))
+    errors.extend(validate_source_reviews(root, reviews, evidence, associations))
     for error in errors[:30]:
         print('ERROR:', error)
     if len(errors) > 30:
         print(f'... {len(errors) - 30} additional errors')
-    print(f'{len(symptoms)} symptoms; {len(evidence)} evidence records; {len(associations)} reviewed associations; {len(errors)} errors.')
+    print(f'{len(symptoms)} symptoms; {len(evidence)} evidence records; {len(associations)} reviewed associations; {len(reviews)} source reviews; {len(errors)} errors.')
     return int(bool(errors))
 
 

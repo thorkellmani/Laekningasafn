@@ -184,9 +184,25 @@ CREATE VIEW ailment_symptom_sources AS
 """
 COLUMNS['ailment_symptoms'] = ('association_id','ailment_attestation_id','symptom_evidence_id','qualification_summary','qualification_excerpt','review_basis','context_unit_ids')
 
+SOURCE_REVIEW_SCHEMA = """
+CREATE TABLE source_reviews (
+ book TEXT NOT NULL REFERENCES books(id),
+ source_unit_id TEXT NOT NULL,
+ section_number INTEGER,
+ review_scope TEXT NOT NULL,
+ review_status TEXT NOT NULL CHECK (review_status IN ('reviewed_added','reviewed_no_addition','reviewed_with_deferrals')),
+ evidence_ids TEXT NOT NULL,
+ association_ids TEXT NOT NULL,
+ notes TEXT NOT NULL,
+ PRIMARY KEY (book, source_unit_id, review_scope)
+);
+"""
+COLUMNS['source_reviews'] = ('book','source_unit_id','section_number','review_scope','review_status','evidence_ids','association_ids','notes')
+
 ORDER = {'books':'id','text_parts':'book_id, position','pages':'book_id, pdf_page','symptoms':'symptom_id','symptom_evidence':'evidence_id'}
 ORDER.update({'plants':'sequence','plant_names':'id','laekningabok_sections':'sequence','laekningabok_plants':'sequence','ailment_attestations':'id'})
 ORDER['ailment_symptoms'] = 'association_id'
+ORDER['source_reviews'] = 'book, source_unit_id, review_scope'
 
 
 def read_csv(path):
@@ -236,6 +252,10 @@ def expected_rows(root):
             records[table].append(tuple(values[column] for column in COLUMNS[table]))
     for row in read_csv(root / 'catalogue/ailment_symptoms.csv'):
         records['ailment_symptoms'].append(tuple(row[column] for column in COLUMNS['ailment_symptoms']))
+    for row in read_csv(root / 'catalogue/source_review.csv'):
+        values = dict(row)
+        values['section_number'] = int(values['section_number']) if values['section_number'] else None
+        records['source_reviews'].append(tuple(values[c] for c in COLUMNS['source_reviews']))
     return records
 
 
@@ -284,7 +304,7 @@ def main():
         temporary = Path(stream.name)
     try:
         with closing(sqlite3.connect(temporary)) as database:
-            database.executescript(SCHEMA+(root/'tools/source_schema.sql').read_text()+ATTESTATION_SCHEMA+ASSOCIATION_SCHEMA)
+            database.executescript(SCHEMA+(root/'tools/source_schema.sql').read_text()+ATTESTATION_SCHEMA+ASSOCIATION_SCHEMA+SOURCE_REVIEW_SCHEMA)
             for table, columns in COLUMNS.items():
                 database.executemany(f'INSERT INTO {table} ({", ".join(columns)}) VALUES ({", ".join("?" for _ in columns)})',expected[table])
             database.commit()

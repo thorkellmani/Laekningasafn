@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
-from validate_catalogue import read_csv
+from validate_catalogue import read_csv, validate_source_reviews
 
 
 class AssociationValidationTests(unittest.TestCase):
@@ -21,7 +21,7 @@ class AssociationValidationTests(unittest.TestCase):
     def reject(self, expected):
         with tempfile.TemporaryDirectory() as folder:
             folder = Path(folder)
-            for name in ['symptoms.csv', 'symptom_evidence.csv']:
+            for name in ['symptoms.csv', 'symptom_evidence.csv', 'source_review.csv']:
                 (folder / name).write_bytes((ROOT / 'catalogue' / name).read_bytes())
             with (folder / 'ailment_symptoms.csv').open('w', newline='') as stream:
                 writer = csv.DictWriter(stream, fieldnames=list(self.rows[0]))
@@ -70,6 +70,38 @@ class AssociationValidationTests(unittest.TestCase):
         row = next(r for r in self.rows if r['review_basis'] == 'explicit_context')
         row['context_unit_ids'] = json.dumps(json.loads(row['context_unit_ids'])[:1])
         self.reject('context omits its evidence or crosses books')
+
+
+class SourceReviewValidationTests(unittest.TestCase):
+    def setUp(self):
+        self.rows = read_csv(ROOT / 'catalogue/source_review.csv')
+        self.evidence = read_csv(ROOT / 'catalogue/symptom_evidence.csv')
+        self.associations = read_csv(ROOT / 'catalogue/ailment_symptoms.csv')
+
+    def errors(self):
+        return validate_source_reviews(ROOT, self.rows, self.evidence, self.associations)
+
+    def test_published_ledger(self):
+        self.assertEqual(self.errors(), [])
+
+    def test_unknown_source(self):
+        self.rows[0]['source_unit_id'] = 'unknown'
+        self.assertTrue(any('invalid source locator' in e for e in self.errors()))
+
+    def test_unrelated_evidence(self):
+        row = self.rows[0]
+        other = next(e for e in self.evidence if e['book'] != row['book'])
+        row['evidence_ids'] = json.dumps([other['evidence_id']])
+        self.assertTrue(any('another unit' in e for e in self.errors()))
+
+    def test_unrelated_association(self):
+        self.rows[0]['association_ids'] = json.dumps([self.associations[0]['association_id']])
+        self.assertTrue(any('unrelated association' in e for e in self.errors()))
+
+    def test_no_additions_status_cannot_hide_additions(self):
+        row = next(r for r in self.rows if json.loads(r['evidence_ids']))
+        row['review_status'] = 'reviewed_no_addition'
+        self.assertTrue(any('status disagrees' in e for e in self.errors()))
 
 
 if __name__ == '__main__':
