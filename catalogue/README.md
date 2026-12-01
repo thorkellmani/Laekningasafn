@@ -46,3 +46,7 @@ The initial entries were extracted from the source-cited portion of the St Vince
 The CSV index is maintained independently of the game. The game retains its consumer/import data and its own authored-only concepts. Book-specific reading decisions remain in each `books/<book>/transcription/README.md` and the linked reference files. Source corrections belong in those text parts first; update affected citations afterward.
 
 These editorial annotations are covered by the repository's CC0 dedication. Source editions and digitization credits are documented in the book guides.
+
+## SQLite publication
+
+The same terms and evidence are included with the book text in [data/transcription-depot.sqlite3](../data/transcription-depot.sqlite3). The `symptom_sources` view provides a joined lookup. The CSVs are the editable annotation source; the database is regenerated with `python3 tools/build_database.py`, and checked with `python3 tools/build_database.py --check`.

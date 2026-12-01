@@ -1,0 +1,182 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+"""Build the portable SQLite publication from editable depot sources."""
+import argparse
+import csv
+import json
+import re
+import sqlite3
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+from contextlib import closing
+
+ROOT = Path(__file__).resolve().parents[1]
+PAGE = re.compile(r'^## (?:PDF page (?P<gras>\d+)(?P<gras_label>[^\n]*)|(?P<laek_label>Printed page .+|Unnumbered) — PDF (?P<laek>\d+))$', re.MULTILINE)
+SCHEMA = '''
+PRAGMA foreign_keys = ON;
+CREATE TABLE books (
+ id TEXT PRIMARY KEY,
+ title TEXT NOT NULL,
+ author TEXT NOT NULL,
+ edition_year INTEGER NOT NULL,
+ language TEXT NOT NULL,
+ source_url TEXT NOT NULL,
+ source_pdf TEXT NOT NULL,
+ source_sha256 TEXT NOT NULL,
+ pdf_page_count INTEGER NOT NULL,
+ metadata_json TEXT NOT NULL
+);
+CREATE TABLE text_parts (
+ book_id TEXT NOT NULL REFERENCES books(id),
+ position INTEGER NOT NULL,
+ source_file TEXT NOT NULL UNIQUE,
+ content TEXT NOT NULL,
+ PRIMARY KEY (book_id, position)
+);
+CREATE TABLE pages (
+ book_id TEXT NOT NULL REFERENCES books(id),
+ pdf_page INTEGER NOT NULL,
+ printed_page_label TEXT,
+ heading TEXT NOT NULL,
+ content TEXT NOT NULL,
+ PRIMARY KEY (book_id, pdf_page)
+);
+CREATE TABLE symptoms (
+ symptom_id TEXT PRIMARY KEY,
+ label TEXT NOT NULL
+);
+CREATE TABLE symptom_evidence (
+ evidence_id TEXT PRIMARY KEY,
+ symptom_id TEXT NOT NULL REFERENCES symptoms(symptom_id),
+ book TEXT NOT NULL,
+ source_file TEXT NOT NULL,
+ printed_page INTEGER NOT NULL,
+ pdf_page INTEGER NOT NULL,
+ section_number INTEGER,
+ printed_section_label TEXT,
+ entry_number INTEGER,
+ printed_entry_label TEXT,
+ evidence_basis TEXT NOT NULL CHECK (evidence_basis IN ('description', 'named_complaint')),
+ exact_excerpt TEXT NOT NULL,
+ source_context TEXT NOT NULL,
+ FOREIGN KEY (book, pdf_page) REFERENCES pages(book_id, pdf_page)
+);
+CREATE INDEX symptom_evidence_symptom ON symptom_evidence(symptom_id);
+CREATE INDEX symptom_evidence_page ON symptom_evidence(book, pdf_page);
+CREATE VIEW symptom_sources AS
+ SELECT s.symptom_id, s.label, b.title AS book_title, b.edition_year,
+        e.printed_page, e.pdf_page, e.evidence_basis, e.exact_excerpt,
+        e.source_context, e.source_file, b.source_url, e.evidence_id
+ FROM symptoms s JOIN symptom_evidence e ON e.symptom_id = s.symptom_id
+ JOIN books b ON b.id = e.book;
+'''
+COLUMNS = {
+ 'books': ('id','title','author','edition_year','language','source_url','source_pdf','source_sha256','pdf_page_count','metadata_json'),
+ 'text_parts': ('book_id','position','source_file','content'),
+ 'pages': ('book_id','pdf_page','printed_page_label','heading','content'),
+ 'symptoms': ('symptom_id','label'),
+ 'symptom_evidence': ('evidence_id','symptom_id','book','source_file','printed_page','pdf_page','section_number','printed_section_label','entry_number','printed_entry_label','evidence_basis','exact_excerpt','source_context'),
+}
+ORDER = {'books':'id','text_parts':'book_id, position','pages':'book_id, pdf_page','symptoms':'symptom_id','symptom_evidence':'evidence_id'}
+
+
+def read_csv(path):
+    with path.open(encoding='utf-8', newline='') as stream:
+        return list(csv.DictReader(stream))
+
+
+def expected_rows(root):
+    records = {table: [] for table in COLUMNS}
+    for manifest in sorted((root / 'books').glob('*/book.json')):
+        metadata = json.loads(manifest.read_text())
+        book = manifest.parent.name
+        source = metadata['source']
+        records['books'].append((book,metadata['title'],metadata['author'],metadata['edition_year'],metadata['language'],source['url'],f'books/{book}/'+source['pdf'],source['sha256'],source['pdf_pages'],json.dumps(metadata,ensure_ascii=False,sort_keys=True)))
+        for position, relative in enumerate(metadata['transcription']['parts'],1):
+            path = manifest.parent / 'transcription' / relative
+            records['text_parts'].append((book,position,path.relative_to(root).as_posix(),path.read_text()))
+        text = (manifest.parent / 'transcription' / metadata['transcription']['assembled']).read_text()
+        headings = list(PAGE.finditer(text))
+        seen = set()
+        for index, match in enumerate(headings):
+            number = int(match['gras'] or match['laek'])
+            if number in seen:
+                raise ValueError(f'Duplicate PDF page: {book} {number}')
+            seen.add(number)
+            raw = match['gras_label'] or match['laek_label']
+            label = re.search(r'(?:printed|Printed) page (.+)',raw or '')
+            printed = label[1].strip() if label else None
+            end = headings[index+1].start() if index+1<len(headings) else len(text)
+            records['pages'].append((book,number,printed,match[0],text[match.start():end]))
+        if seen != set(range(1,source['pdf_pages']+1)):
+            raise ValueError(f'PDF-page coverage mismatch: {book}')
+    for row in read_csv(root / 'catalogue/symptoms.csv'):
+        records['symptoms'].append((row['symptom_id'],row['label']))
+    for row in read_csv(root / 'catalogue/symptom_evidence.csv'):
+        values = dict(row)
+        for column in ['printed_page','pdf_page','section_number','entry_number']:
+            values[column] = int(values[column]) if values[column] else None
+        for column in ['printed_section_label','printed_entry_label']:
+            values[column] = values[column] or None
+        records['symptom_evidence'].append(tuple(values[c] for c in COLUMNS['symptom_evidence']))
+    return records
+
+
+def check_database(path, expected):
+    with closing(sqlite3.connect(path.resolve().as_uri()+'?mode=ro',uri=True)) as database:
+        if database.execute('PRAGMA integrity_check').fetchall() != [('ok',)]:
+            raise ValueError('SQLite integrity check failed')
+        if database.execute('PRAGMA foreign_key_check').fetchall():
+            raise ValueError('SQLite foreign-key check failed')
+        for table, columns in COLUMNS.items():
+            actual = database.execute(f'SELECT {", ".join(columns)} FROM {table} ORDER BY {ORDER[table]}').fetchall()
+            indexes = [columns.index(name.strip()) for name in ORDER[table].split(',')]
+            ordered = sorted(expected[table],key=lambda row:tuple(row[i] for i in indexes))
+            if actual != ordered:
+                raise ValueError(f'Published database is stale: {table}')
+        unsupported = database.execute('SELECT symptom_id FROM symptoms WHERE symptom_id NOT IN (SELECT symptom_id FROM symptom_evidence)').fetchall()
+        if unsupported:
+            raise ValueError('Database contains unsupported symptoms')
+        if database.execute('SELECT count(*) FROM symptom_sources').fetchone()[0] != len(expected['symptom_evidence']):
+            raise ValueError('Source lookup view has incomplete evidence')
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--root',type=Path,default=ROOT)
+    parser.add_argument('--output',type=Path)
+    parser.add_argument('--check',action='store_true',help='verify the published database without rewriting it')
+    args = parser.parse_args()
+    root = args.root.resolve()
+    output = args.output or root / 'data/transcription-depot.sqlite3'
+    for tool in ['build_transcriptions.py','validate_catalogue.py']:
+        command = [sys.executable,str(root / 'tools' / tool)]
+        command += ['--check'] if tool=='build_transcriptions.py' else ['--root',str(root)]
+        subprocess.run(command,check=True)
+    expected = expected_rows(root)
+    if args.check:
+        check_database(output,expected)
+        print('Database is current and valid:',output)
+        return 0
+    output.parent.mkdir(parents=True,exist_ok=True)
+    with tempfile.NamedTemporaryFile(prefix='.transcriptions-',suffix='.tmp',dir=output.parent,delete=False) as stream:
+        temporary = Path(stream.name)
+    try:
+        with closing(sqlite3.connect(temporary)) as database:
+            database.executescript(SCHEMA)
+            for table, columns in COLUMNS.items():
+                database.executemany(f'INSERT INTO {table} ({", ".join(columns)}) VALUES ({", ".join("?" for _ in columns)})',expected[table])
+            database.commit()
+        check_database(temporary,expected)
+        temporary.replace(output)
+    finally:
+        temporary.unlink(missing_ok=True)
+    print('Built',output)
+    print('; '.join(f'{table}: {len(rows)}' for table,rows in expected.items()))
+    return 0
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())

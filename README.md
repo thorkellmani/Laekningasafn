@@ -9,6 +9,37 @@ Reviewed transcriptions of historical Icelandic books, with source scans, readin
 
 The transcriptions preserve historical spelling, wording, page references and apparent printing errors. They are not modernized editions. Review records document the work completed; corrections are welcome where a reading can be checked against the scan.
 
+## Download the database
+
+[**Download the SQLite database**](https://github.com/thorkellmani/transcription-depot/raw/refs/heads/main/data/transcription-depot.sqlite3), or browse [the committed file](data/transcription-depot.sqlite3).
+
+This is a generated, portable publication of the current text and source-backed index. It is stored in ordinary Git, so downloading it does not require Git LFS or the source PDFs. Any SQLite reader can open it; there are no custom extensions.
+
+| Table | Contents |
+| --- | --- |
+| `books` | Edition metadata, source links and scan checksums |
+| `text_parts` | The editable transcription parts, in order |
+| `pages` | All 566 transcribed PDF pages, with printed labels and text |
+| `symptoms` | The 274 directly supported normalized terms |
+| `symptom_evidence` | Their 502 exact page-level source records |
+
+The `symptom_sources` view joins terms to their books and citations for lookup:
+
+```sql
+SELECT label, book_title, printed_page, exact_excerpt
+FROM symptom_sources
+WHERE label LIKE '%hóst%';
+```
+
+Edit the text parts or catalogue CSVs, then rebuild the publication:
+
+```sh
+python3 tools/build_database.py
+python3 tools/build_database.py --check
+```
+
+The builder validates the text assembly, every symptom's backing evidence, page coverage, database integrity and foreign keys. `--check` also detects when the database no longer matches the editable sources. Do not edit the generated database independently.
+
 ## Repository layout
 
 ```text
@@ -26,6 +57,7 @@ books/
     reference/       Book-specific reading conventions
     book.json
 catalogue/          Source-backed symptom terms and exact page-level evidence
+data/               Generated SQLite publication
 tools/              Text assembly and source/catalogue verification scripts
 ```
 
@@ -62,6 +94,7 @@ python3 tools/build_transcriptions.py --check  # detect stale assembled copies
 python3 tools/verify_sources.py               # check downloaded source binary hashes
 python3 tools/verify_sources.py --require-lfs # require all source binaries locally
 python3 tools/validate_catalogue.py           # require exact backing for every symptom
+python3 tools/build_database.py --check       # verify the downloadable database is current
 ```
 
 Preserve historical spelling and printed mistakes unless the scan proves a transcription error. Put interpretation or modernization outside the historical text. Cite printed pages first and PDF pages second; do not silently renumber misprinted sections or insert missing ones. Consult the book's reading conventions before changing uncertain letter forms.
