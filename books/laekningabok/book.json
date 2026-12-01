@@ -37,5 +37,14 @@
     "original_directory": "resources/laekningabok",
     "original_transcription_sha256": "548b187d1b25ed4dc41be2aa7d30fd37fca08427e3828e30795655bb9f39f362",
     "text_changes": "Relative Markdown links updated for the new layout; historical wording and page order preserved."
+  },
+  "indexes": {
+    "generated": [
+      "indexes/sections.json",
+      "indexes/plant_register.csv"
+    ],
+    "source_annotations": [
+      "indexes/ailment_attestations.csv"
+    ]
   }
 }

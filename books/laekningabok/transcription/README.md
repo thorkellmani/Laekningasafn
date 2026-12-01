@@ -71,3 +71,7 @@ python3 tools/verify_sources.py
 ```
 
 Do not add modern diagnoses, patient manifestations or game animation design to the transcription. The [source-backed index](../../../catalogue/README.md) is a separate editorial layer and requires direct passages for every concept; authored gameplay interpretations remain in the game repository.
+
+## Structured source indexes
+
+The [book indexes](../indexes/README.md) expose the reviewed text as searchable entries, names and cited historical occurrences. Generated indexes must be rebuilt after relevant text corrections. Their guide distinguishes literal wording from abbreviation expansion and logical numbering; it also lists the source-only validation rules.

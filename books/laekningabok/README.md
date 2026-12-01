@@ -15,6 +15,7 @@
 | --- | --- |
 | `source/` | The original PDF, separate from transcription and commentary |
 | `transcription/` | Editable front matter, chapters I–X, indexes, plant register, recipes, errata and closing pages |
+| `indexes/` | [Source entries, historical names and directly cited ailment occurrences](indexes/README.md) |
 | `reference/` | This book's differences from the shared character glossary and detailed user rulings |
 
 The [transcription guide](transcription/README.md) explains which files to edit and how to preserve source numbering. The full [book-specific reading decisions](reference/glossary-differences.md) take precedence over applying Grasnytjar's typeface conventions by analogy.

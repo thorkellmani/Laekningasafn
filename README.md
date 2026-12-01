@@ -1,6 +1,6 @@
 # Transcription Depot
 
-Reviewed transcriptions of historical Icelandic books, with source scans, reading conventions and a source-backed symptom index for lookup sites and other uses.
+Reviewed transcriptions of historical Icelandic books, with source scans, reading conventions, structured book indexes and directly cited historical terms for lookup sites and other uses.
 
 | Book | Author | Edition | Read | Original scan |
 | --- | --- | --- | --- | --- |
@@ -22,6 +22,11 @@ This is a generated, portable publication of the current text and source-backed 
 | `pages` | All 566 transcribed PDF pages, with printed labels and text |
 | `symptoms` | The 274 directly supported normalized terms |
 | `symptom_evidence` | Their 502 exact page-level source records |
+| `plants` | 216 Grasnytjar source entries and cross-references |
+| `plant_names` | 1,187 historical name records with their source lines/pages |
+| `laekningabok_sections` | 389 source units, including sections, recipes, indexes and errata |
+| `laekningabok_plants` | 51 literal plant-register entries |
+| `ailment_attestations` | 314 exact historical name occurrences, without modernized grouping |
 
 The `symptom_sources` view joins terms to their books and citations for lookup:
 
@@ -31,9 +36,10 @@ FROM symptom_sources
 WHERE label LIKE '%hóst%';
 ```
 
-Edit the text parts or catalogue CSVs, then rebuild the publication:
+Edit the text parts or source-annotation CSVs, then rebuild the relevant projections:
 
 ```sh
+python3 tools/build_indexes.py
 python3 tools/build_database.py
 python3 tools/build_database.py --check
 ```
@@ -47,6 +53,7 @@ books/
   grasnytjar/
     source/          Original PDF scan
     transcription/   Editable text parts and assembled complete.md
+    indexes/         Source entries, historical plant names and cited ailment names
     reference/       Character glossary, source crops and Latin cross-references
     book.json        Edition, source URL, checksums and text assembly order
   laekningabok/
@@ -54,6 +61,7 @@ books/
     transcription/
       chapters/      The ten chapters, I–X
       back-matter/   Index, plant register, recipes, errata and closing pages
+    indexes/         Sections, recipes, registers, errata and cited ailment names
     reference/       Book-specific reading conventions
     book.json
 catalogue/          Source-backed symptom terms and exact page-level evidence
@@ -94,12 +102,13 @@ python3 tools/build_transcriptions.py --check  # detect stale assembled copies
 python3 tools/verify_sources.py               # check downloaded source binary hashes
 python3 tools/verify_sources.py --require-lfs # require all source binaries locally
 python3 tools/validate_catalogue.py           # require exact backing for every symptom
+python3 tools/build_indexes.py --check        # validate book indexes and raw ailment names
 python3 tools/build_database.py --check       # verify the downloadable database is current
 ```
 
 Preserve historical spelling and printed mistakes unless the scan proves a transcription error. Put interpretation or modernization outside the historical text. Cite printed pages first and PDF pages second; do not silently renumber misprinted sections or insert missing ones. Consult the book's reading conventions before changing uncertain letter forms.
 
-The [source-backed symptom index](catalogue/README.md) contains normalized terms and exact passages supporting them. Every concept requires direct source evidence; named complaints remain distinguished from descriptions. The index can be used independently by a historical lookup site, the game or another consumer.
+The per-book [Grasnytjar indexes](books/grasnytjar/indexes/README.md) and [Lækningabók indexes](books/laekningabok/indexes/README.md) expose historical entries, names, recipes and directly cited ailment-name occurrences. The [source-backed symptom index](catalogue/README.md) contains normalized terms and exact passages supporting them. Every concept requires direct source evidence; named complaints remain distinguished from descriptions. The index can be used independently by a historical lookup site, the game or another consumer.
 
 Authored patient manifestations, fallback rules, material-display simplifications and animation design remain in **St Vincent's Snow Patrol**. They are not source facts and are not included in this catalogue.
 

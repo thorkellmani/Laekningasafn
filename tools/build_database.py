@@ -11,6 +11,7 @@ import sys
 import tempfile
 from pathlib import Path
 from contextlib import closing
+import build_indexes
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGE = re.compile(r'^## (?:PDF page (?P<gras>\d+)(?P<gras_label>[^\n]*)|(?P<laek_label>Printed page .+|Unnumbered) — PDF (?P<laek>\d+))$', re.MULTILINE)
@@ -79,7 +80,83 @@ COLUMNS = {
  'symptoms': ('symptom_id','label'),
  'symptom_evidence': ('evidence_id','symptom_id','book','source_file','printed_page','pdf_page','section_number','printed_section_label','entry_number','printed_entry_label','evidence_basis','exact_excerpt','source_context'),
 }
+COLUMNS.update({'plants': ('id',
+            'sequence',
+            'kind',
+            'entry_number',
+            'roman_index',
+            'plant_name',
+            'printed_page_number',
+            'pdf_page',
+            'latin_heading',
+            'cross_reference_target',
+            'section_content'),
+ 'plant_names': ('id',
+                 'plant_id',
+                 'language',
+                 'name',
+                 'position',
+                 'source',
+                 'source_text',
+                 'printed_page_number',
+                 'pdf_page',
+                 'source_file',
+                 'source_context',
+                 'printed_reference',
+                 'reference_inherited'),
+ 'laekningabok_sections': ('id',
+                           'sequence',
+                           'kind',
+                           'chapter',
+                           'section_number',
+                           'section_label',
+                           'recipe_number',
+                           'heading',
+                           'chapter_title',
+                           'topic_title',
+                           'topic_start',
+                           'printed_page_label',
+                           'printed_page_number',
+                           'pdf_page',
+                           'section_content'),
+ 'laekningabok_plants': ('id',
+                         'sequence',
+                         'name',
+                         'name_text',
+                         'latin_text',
+                         'see_target',
+                         'entry_text',
+                         'printed_page_number',
+                         'pdf_page'),
+ 'ailment_attestations': ('id',
+                          'book_id',
+                          'source_unit_id',
+                          'historical_name',
+                          'latin_name',
+                          'basis',
+                          'printed_page_number',
+                          'pdf_page',
+                          'source_text',
+                          'source_file')})
+ATTESTATION_SCHEMA = """
+CREATE TABLE ailment_attestations (
+ id TEXT PRIMARY KEY,
+ book_id TEXT NOT NULL REFERENCES books(id),
+ source_unit_id TEXT NOT NULL,
+ historical_name TEXT NOT NULL,
+ latin_name TEXT,
+ basis TEXT NOT NULL CHECK (basis IN ('heading','mention')),
+ printed_page_number INTEGER NOT NULL,
+ pdf_page INTEGER NOT NULL,
+ source_text TEXT NOT NULL,
+ source_file TEXT NOT NULL,
+ FOREIGN KEY (book_id,pdf_page) REFERENCES pages(book_id,pdf_page)
+);
+CREATE INDEX ailment_attestations_name ON ailment_attestations(historical_name);
+"""
+
 ORDER = {'books':'id','text_parts':'book_id, position','pages':'book_id, pdf_page','symptoms':'symptom_id','symptom_evidence':'evidence_id'}
+ORDER.update({'plants':'sequence','plant_names':'id','laekningabok_sections':'sequence','laekningabok_plants':'sequence','ailment_attestations':'id'})
 
 
 def read_csv(path):
@@ -121,6 +198,12 @@ def expected_rows(root):
         for column in ['printed_section_label','printed_entry_label']:
             values[column] = values[column] or None
         records['symptom_evidence'].append(tuple(values[c] for c in COLUMNS['symptom_evidence']))
+    for table, rows in build_indexes.load_published(root).items():
+        for row in rows:
+            values=dict(row)
+            if isinstance(values.get('section_content'),dict):
+                values['section_content']=json.dumps(values['section_content'],ensure_ascii=False)
+            records[table].append(tuple(values[column] for column in COLUMNS[table]))
     return records
 
 
@@ -151,9 +234,11 @@ def main():
     args = parser.parse_args()
     root = args.root.resolve()
     output = args.output or root / 'data/transcription-depot.sqlite3'
-    for tool in ['build_transcriptions.py','validate_catalogue.py']:
+    for tool in ['build_transcriptions.py','validate_catalogue.py','build_indexes.py']:
         command = [sys.executable,str(root / 'tools' / tool)]
         command += ['--check'] if tool=='build_transcriptions.py' else ['--root',str(root)]
+        if tool=='build_indexes.py':
+            command += ['--check']
         subprocess.run(command,check=True)
     expected = expected_rows(root)
     if args.check:
@@ -165,7 +250,7 @@ def main():
         temporary = Path(stream.name)
     try:
         with closing(sqlite3.connect(temporary)) as database:
-            database.executescript(SCHEMA)
+            database.executescript(SCHEMA+(root/'tools/source_schema.sql').read_text()+ATTESTATION_SCHEMA)
             for table, columns in COLUMNS.items():
                 database.executemany(f'INSERT INTO {table} ({", ".join(columns)}) VALUES ({", ".join("?" for _ in columns)})',expected[table])
             database.commit()

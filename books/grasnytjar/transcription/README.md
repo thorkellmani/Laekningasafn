@@ -49,3 +49,7 @@ In particular, preserve the established **B/V heading distinction**, **Yfiar/Ýf
 Modern plant taxonomy, ailment mappings, fictional remedies and game manifestations belong outside this transcription.
 
 Source-backed terms may be indexed separately in [catalogue/](../../../catalogue/README.md), with exact passages and page references. A useful interpretation without direct backing is not eligible for that index.
+
+## Structured source indexes
+
+The [book indexes](../indexes/README.md) expose the reviewed text as searchable entries, names and cited historical occurrences. Generated indexes must be rebuilt after relevant text corrections. Their guide distinguishes literal wording from abbreviation expansion and logical numbering; it also lists the source-only validation rules.

@@ -26,5 +26,14 @@
     "original_directory": "resources/grasnytjar",
     "original_transcription_sha256": "0571154ea2c5112a12886eb653492ffc70b3a09548446a8b100b27667935a7c7",
     "text_changes": "Relative Markdown links updated for the new layout; historical wording and page order preserved."
+  },
+  "indexes": {
+    "generated": [
+      "indexes/plant_entries.json",
+      "indexes/plant_names.csv"
+    ],
+    "source_annotations": [
+      "indexes/ailment_attestations.csv"
+    ]
   }
 }

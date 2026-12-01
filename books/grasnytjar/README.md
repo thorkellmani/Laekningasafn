@@ -15,6 +15,7 @@
 | --- | --- |
 | `source/` | Original PDF, separate from all text and commentary |
 | `transcription/` | Front matter, plant entries, afterword, registers and end matter; assembled complete text |
+| `indexes/` | [Source entries, historical names and directly cited ailment occurrences](indexes/README.md) |
 | `reference/` | Character glossary, source-image comparisons and Latin cross-reference table |
 
 The transcription guide is the starting point for editing. The [character glossary](reference/character-glossary.md) carries the detailed source comparisons and reading decisions, including decisions that supersede earlier readings. Modern plant names do not override the scan.
