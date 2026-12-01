@@ -162,6 +162,8 @@ CREATE TABLE ailment_symptoms (
  symptom_evidence_id TEXT NOT NULL REFERENCES symptom_evidence(evidence_id),
  qualification_summary TEXT NOT NULL,
  qualification_excerpt TEXT NOT NULL,
+ review_basis TEXT NOT NULL CHECK (review_basis IN ('heading_context','same_unit','explicit_context')),
+ context_unit_ids TEXT NOT NULL,
  UNIQUE (ailment_attestation_id, symptom_evidence_id)
 );
 CREATE VIEW ailment_symptom_sources AS
@@ -169,16 +171,18 @@ CREATE VIEW ailment_symptom_sources AS
         s.symptom_id, s.label AS symptom, b.title AS book_title,
         e.printed_page, e.pdf_page, e.section_number, e.exact_excerpt,
         r.qualification_summary, r.qualification_excerpt,
+        r.review_basis, r.context_unit_ids,
         e.source_context, e.source_file,
         a.printed_page_number AS ailment_printed_page,
-        a.source_text AS ailment_heading
+        a.source_text AS ailment_heading,
+        a.basis AS ailment_basis, a.source_unit_id AS ailment_source_unit_id
  FROM ailment_symptoms r
  JOIN ailment_attestations a ON a.id = r.ailment_attestation_id
  JOIN symptom_evidence e ON e.evidence_id = r.symptom_evidence_id
  JOIN symptoms s ON s.symptom_id = e.symptom_id
  JOIN books b ON b.id = e.book;
 """
-COLUMNS['ailment_symptoms'] = ('association_id','ailment_attestation_id','symptom_evidence_id','qualification_summary','qualification_excerpt')
+COLUMNS['ailment_symptoms'] = ('association_id','ailment_attestation_id','symptom_evidence_id','qualification_summary','qualification_excerpt','review_basis','context_unit_ids')
 
 ORDER = {'books':'id','text_parts':'book_id, position','pages':'book_id, pdf_page','symptoms':'symptom_id','symptom_evidence':'evidence_id'}
 ORDER.update({'plants':'sequence','plant_names':'id','laekningabok_sections':'sequence','laekningabok_plants':'sequence','ailment_attestations':'id'})

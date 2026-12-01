@@ -6,7 +6,7 @@ Structured access to the reviewed historical text. These files contain source en
 | --- | --- | --- |
 | [plant_entries.json](plant_entries.json) | 216 units: 190 numbered entries, one unnumbered entry, 25 printed cross-references | Generated from the transcription |
 | [plant_names.csv](plant_names.csv) | 1,187 historical name records in Icelandic, Latin, Danish, Norwegian, German and Swedish | Generated from the text and reviewed Latin-reference CSV |
-| [ailment_attestations.csv](ailment_attestations.csv) | 151 cited historical ailment-name occurrences | Reviewed source annotations; update with direct backing |
+| [ailment_attestations.csv](ailment_attestations.csv) | 152 cited historical ailment-name occurrences | Reviewed source annotations; update with direct backing |
 
 The same records are published in the depot database as `plants`, `plant_names` and the Grasnytjar rows of `ailment_attestations`. The JSON preserves ordered source blocks with printed/PDF page locations.
 
@@ -43,3 +43,5 @@ Each row preserves the historical name, any literally supplied Latin label, the 
 These raw occurrences do not import the game's modernized ailment labels or editorial groupings. A name must occur as a whole term in its cited block. Latin labels and heading claims are checked against the source as well.
 
 For transcription conventions and known glyph/numbering problems, start with [transcription/README.md](../transcription/README.md) and its linked character glossary.
+
+The shared [association catalogue](../../../catalogue/README.md#reviewed-associations) includes four reviewed links from this book: loss of rumination in livestock, poor digestion and sluggish stools in people with holds-veiki, and the horse-collapse definition called trøll-ridinn. They preserve the source’s conditions and attributions without adopting treatment efficacy or supernatural explanations. The holds-veiki observation is anchored to its actual passage, rather than a different plant’s remedy mention.

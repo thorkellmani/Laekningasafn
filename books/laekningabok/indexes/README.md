@@ -6,7 +6,7 @@ Structured access to the historical text, separate from interpretation for a gam
 | --- | --- | --- |
 | [sections.json](sections.json) | 389 units, including 319 numbered sections, ten chapter introductions, 30 recipes, indexes, plant register and errata | Generated from the assembled transcription |
 | [plant_register.csv](plant_register.csv) | 51 printed plant-register entries, retaining Latin and `see` wording | Generated from the register |
-| [ailment_attestations.csv](ailment_attestations.csv) | 163 exact historical ailment-name occurrences and their citations | Reviewed source annotations |
+| [ailment_attestations.csv](ailment_attestations.csv) | 168 exact historical ailment-name occurrences and their citations | Reviewed source annotations |
 
 The database exposes the first two as `laekningabok_sections` and `laekningabok_plants`; this book's raw ailment names appear in `ailment_attestations`.
 
@@ -39,4 +39,4 @@ The detailed letter forms, half sign, clean misprints and formatting decisions r
 
 ## Reviewed symptom associations
 
-The shared [association catalogue](../../../catalogue/README.md#reviewed-associations) has an initial reviewed set under Qvefsótt (§117 heading, descriptions §118–119) and Hlustarverk (§185 editorial footnote). It references the raw heading attestations here, preserving source qualifications. Other candidate links remain unreviewed; do not infer them from shared section context alone.
+The shared [association catalogue](../../../catalogue/README.md#reviewed-associations) contains 433 reviewed associations from this book. Heading-based, same-unit and explicit cross-unit connections retain their exact evidence and qualifications. Five additional name occurrences anchor descriptive passages directly, including continued Fransós footnotes and the specific childhood chest-illness passage. Notes continuing alongside a new body topic do not inherit that new topic. Historical subtypes, alternatives, severity and temporal sequence are preserved; a shared section alone does not admit an association.

@@ -8,7 +8,7 @@ A reusable editorial index of symptoms, complaints and signs explicitly attested
 | --- | --- |
 | [symptoms.csv](symptoms.csv) | One stable `symptom_id` and normalized Icelandic `label` per supported concept |
 | [symptom_evidence.csv](symptom_evidence.csv) | Exact passages and page-level source references supporting those concepts |
-| [ailment_symptoms.csv](ailment_symptoms.csv) | Individually reviewed links between a historical ailment heading and symptom evidence, retaining exact scope/qualification quotes |
+| [ailment_symptoms.csv](ailment_symptoms.csv) | Individually reviewed links between a historical ailment occurrence and symptom evidence, retaining exact scope/qualification quotes |
 
 The initial index has **274 concepts and 502 distinct evidence records**. Four repeated source annotations were deduplicated during import. Every included concept has at least one direct source occurrence. The game-authored `redness_after_scratching` entry was excluded because it has no direct source link.
 
@@ -30,15 +30,43 @@ Do not add a symptom solely because it would be medically plausible, useful to a
 
 ## Reviewed associations
 
-The initial set contains **five reviewed associations** from Lækningabók: four under the historical *Qvefsótt* topic and one conditional ear-discharge passage under *Hlustarverk*. This is an initial reviewed subset, not a complete disease profile or a completed review of the source-linked candidates.
+The review of the **506 inherited association candidates** is complete for that candidate set. This is not a claim that every possible relationship in either book has been extracted.
 
-The *Qvefsótt* heading is in **§117**; the symptom descriptions are in **§118–119**. The earache entry is in **§185**, and the discharge passage belongs to its editorial footnote discussing creatures entering the ear. These distinctions are retained rather than flattening the entries into universal findings.
+| Disposition | Count |
+| --- | ---: |
+| Supported descriptive associations published | 437 |
+| Named-complaint occurrences retained as term evidence only | 62 |
+| Additional candidates excluded after contextual review | 7 |
 
-Each row references an existing historical-name attestation and an existing descriptive symptom-evidence record. `qualification_summary` is an editorial English summary; `qualification_excerpt` is an exact source span. Preserve both when displaying or exporting a relationship. A named complaint in a remedy list does not qualify as descriptive association evidence.
+The 437 associations include the five previously published entries; **432 were added**. There are 433 from Lækningabók and four from Grasnytjar. Six additional historical-name occurrences were cited at the actual descriptive passages, rather than pointing to a distant register or unrelated occurrence of the same name.
 
-The current admission checks require a source-backed governing heading, matching book/topic/chapter, no intervening topic heading, an actual cited source block in the stated section, and a qualification quote within that block. These checks cannot prove the semantic relationship by themselves. Each added association still requires reading the full passage, its conditions, alternatives and footnotes; proximity to a heading alone is insufficient.
+Each row references a historical-name attestation and a descriptive symptom-evidence record. `qualification_summary` is an editorial English summary; `qualification_excerpt` is an exact source span. Preserve both, together with the evidence's `source_context`, when displaying a relationship. The longer quotes intentionally retain alternatives, conditional treatment settings, severity, timing and historical uncertainty. A finding is not automatically present in every patient with the named complaint.
 
-Ambiguous candidates remain outside the published association table. Shared source text does not justify merging modern ailment concepts, manufacturing a complete clinical profile or assigning gameplay manifestations.
+`review_basis` describes the citation structure, not a medical confidence score:
+
+| Basis | Meaning |
+| --- | --- |
+| `heading_context` | Source heading governs the passage, within the same book, chapter and uninterrupted topic |
+| `same_unit` | Named condition and finding are explicitly connected within one indexed source unit |
+| `explicit_context` | A nearby cross-unit connection was reviewed, such as an editorial continuation, explicit comparison or subtype reference |
+
+`context_unit_ids` is a JSON array of source-unit IDs. It includes the ailment occurrence and symptom unit, plus intermediate context where needed. Resolve Lækningabók IDs against `laekningabok_sections`, Grasnytjar IDs against `plants`; their `section_content.blocks` retain the full text, block kinds and individual page locations. Read these units before shortening a relationship for display. The SQL view exposes the basis and context IDs as well as both citations. Its compatibility column `ailment_heading` contains the cited ailment passage, which may be a mention rather than a heading; `ailment_basis` distinguishes them.
+
+The checks verify page evidence, references and context structure. They do not establish meaning by co-occurrence: semantic admission requires reading the actual passage. Editorial notes are kept separate from the body topic. For example, Barka-hósti's tentative editorial identification begins in §45 and continues in §46; the Fransós note begins in §103 and continues in §105, alongside an unrelated Júngfrúr-gulu body passage. Those findings were not assigned to the intervening headings. The §128 editorial warning that purulent expectoration may originate below the diaphragm also remains available in the context unit.
+
+The additional exclusions were:
+
+| Passage | Candidate | Reason |
+| --- | --- | --- |
+| Lækningabók §77 | Irregular menses → irregular menses | Names the complaint without a separate descriptive finding |
+| §78 | Tíðateppa → absent menses | Names tídateppa without separately describing absent flow |
+| §82 | Tíðateppa → clotted menses | Passage describes irregular discharge; attaching it to stopped flow obscures the subject |
+| §85 | Weakness after blood loss → weakness | Repeats the named complaint without a separate descriptive relationship |
+| §187 | Kláði → itching | Names the complaint and proposed causes without separately describing itching |
+| §195 | Flatlús → pubic lice | Remedy instruction naming the target, without a separate descriptive relationship |
+| Grasnytjar, holds-veiki passage | Ill melting → poor digestion | The observation belongs to people with holds-veiki, not a separate poor-digestion disease profile |
+
+The source evidence remains searchable even where a relationship was excluded. Historical physiological explanations and treatment claims remain attributed source text, not established modern causes or efficacy claims. No modern ailment grouping or gameplay manifestation has been imported.
 
 ## Editing and verification
 
@@ -46,6 +74,7 @@ Edit labels and source evidence here without changing the historical text. Prese
 
 ```sh
 python3 tools/validate_catalogue.py
+python3 tools/test_catalogue.py
 ```
 
 The validator rejects undefined references, unsupported evidence kinds, missing backing passages and incorrect page locations. It checks that both the exact excerpt and its source context occur on the stated transcribed PDF page, whose heading attests the printed page. It cannot decide whether an interpretation is semantically justified; that still requires reading the passage.

@@ -28,13 +28,16 @@ def validate_associations(root, associations, evidence, page_cache):
         path = folder / 'indexes/ailment_attestations.csv'
         if path.is_file():
             attestations.update({row['id']: row for row in read_csv(path)})
-        path = folder / 'indexes/sections.json'
-        if path.is_file():
+        for name in ['sections.json', 'plant_entries.json']:
+            path = folder / 'indexes' / name
+            if not path.is_file():
+                continue
             for unit in json.loads(path.read_text()):
                 units[unit['id']] = unit
                 unit_books[unit['id']] = folder.name
-                if unit['section_number'] is not None:
-                    sections[(folder.name, str(unit['section_number']))] = unit
+                locator = unit.get('section_number') if name == 'sections.json' else unit.get('entry_number')
+                if locator is not None:
+                    sections[(folder.name, str(locator))] = unit
     ids = set()
     pairs = set()
     for row in associations:
@@ -53,24 +56,66 @@ def validate_associations(root, associations, evidence, page_cache):
             errors.append(f'Name-only evidence cannot establish an association: {rid}')
         if anchor['book_id'] != source['book']:
             errors.append(f'Association evidence comes from different books: {rid}')
-        heading = units.get(anchor['source_unit_id'])
-        target = sections.get((source['book'], source['section_number']))
-        if anchor['basis'] != 'heading' or heading is None or target is None:
-            errors.append(f'Association lacks a supported governing heading: {rid}')
             continue
-        if not heading['topic_start'] or not heading['topic_title'] or heading['topic_title'] != target['topic_title'] or heading['chapter'] != target['chapter'] or target['sequence'] < heading['sequence']:
-            errors.append(f'Association heading does not govern the symptom passage: {rid}')
-        if any(unit['topic_start'] and heading['sequence'] < unit['sequence'] <= target['sequence'] for unit in units.values() if unit_books[unit['id']] == source['book']):
-            errors.append(f'Association crosses an intervening topic heading: {rid}')
-        if not anchor['historical_name'].strip() or anchor['historical_name'] not in anchor['source_text'] or (anchor['latin_name'] and anchor['latin_name'] not in anchor['source_text']):
-            errors.append(f'Ailment name lacks backing in the cited heading: {rid}')
-        if not any(block['type'] == 'title' and block['text'] == anchor['source_text'] for block in heading['section_content']['blocks']):
-            errors.append(f'Ailment anchor is not the cited source heading: {rid}')
+        heading = units.get(anchor['source_unit_id'])
+        locator = source['section_number'] if source['book'] == 'laekningabok' else source['entry_number']
+        target = sections.get((source['book'], locator))
+        if heading is None or target is None:
+            errors.append(f'Association lacks indexed source units: {rid}')
+            continue
+        mode = row.get('review_basis')
+        try:
+            context = json.loads(row.get('context_unit_ids', ''))
+        except (TypeError, ValueError):
+            context = None
+        if (not isinstance(context, list) or not context
+                or any(not isinstance(uid, str) for uid in context)):
+            errors.append(f'Association lacks a valid context-unit list: {rid}')
+            continue
+        if (len(set(context)) != len(context)
+                or heading['id'] not in context or target['id'] not in context
+                or any(unit_books.get(uid) != source['book'] for uid in context)):
+            errors.append(f'Association context omits its evidence or crosses books: {rid}')
+        if mode == 'heading_context':
+            if anchor['basis'] != 'heading' or source['book'] != 'laekningabok':
+                errors.append(f'Association lacks a supported governing heading: {rid}')
+            elif (not heading['topic_start'] or not heading['topic_title']
+                  or heading['topic_title'] != target['topic_title']
+                  or heading['chapter'] != target['chapter']
+                  or target['sequence'] < heading['sequence']):
+                errors.append(f'Association heading does not govern the symptom passage: {rid}')
+            if any(unit.get('topic_start') and heading['sequence'] < unit['sequence'] <= target['sequence']
+                   for uid, unit in units.items() if unit_books[uid] == source['book']):
+                errors.append(f'Association crosses an intervening topic heading: {rid}')
+            if not any(block['type'] == 'title' and block['text'] == anchor['source_text']
+                       for block in heading['section_content']['blocks']):
+                errors.append(f'Ailment anchor is not the cited source heading: {rid}')
+        elif mode == 'same_unit':
+            if heading['id'] != target['id']:
+                errors.append(f'Same-unit relationship crosses source units: {rid}')
+        elif mode == 'explicit_context':
+            # Narrow cross-unit references/continued notes, individually reviewed.
+            # This checks citation structure, not semantic truth or clinical validity.
+            if (source['book'] != 'laekningabok' or heading['id'] == target['id']
+                    or heading['chapter'] != target['chapter']
+                    or not 0 < target['sequence'] - heading['sequence'] <= 3):
+                errors.append(f'Explicit context is not a nearby forward reference: {rid}')
+        else:
+            errors.append(f'Unsupported association review basis: {rid}')
+        if (not anchor['historical_name'].strip()
+                or anchor['historical_name'] not in anchor['source_text']
+                or (anchor['latin_name'] and anchor['latin_name'] not in anchor['source_text'])):
+            errors.append(f'Ailment name lacks backing in the cited passage: {rid}')
         anchor_file = (root / anchor['source_file']).resolve()
         if not any(anchor['source_text'] in page for page in page_cache.get(anchor_file, {}).get(int(anchor['pdf_page']), [])):
-            errors.append(f'Ailment heading lacks page-level source backing: {rid}')
+            errors.append(f'Ailment passage lacks page-level source backing: {rid}')
+        if not any(block['text'] == anchor['source_text']
+                   and block['pdf_page'] == int(anchor['pdf_page'])
+                   and block.get('printed_page') == int(anchor['printed_page_number'])
+                   for block in heading['section_content']['blocks']):
+            errors.append(f'Ailment attestation does not belong to its source unit: {rid}')
         if not any(block['text'] == source['source_context'] and block['pdf_page'] == int(source['pdf_page']) and block.get('printed_page') == int(source['printed_page']) for block in target['section_content']['blocks']):
-            errors.append(f'Symptom evidence does not belong to the cited section: {rid}')
+            errors.append(f'Symptom evidence does not belong to the cited source unit: {rid}')
         qualification = row['qualification_excerpt']
         if not row['qualification_summary'].strip() or not qualification.strip() or qualification not in source['source_context']:
             errors.append(f'Association qualification lacks exact source backing: {rid}')

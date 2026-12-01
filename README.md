@@ -26,10 +26,10 @@ This is a generated, portable publication of the current text and source-backed 
 | `plant_names` | 1,187 historical name records with their source lines/pages |
 | `laekningabok_sections` | 389 source units, including sections, recipes, indexes and errata |
 | `laekningabok_plants` | 51 literal plant-register entries |
-| `ailment_attestations` | 314 exact historical name occurrences, without modernized grouping |
-| `ailment_symptoms` | Five individually reviewed, qualified source associations; the broader candidate review remains incomplete |
+| `ailment_attestations` | 320 exact historical name occurrences, without modernized grouping |
+| `ailment_symptoms` | 437 reviewed, qualified source associations; all 506 inherited candidates accounted for |
 
-The `symptom_sources` view joins terms to their books and citations for lookup. The `ailment_symptom_sources` view additionally exposes the initial reviewed associations, including exact qualification quotes; these are contextual historical descriptions rather than universal disease profiles:
+The `symptom_sources` view joins terms to their books and citations for lookup. The `ailment_symptom_sources` view additionally exposes the reviewed associations, including exact qualification quotes; these are contextual historical descriptions rather than universal disease profiles:
 
 ```sql
 SELECT label, book_title, printed_page, exact_excerpt
@@ -76,7 +76,7 @@ Edit the parts listed in each `book.json`. `transcription/complete.md` is a gene
 
 ## PDFs and Git LFS
 
-PDFs, scan crops and review ZIPs use **Git LFS**. Text, metadata and tables remain normal Git files.
+PDFs and scan crops use **Git LFS**. Text, metadata and tables remain normal Git files.
 
 ```sh
 git lfs install
