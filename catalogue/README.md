@@ -71,7 +71,7 @@ The source evidence remains searchable even where a relationship was excluded. H
 
 ## Fresh extraction beyond the inherited candidates
 
-The current catalogue contains **308 concepts, 615 evidence records and 510 qualified associations**. The completed inherited-candidate review above is a historical milestone, not the current total.
+The current catalogue contains **354 concepts, 708 evidence records and 603 qualified associations**. The completed inherited-candidate review above is a historical milestone, not the current total.
 
 The first fresh pass read all **41 previously uncited sections in Lækningabók chapter I**, measured against revision `3859cab`, plus a targeted reread of §55 to resolve §56's gland reference. It added **20 concepts, 65 citations and 49 associations**. This is a bounded gap pass, not a complete rereview of every childhood section or either entire book. Existing citations do not imply exhaustive extraction of their sections. That first pass did not cover later chapters or Grasnytjar; the chapter-II continuation is recorded below.
 
@@ -85,13 +85,27 @@ Deferrals include the unnormalized names *mænusótt/opistothonus*, *galinskapur
 
 ### Chapter II continuation
 
-The next pass read **all 38 chapter-II sections (§70–107)**, including sections with inherited citations. It added **14 concepts, 48 citations and 24 relationships**, with 38 additional source-review records. Of these records, 16 have no additions, 15 have additions, and seven retain explicit deferrals. Fresh extraction now totals 80 reviewed source units: the earlier 42 plus these 38. Chapter III onwards, Grasnytjar and the still-unreviewed portions of chapter I remain outside those fresh-review claims.
+The next pass read **all 38 chapter-II sections (§70–107)**, including sections with inherited citations. It added **14 concepts, 48 citations and 24 relationships**, with 38 additional source-review records. Of these records, 16 have no additions, 15 have additions, and seven retain explicit deferrals. Fresh extraction now totals 80 reviewed source units: the earlier 42 plus these 38. The following pass continues into chapter III; Grasnytjar and the still-unreviewed portions of chapter I remain outside these fresh-review claims.
 
 Two new relationships reuse existing descriptive citations that were excluded under their former candidate subjects. In §82 the clotting description is now attached to the body passage's irregular-discharge subject, rather than its stopped-flow heading. In §85 severe weakness after bleeding is attached to the governing excessive-flow complaint, rather than a self-link from “weakness after blood loss.” The original 506-candidate audit remains a historical migration record; these new, differently anchored pairs do not retrospectively approve the rejected pairs.
 
 New distinctions include menstrual-associated pain without assuming current bleeding; blood-spitting without assuming a respiratory or vomit origin; slow versus weak versus irregular pulse; possible postpartum swelling as a proposed cause rather than a consequence of stopped flow; and suppuration without claiming visibly expelled pus. The §97 comparison has a third subject—uterine lesions—which does not inherit either historical white-discharge subtype. Negative descriptions of odor/corrosiveness in the benign form are not turned into positive signs.
 
 Bloodletting-attributed weakness and poor digestion (§72), the symptomatic-period observations (§75), humor-classified complexion/pulse descriptions (§81), and generic fainting advice (§86) remain contextual evidence without a newly invented disease label. Ordinary first/final menstruation and normal postpartum flow are not automatically treated as disease. The literal **grann-leitar** alternative in §104 and the mental/anatomical terms identified in the ledger remain unresolved where noted; they were not silently translated into green coloration, thinness, depression or modern diagnoses.
+
+### Chapter III, §108–146
+
+This pass read **all 39 sections from §108 through §146**, covering the rectal/nasal bleeding, Qvefsótt, lung/chest, Tak and throat topics. It added **46 concepts, 93 citations and 93 qualified relationships**. The ledger adds 18 records with additions, 14 with no additions, and seven with explicit deferrals. There are now 119 distinct source units in the fresh-review ledger. The rest of chapter III (§147–216), later chapters, Grasnytjar and the remaining chapter-I sections are outside this pass.
+
+The index contains both broad concepts and finer directly supported observations; these are not mutually exclusive groups or a finished taxonomy. A new dry-cough entry can coexist with an inherited general cough citation. This pass does not normalize the game's manifestation or animation tables.
+
+New distinctions include a **felt** hard object in the rectum rather than an actual object; mucus-admixed rectal blood rather than necessarily blood mixed with stool; head heaviness rather than assumed headache; and the historical **Óráð** state rather than a claim that the patient spoke confused remarks. Pulse strength, wavering feel, differences between arms and inability to feel a pulse are qualitative or palpated observations, not measured blood pressure, inferred rate irregularity or proof of cardiac arrest.
+
+Back-only and affected-side-only lying tolerance belong to different described contexts; neither becomes a universal posture or an animation instruction. Increasing urine/output and changing expectoration remain trends, not necessarily excessive volumes. The lung/chest-collection descriptions retain the §128 editorial warning that the origin may be below the diaphragm. Reported odor has no invented breath/skin route; facial heat has no invented redness; unspecified facial color change has no chosen hue. Pus color alternatives and differences between thin and thick output preserve their stages and conditions.
+
+The §138 editorial proposal **Flugtak-sótt** is kept separate from the author's narrower Tak discussion. Instrumental throat drainage, prescribed shouting/riding/steam inhalation, intentional plaster blistering and postmortem coloration are not made spontaneous live-patient manifestations. In §145 the airway-obstruction note belongs to the preceding severe throat discussion, not to the adjacent gold-ring treatment story.
+
+Deferrals include older **sina-teygjur**, **qvidar**, **sóttarsnertur/kølda**, **hvøss** eyes, anatomical **brínguteinar**, and the diagnostic meaning of historical labels such as **sullahús** and **Flugtak-sótt**. The literal observations are preserved where justified, without filling those gaps with modern diagnoses, a parasite species, a particular bone or production artwork.
 
 ## Editing and verification
 
