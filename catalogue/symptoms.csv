@@ -1,0 +1,275 @@
+symptom_id,label
+abdominal_pain,Kviðverkur
+absent_menses,Tíðateppa
+anal_itch,Kláði við endaþarm
+anal_membrane,Himna lokar endaþarmsopi
+appetite_loss,Lystarleysi
+back_pain,Bakverkur
+bad_taste,Illt bragð í munni
+belching,Ropar
+belt_rash,Útbrot sem gjörð um búk
+black_stools,Svartar hægðir
+black_wound_edges,Svartir og þykkir sárbarmar
+blanching_redness,Roði hverfur við þrýsting og kemur aftur
+bleeding_unspecified,Blæðing
+blocked_nose,Stíflað nef
+blood_clots_stools,Lifruð blóðstykki í hægðum
+blood_coats_stool,Blóð utan á hægðum
+blood_from_ears,Blóð úr eyrum
+blood_urine,Blóð í þvagi
+bloody_mucous_stools,Blóð og slím í hægðum
+bloody_purulent_output,Blóð og gröftur ganga upp eða niður
+bloody_sputum,Blóð í uppgangi
+blue_around_eyes,Blámi kringum augu
+blue_black_leg_skin,Svartblá húð á fótum
+blue_face,Blámi í andliti
+blue_lips,Bláar varir
+blue_red_skin,Blárauð húð
+blue_swollen_veins,Bláar og þrútnar æðar
+blurred_vision,Sjóndepra
+body_aches,Beinverkir
+body_coldness,Kuldi í líkama
+body_convulsions,Teygist sundur og saman í flogum
+body_swelling,Þroti í líkama
+body_wasting,Visnun líkamans
+bone_displacement,Bein færast úr réttu lagi
+bowed_legs,Bognir fætur
+bowed_spine,Boginn hryggur
+breast_swelling,Bólgin brjóst
+breath_obstruction,Andarteppa
+bruise_colours,Litabreyting í mari
+burn_scar,Ör eftir bruna
+burning_skin,Brennandi tilfinning í húð
+cannot_stand_walk,Getur hvorki staðið né gengið
+chest_discomfort,Óþægindi og þyngsli fyrir brjósti
+chest_pain,Verkur í brjósti eða síðu
+chews_objects,Nagar harða hluti
+chills,Kulda-hrollur
+clear_blisters,Gagnsæjar bólur með tærum vökva
+clear_urine,Tært þvag
+clotted_menses,"Svartlifruð, þykk og slímfull tíðablæðing"
+cold_drowsiness,Syfja
+cold_extremities,Kaldar hendur og fætur
+cold_sweat,Kaldur sviti
+confused_remarks,Talar höfuðóra
+constipation,Tregar hægðir
+cough,Hósti
+cracked_lips,Sprungnar varir
+crackling_wound,Krakandi hljóð í sári
+crusted_blisters,Bólur verða að skorpu
+crusted_head_rash,Útsláttur með hrúðri á höfði
+curdled_stools,Hægðir sem líkjast ystingi
+dark_watery_sputum,Dökkleitur vatnskenndur uppgangur
+difficult_breathing,Þungur andardráttur
+dizziness,Svimi
+drooling,Mikil slefa
+dry_blue_wound,Þurrt sár með bláu holdi kringum
+dry_lips,Þurrar varir
+dry_skin,Þurr húð
+dry_tongue,Þurr tunga
+epigastric_pain,Verkur við flagbrjósk
+exposed_skin,Húðlausir blettir
+eye_pain,Augnaverkur
+fainting,Óngvit
+fatigue,Þreyta
+fatty_urine_film,Fitukennd himna á þvagi
+fever_heat,Hiti
+finger_hand_red_swelling,Bólginn og rauður fingur eða hönd
+flared_nostrils,Útþandar nasir
+flatulence,Vindgangur
+foaming_mouth,Froða úr munni
+foot_corns,Horn á fótum
+foot_hand_swelling,Bólga í höndum eða fótum
+foot_sores,Sár á fótum
+foot_swelling,Bólgnir fætur
+foul_breath,Andfýla
+foul_sputum,Illa lyktandi uppgangur
+foul_stools,Illa lyktandi hægðir
+foul_wound_discharge,Illa lyktandi sáravökvi
+frequent_stools,Tíðar hægðir
+frost_sores,Vætlandi sár
+frothy_stools,Froða á hægðum
+frothy_urine,Froða á þvagi
+gaping_wound,Gapandi sár
+gasping,Andköf
+genital_sores,Sár á kynfærum
+green_stools,Grænleitar hægðir
+green_vomit,Grænleit uppköst
+groin_gland_swelling,Bólgnir lærkirtlar
+growing_lump,Vaxandi hnútur
+half_open_eyes_sleep,Sefur með hálfopin augu
+hand_numbness,Handadofi
+hand_warts,Vörtur á höndum
+hard_abdomen,Harður kviður
+hard_dry_wound_edges,Harðir og þurrir sárbarmar
+hard_nodular_swelling,Hörð hnútótt bólga
+hard_stools,Harðar hægðir
+head_lice_present,Lús í höfði
+head_tilt,Höfuð hallar til hliðar
+head_wound,Sár á höfði
+headache,Höfuðverkur
+hearing_loss,Heyrnardeyfa
+heartburn,Brjóstsviði
+heavy_menses,Ofmikil klæðaföll
+hiccups,Hixti
+hip_pain,Mjaðmaverkur
+hoarseness,Hæsi
+horse_collapses,Hestur fellur niður
+irregular_appetite,Óregluleg matarlyst
+irregular_menses,Óregluleg klæðaföll
+irregular_pulse,Óreglulegur æðasláttur
+itching,Kláði
+itching_skin,Kláði í húð
+joint_displacement,Skakkt liðamót
+joint_pain,Liðaverkur
+kicking_legs,Spriklar fótum
+kidney_region_pain,Nýrnaverkur
+large_abdomen,Stór eða uppblásinn kviður
+large_head,Óvenjustórt höfuð
+leg_sores_discharge,Vætlandi sár á fótum
+legs_drawn_up,Kreppir fætur að kviði
+lice_present,Lús á líkama
+limb_paralysis,Lamaður útlimur
+lip_rash,Útsláttur á vörum
+long_thick_red_uvula,"Langur, digur og rauður úfur"
+long_thin_grey_uvula,"Langur, mjór og gráleitur úfur"
+loose_stools,Þunnar hægðir
+loose_teeth,Lausar tennur
+lost_rumination,Jórturfall
+lumbar_pain,Lendarverkur
+mouth_nose_sores,Útsláttur eða sár við munn og nasir
+mouth_stays_closed,Opnar ekki munninn
+mucus_only_stools,Tómt slím án blóðs í hægðum
+muscle_cramps,Sinadráttur
+nail_shedding,Nögl losnar af
+nausea,Ógleði
+night_sweats,Sviti á nóttunni
+nipple_sores,Sár á geirvörtum
+no_feeding,Tekur enga næringu
+nose_itch,Kláði í nefi
+nosebleed,Blóð úr nösum
+numb_limbs,Dofi í útlimum
+old_sores,Gömul sár
+open_wound,Opin und í húð
+pain_on_inspiration,Verkur við innöndun
+painful_urination,Sviði við þvaglát
+pale_stools,Hvítar eða gráar hægðir
+pallor,Bleikur yfirlitur
+palpitations,Hjartsláttur
+peeling_skin,Flagnandi húð
+periungual_lesion,Mein við nögl
+persistent_cutting_pain,Viðvarandi skerandi verkur
+picks_bedclothes,Tutlar ló í rúmfötum
+poor_digestion,Ill melting
+postpartum_bleeding,Ofmikil blóðlát eftir barnburð
+progressive_ulcer,Sár étur sig út
+protruding_lower_ribs,Neðstu rif ganga út
+protruding_rectum,Útsiginn endaþarmur
+pubic_lice_present,Flatlús á húð
+puncture_wound,Stungið sár
+purulent_ear_discharge,Graftarvilsa úr eyra
+purulent_sputum,Gröftur í uppgangi
+pus_blisters,Bólur með límkenndri graftarvilsu
+pus_core,Þykkur fastur graftarnagli í kýli
+putrid_vomit,Úldin lykt af uppköstum
+rancid_vomit,Þrá lykt af uppköstum
+rapid_pulse,Hraður æðasláttur
+rash,Útsláttur
+rattling_breathing,Hrygla við öndun
+rectal_bleeding,Blóð frá endaþarmi
+rectal_urge,Þörf til hægða án þess að geta losað
+red_blue_anal_swelling,Rauðblá uppmjó bólga við endaþarm
+red_blue_face,Rauðblátt andlit
+red_cheeks,Rauðar kinnar
+red_eyes,Rauð augu
+red_face,Rauðleitt andlit
+red_gums,Rautt tannhold
+red_skin_around_wound,Roði kringum sár
+red_streak_arm,Rauður strengur upp í olnboga
+red_urine,Rautt þvag
+red_urine_sediment,Rauðleit sandvera í þvagi
+restless_sleep,Órólegur svefn
+restlessness,Órói
+restricted_tongue,Hömluð hreyfing tungu
+right_side_pain,Verkur í hægri síðu
+right_upper_swelling,Bólga undir hægri rifjaboga
+scalp_crust,Hrúður í hársverði
+scant_postpartum_flow,Of lítil eða stemmd blóðlát eftir barnburð
+scant_urine,Lítið þvag
+scrotal_protrusion,Útsig í pung
+segmented_flat_worms,"Langir, þunnir, breiðir og liðaðir ormar"
+shiny_skin_redness,Glansandi roði í húð
+shivering,Skjálfti
+short_breaths,Stuttur andardráttur
+shoulder_stiffness,Rígur milli herðablaða
+side_stabbing_pain,Stingur í síðu
+sight_loss,Sjónleysi
+sits_to_breathe,Sest upp til að ná andanum
+skin_blister,Blaðra í húð
+skin_freckles,Freknur
+skin_swelling,Bólga í húð
+skin_tear,Skinnspretta
+sleeplessness,Svefnleysi
+small_thin_worms,Litlir og mjóir ormar
+sore_gums,Sárt tannhold
+sore_throat,Særindi í hálsi
+soreness,Eymsli
+sour_belching,Súr lykt af ropum
+sour_stools,Súr lykt af hægðum
+sour_vomit,Súr lykt af uppköstum
+speech_loss,Málleysi
+staining_urine,Þvag litar gult
+stiff_fingers,Stirðir fingur
+subjective_ear_sound,Hljóð fyrir eyrum
+sunken_eyes,Inndregin augu
+swallowing_difficulty,Erfitt að kyngja
+swelling,Bólga
+swollen_eyelid,Bólgið augnlok lokar auga
+swollen_eyes,Þrútin augu
+swollen_face,Þroti í andliti
+swollen_gums,Bólgið tannhold
+swollen_hands,Bólgnir fingur og handarbök
+swollen_joints,Þrútin liðamót
+swollen_neck,Bólginn háls
+swollen_neck_veins,Þrútnar hálsæðar
+swollen_protruding_tongue,Bólgin tunga hangir út á höku
+swollen_udder_cracks,Bólga og sprungur í júgri
+teeth_grinding,Gnístir tönnum
+thick_urine,Þykkt þvag
+thigh_hip_pain,Verkur í lærum og mjöðmum
+thigh_hip_swelling,Bólga í lærum og mjöðmum
+thirst,Þorsti
+thumbs_clenched,Kreppir þumalfingur í lófa og fingur utan um
+tired_limbs,Lúnir limir og veikar sinar
+tongue_weakness,Vanmegn í tungu
+tooth_deposit,Hraðberg á tönnum
+tooth_pain,Tannverkur
+unclean_tongue,Óhrein tunga
+unconsciousness,Meðvitundarleysi
+undigested_stools,Ómelt fæða í hægðum
+unusual_cravings,Óvenjuleg matarlöngun
+urethral_discharge,Seig slímkennd vilsa úr þvagrás
+urinary_retention,Getur ekki látið þvag
+visible_worms,Ormar ganga upp eða niður
+vomiting,Uppköst
+vomits_blood,Blóðspýja
+wasting_limbs,Holdlitlir útlimir
+watery_bloody_wound_discharge,Vatnskennd blóðlituð sáravilsa
+watery_skin_discharge,Þunn vatnsglæta úr húð
+weakness,Máttleysi
+white_discharge_pressure,Hvít vilsa kemur við þrýsting
+white_genital_discharge,Hvítt slím frá móðurlífi
+white_gums,Hvítt tannhold
+white_mouth_crust,Hvít skorpa í munni
+white_mucous_tongue,Hvít og slímfull tunga
+white_stools,Hvítar hægðir
+white_yellow_throat_spot,Hvítgul bóla í hálsi
+whitish_urine,Hvítleitt þvag
+whooping_inspiration,Galandi hljóð við innöndun
+wound_bleeding,Blæðing úr sári
+wound_overgrowth,Ofholdgun í sári
+wound_swelling,Bólga við sár
+yellow_eyes,Gul augnhvíta
+yellow_skin,Gul húð
+yellow_sputum,Gulur uppgangur
+yellow_urine_sediment,Gulleitt botnfall í þvagi

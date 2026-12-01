@@ -19,6 +19,10 @@
 
 The transcription guide is the starting point for editing. The [character glossary](reference/character-glossary.md) carries the detailed source comparisons and reading decisions, including decisions that supersede earlier readings. Modern plant names do not override the scan.
 
+## Source-backed index
+
+The [shared symptom index](../../catalogue/README.md) records normalized terms with exact source passages and page references. It is a separate editorial layer; it does not alter this book's wording or import game behavior. Every added concept must have direct source backing.
+
 ## Review history
 
 The prior review records report a second visual review, a full rereview of all 305 scan pages, a dedicated glossary-image audit, and reconciliation of all 306 Latin-register rows. A further pass completed on **2026-11-16** recorded 24 local source-text corrections and no unresolved readings from that pass. This is review provenance, not a guarantee that the text contains no errors. Provisional interpretations remain labeled in the glossary.

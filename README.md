@@ -1,6 +1,6 @@
 # Transcription Depot
 
-Reviewed transcriptions of historical Icelandic books, with source scans, reading conventions and review evidence kept alongside the text.
+Reviewed transcriptions of historical Icelandic books, with source scans, reading conventions and a source-backed symptom index for lookup sites and other uses.
 
 | Book | Author | Edition | Read | Original scan |
 | --- | --- | --- | --- | --- |
@@ -25,7 +25,8 @@ books/
       back-matter/   Index, plant register, recipes, errata and closing pages
     reference/       Book-specific reading conventions
     book.json
-tools/              Text assembly and source-verification scripts
+catalogue/          Source-backed symptom terms and exact page-level evidence
+tools/              Text assembly and source/catalogue verification scripts
 ```
 
 Each book has its own structure. *Grasnytjar* is organized by plant entries rather than numbered chapters; its body, front matter, afterword and registers remain separate editable parts. *Lækningabók* is split into its ten original chapters and back matter.
@@ -60,11 +61,14 @@ python3 tools/build_transcriptions.py          # rebuild complete reading copies
 python3 tools/build_transcriptions.py --check  # detect stale assembled copies
 python3 tools/verify_sources.py               # check downloaded source binary hashes
 python3 tools/verify_sources.py --require-lfs # require all source binaries locally
+python3 tools/validate_catalogue.py           # require exact backing for every symptom
 ```
 
 Preserve historical spelling and printed mistakes unless the scan proves a transcription error. Put interpretation or modernization outside the historical text. Cite printed pages first and PDF pages second; do not silently renumber misprinted sections or insert missing ones. Consult the book's reading conventions before changing uncertain letter forms.
 
-Game-specific ailments, symptom mappings, patient manifestations and animation design are maintained in **St Vincent's Snow Patrol**, not in this repository. That project may consume these texts, but its interpretations are not part of the transcription.
+The [source-backed symptom index](catalogue/README.md) contains normalized terms and exact passages supporting them. Every concept requires direct source evidence; named complaints remain distinguished from descriptions. The index can be used independently by a historical lookup site, the game or another consumer.
+
+Authored patient manifestations, fallback rules, material-display simplifications and animation design remain in **St Vincent's Snow Patrol**. They are not source facts and are not included in this catalogue.
 
 ## Sources and acknowledgements
 

@@ -70,4 +70,4 @@ python3 tools/build_transcriptions.py --check
 python3 tools/verify_sources.py
 ```
 
-Do not add modern diagnoses, ailment–symptom links, patient manifestations or game animation design here. Those are downstream interpretations maintained in the game repository.
+Do not add modern diagnoses, patient manifestations or game animation design to the transcription. The [source-backed index](../../../catalogue/README.md) is a separate editorial layer and requires direct passages for every concept; authored gameplay interpretations remain in the game repository.

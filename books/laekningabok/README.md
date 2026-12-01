@@ -19,6 +19,10 @@
 
 The [transcription guide](transcription/README.md) explains which files to edit and how to preserve source numbering. The full [book-specific reading decisions](reference/glossary-differences.md) take precedence over applying Grasnytjar's typeface conventions by analogy.
 
+## Source-backed index
+
+The [shared symptom index](../../catalogue/README.md) records normalized terms with exact source passages and page references. It is a separate editorial layer; it does not alter this book's wording or import game behavior. Every added concept must have direct source backing.
+
 ## Review history
 
 The prior review records report transcription of all 261 pages followed by an independent word-by-word comparison with the scan. The user resolved outstanding readings on **2026-11-17 and 2026-11-18**. A 12-page sample audit on 2026-11-18 found two residual errors in approximately 3,300 words, both subsequently corrected. Further errors are corrected when found; this sample is not a guarantee about the rest of the book.

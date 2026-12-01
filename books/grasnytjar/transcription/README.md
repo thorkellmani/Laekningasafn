@@ -47,3 +47,5 @@ In particular, preserve the established **B/V heading distinction**, **Yfiar/Ýf
 4. Rebuild and check: `python3 tools/build_transcriptions.py` followed by `python3 tools/build_transcriptions.py --check`.
 
 Modern plant taxonomy, ailment mappings, fictional remedies and game manifestations belong outside this transcription.
+
+Source-backed terms may be indexed separately in [catalogue/](../../../catalogue/README.md), with exact passages and page references. A useful interpretation without direct backing is not eligible for that index.
