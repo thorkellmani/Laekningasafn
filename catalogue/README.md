@@ -2,12 +2,13 @@
 
 A reusable editorial index of symptoms, complaints and signs explicitly attested in the transcribed books. It can support a historical lookup site or other consumers. It does not contain patient behavior, animations, fallback rules or fictional interpretations.
 
-## Two tables
+## Terms, evidence and reviewed associations
 
 | File | Meaning |
 | --- | --- |
 | [symptoms.csv](symptoms.csv) | One stable `symptom_id` and normalized Icelandic `label` per supported concept |
 | [symptom_evidence.csv](symptom_evidence.csv) | Exact passages and page-level source references supporting those concepts |
+| [ailment_symptoms.csv](ailment_symptoms.csv) | Individually reviewed links between a historical ailment heading and symptom evidence, retaining exact scope/qualification quotes |
 
 The initial index has **274 concepts and 502 distinct evidence records**. Four repeated source annotations were deduplicated during import. Every included concept has at least one direct source occurrence. The game-authored `redness_after_scratching` entry was excluded because it has no direct source link.
 
@@ -26,6 +27,18 @@ Only add a concept when a passage directly supports it. Every evidence record mu
 A `named_complaint` occurrence proves only that the complaint is named there, often in a remedy list. It does not establish a fuller symptom profile, remedy efficacy, or any neighboring complaint as an associated symptom. A description also retains its historical context; it is not automatically a modern diagnosis.
 
 Do not add a symptom solely because it would be medically plausible, useful to a game, implied by a proposed behavior, or adjacent to another term in a list. Do not replace an observable source statement with an inferred internal condition. Broader interpretations need their own explicitly separated work.
+
+## Reviewed associations
+
+The initial set contains **five reviewed associations** from Lækningabók: four under the historical *Qvefsótt* topic and one conditional ear-discharge passage under *Hlustarverk*. This is an initial reviewed subset, not a complete disease profile or a completed review of the source-linked candidates.
+
+The *Qvefsótt* heading is in **§117**; the symptom descriptions are in **§118–119**. The earache entry is in **§185**, and the discharge passage belongs to its editorial footnote discussing creatures entering the ear. These distinctions are retained rather than flattening the entries into universal findings.
+
+Each row references an existing historical-name attestation and an existing descriptive symptom-evidence record. `qualification_summary` is an editorial English summary; `qualification_excerpt` is an exact source span. Preserve both when displaying or exporting a relationship. A named complaint in a remedy list does not qualify as descriptive association evidence.
+
+The current admission checks require a source-backed governing heading, matching book/topic/chapter, no intervening topic heading, an actual cited source block in the stated section, and a qualification quote within that block. These checks cannot prove the semantic relationship by themselves. Each added association still requires reading the full passage, its conditions, alternatives and footnotes; proximity to a heading alone is insufficient.
+
+Ambiguous candidates remain outside the published association table. Shared source text does not justify merging modern ailment concepts, manufacturing a complete clinical profile or assigning gameplay manifestations.
 
 ## Editing and verification
 
@@ -49,4 +62,4 @@ These editorial annotations are covered by the repository's CC0 dedication. Sour
 
 ## SQLite publication
 
-The same terms and evidence are included with the book text in [data/transcription-depot.sqlite3](../data/transcription-depot.sqlite3). The `symptom_sources` view provides a joined lookup. The CSVs are the editable annotation source; the database is regenerated with `python3 tools/build_database.py`, and checked with `python3 tools/build_database.py --check`.
+The same terms and evidence are included with the book text in [data/transcription-depot.sqlite3](../data/transcription-depot.sqlite3). The `symptom_sources` view provides a joined term lookup; `ailment_symptom_sources` includes the reviewed relationships and their qualifications. The CSVs are the editable annotation source; the database is regenerated with `python3 tools/build_database.py`, and checked with `python3 tools/build_database.py --check`.

@@ -16,6 +16,67 @@ def read_csv(path):
         return list(csv.DictReader(stream))
 
 
+def validate_associations(root, associations, evidence, page_cache):
+    """Verify references and scope evidence; semantic review remains manual."""
+    errors = []
+    evidence_by_id = {row['evidence_id']: row for row in evidence}
+    attestations = {}
+    units = {}
+    unit_books = {}
+    sections = {}
+    for folder in sorted((root / 'books').iterdir()):
+        path = folder / 'indexes/ailment_attestations.csv'
+        if path.is_file():
+            attestations.update({row['id']: row for row in read_csv(path)})
+        path = folder / 'indexes/sections.json'
+        if path.is_file():
+            for unit in json.loads(path.read_text()):
+                units[unit['id']] = unit
+                unit_books[unit['id']] = folder.name
+                if unit['section_number'] is not None:
+                    sections[(folder.name, str(unit['section_number']))] = unit
+    ids = set()
+    pairs = set()
+    for row in associations:
+        rid = row['association_id']
+        pair = (row['ailment_attestation_id'], row['symptom_evidence_id'])
+        if not rid or rid in ids or pair in pairs:
+            errors.append(f'Duplicate or empty association: {rid}')
+        ids.add(rid)
+        pairs.add(pair)
+        anchor = attestations.get(pair[0])
+        source = evidence_by_id.get(pair[1])
+        if anchor is None or source is None:
+            errors.append(f'Association has an unknown evidence reference: {rid}')
+            continue
+        if source['evidence_basis'] != 'description':
+            errors.append(f'Name-only evidence cannot establish an association: {rid}')
+        if anchor['book_id'] != source['book']:
+            errors.append(f'Association evidence comes from different books: {rid}')
+        heading = units.get(anchor['source_unit_id'])
+        target = sections.get((source['book'], source['section_number']))
+        if anchor['basis'] != 'heading' or heading is None or target is None:
+            errors.append(f'Association lacks a supported governing heading: {rid}')
+            continue
+        if not heading['topic_start'] or not heading['topic_title'] or heading['topic_title'] != target['topic_title'] or heading['chapter'] != target['chapter'] or target['sequence'] < heading['sequence']:
+            errors.append(f'Association heading does not govern the symptom passage: {rid}')
+        if any(unit['topic_start'] and heading['sequence'] < unit['sequence'] <= target['sequence'] for unit in units.values() if unit_books[unit['id']] == source['book']):
+            errors.append(f'Association crosses an intervening topic heading: {rid}')
+        if not anchor['historical_name'].strip() or anchor['historical_name'] not in anchor['source_text'] or (anchor['latin_name'] and anchor['latin_name'] not in anchor['source_text']):
+            errors.append(f'Ailment name lacks backing in the cited heading: {rid}')
+        if not any(block['type'] == 'title' and block['text'] == anchor['source_text'] for block in heading['section_content']['blocks']):
+            errors.append(f'Ailment anchor is not the cited source heading: {rid}')
+        anchor_file = (root / anchor['source_file']).resolve()
+        if not any(anchor['source_text'] in page for page in page_cache.get(anchor_file, {}).get(int(anchor['pdf_page']), [])):
+            errors.append(f'Ailment heading lacks page-level source backing: {rid}')
+        if not any(block['text'] == source['source_context'] and block['pdf_page'] == int(source['pdf_page']) and block.get('printed_page') == int(source['printed_page']) for block in target['section_content']['blocks']):
+            errors.append(f'Symptom evidence does not belong to the cited section: {rid}')
+        qualification = row['qualification_excerpt']
+        if not row['qualification_summary'].strip() or not qualification.strip() or qualification not in source['source_context']:
+            errors.append(f'Association qualification lacks exact source backing: {rid}')
+    return errors
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path(__file__).resolve().parents[1])
@@ -25,6 +86,7 @@ def main():
     folder = args.catalogue or root / 'catalogue'
     symptoms = read_csv(folder / 'symptoms.csv')
     evidence = read_csv(folder / 'symptom_evidence.csv')
+    associations = read_csv(folder / 'ailment_symptoms.csv')
     errors = []
     labels = {}
     for row in symptoms:
@@ -89,11 +151,12 @@ def main():
             backed.add(sid)
     for sid in sorted(set(labels) - backed):
         errors.append(f'Symptom has no valid direct source evidence: {sid}')
+    errors.extend(validate_associations(root, associations, evidence, page_cache))
     for error in errors[:30]:
         print('ERROR:', error)
     if len(errors) > 30:
         print(f'... {len(errors) - 30} additional errors')
-    print(f'{len(symptoms)} symptoms; {len(evidence)} evidence records; {len(errors)} errors.')
+    print(f'{len(symptoms)} symptoms; {len(evidence)} evidence records; {len(associations)} reviewed associations; {len(errors)} errors.')
     return int(bool(errors))
 
 

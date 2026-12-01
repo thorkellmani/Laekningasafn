@@ -155,8 +155,34 @@ CREATE TABLE ailment_attestations (
 CREATE INDEX ailment_attestations_name ON ailment_attestations(historical_name);
 """
 
+ASSOCIATION_SCHEMA = """
+CREATE TABLE ailment_symptoms (
+ association_id TEXT PRIMARY KEY,
+ ailment_attestation_id TEXT NOT NULL REFERENCES ailment_attestations(id),
+ symptom_evidence_id TEXT NOT NULL REFERENCES symptom_evidence(evidence_id),
+ qualification_summary TEXT NOT NULL,
+ qualification_excerpt TEXT NOT NULL,
+ UNIQUE (ailment_attestation_id, symptom_evidence_id)
+);
+CREATE VIEW ailment_symptom_sources AS
+ SELECT r.association_id, a.historical_name, a.latin_name,
+        s.symptom_id, s.label AS symptom, b.title AS book_title,
+        e.printed_page, e.pdf_page, e.section_number, e.exact_excerpt,
+        r.qualification_summary, r.qualification_excerpt,
+        e.source_context, e.source_file,
+        a.printed_page_number AS ailment_printed_page,
+        a.source_text AS ailment_heading
+ FROM ailment_symptoms r
+ JOIN ailment_attestations a ON a.id = r.ailment_attestation_id
+ JOIN symptom_evidence e ON e.evidence_id = r.symptom_evidence_id
+ JOIN symptoms s ON s.symptom_id = e.symptom_id
+ JOIN books b ON b.id = e.book;
+"""
+COLUMNS['ailment_symptoms'] = ('association_id','ailment_attestation_id','symptom_evidence_id','qualification_summary','qualification_excerpt')
+
 ORDER = {'books':'id','text_parts':'book_id, position','pages':'book_id, pdf_page','symptoms':'symptom_id','symptom_evidence':'evidence_id'}
 ORDER.update({'plants':'sequence','plant_names':'id','laekningabok_sections':'sequence','laekningabok_plants':'sequence','ailment_attestations':'id'})
+ORDER['ailment_symptoms'] = 'association_id'
 
 
 def read_csv(path):
@@ -204,6 +230,8 @@ def expected_rows(root):
             if isinstance(values.get('section_content'),dict):
                 values['section_content']=json.dumps(values['section_content'],ensure_ascii=False)
             records[table].append(tuple(values[column] for column in COLUMNS[table]))
+    for row in read_csv(root / 'catalogue/ailment_symptoms.csv'):
+        records['ailment_symptoms'].append(tuple(row[column] for column in COLUMNS['ailment_symptoms']))
     return records
 
 
@@ -224,6 +252,8 @@ def check_database(path, expected):
             raise ValueError('Database contains unsupported symptoms')
         if database.execute('SELECT count(*) FROM symptom_sources').fetchone()[0] != len(expected['symptom_evidence']):
             raise ValueError('Source lookup view has incomplete evidence')
+        if database.execute('SELECT count(*) FROM ailment_symptom_sources').fetchone()[0] != len(expected['ailment_symptoms']):
+            raise ValueError('Association lookup view has incomplete evidence')
 
 
 def main():
@@ -250,7 +280,7 @@ def main():
         temporary = Path(stream.name)
     try:
         with closing(sqlite3.connect(temporary)) as database:
-            database.executescript(SCHEMA+(root/'tools/source_schema.sql').read_text()+ATTESTATION_SCHEMA)
+            database.executescript(SCHEMA+(root/'tools/source_schema.sql').read_text()+ATTESTATION_SCHEMA+ASSOCIATION_SCHEMA)
             for table, columns in COLUMNS.items():
                 database.executemany(f'INSERT INTO {table} ({", ".join(columns)}) VALUES ({", ".join("?" for _ in columns)})',expected[table])
             database.commit()

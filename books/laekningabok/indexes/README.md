@@ -36,3 +36,7 @@ Ordered JSON blocks preserve their original wording and page. Stable UUIDs are r
 - Do not infer a disease profile or treatment efficacy from an incidental name or remedy indication. Whole-term, exact-block and page checks are required for added attestations.
 
 The detailed letter forms, half sign, clean misprints and formatting decisions remain in [transcription/README.md](../transcription/README.md) and the linked [book-specific rulings](../reference/glossary-differences.md).
+
+## Reviewed symptom associations
+
+The shared [association catalogue](../../../catalogue/README.md#reviewed-associations) has an initial reviewed set under Qvefsótt (§117 heading, descriptions §118–119) and Hlustarverk (§185 editorial footnote). It references the raw heading attestations here, preserving source qualifications. Other candidate links remain unreviewed; do not infer them from shared section context alone.

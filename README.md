@@ -27,8 +27,9 @@ This is a generated, portable publication of the current text and source-backed 
 | `laekningabok_sections` | 389 source units, including sections, recipes, indexes and errata |
 | `laekningabok_plants` | 51 literal plant-register entries |
 | `ailment_attestations` | 314 exact historical name occurrences, without modernized grouping |
+| `ailment_symptoms` | Five individually reviewed, qualified source associations; the broader candidate review remains incomplete |
 
-The `symptom_sources` view joins terms to their books and citations for lookup:
+The `symptom_sources` view joins terms to their books and citations for lookup. The `ailment_symptom_sources` view additionally exposes the initial reviewed associations, including exact qualification quotes; these are contextual historical descriptions rather than universal disease profiles:
 
 ```sql
 SELECT label, book_title, printed_page, exact_excerpt
