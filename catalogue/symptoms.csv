@@ -8,6 +8,7 @@ back_pain,Bakverkur
 bad_taste,Illt bragð í munni
 belching,Ropar
 belt_rash,Útbrot sem gjörð um búk
+birth_site_swelling,Þroti á fæðingarstað
 black_stools,Svartar hægðir
 black_wound_edges,Svartir og þykkir sárbarmar
 blanching_redness,Roði hverfur við þrýsting og kemur aftur
@@ -22,6 +23,7 @@ bloody_purulent_output,Blóð og gröftur ganga upp eða niður
 bloody_sputum,Blóð í uppgangi
 blue_around_eyes,Blámi kringum augu
 blue_black_leg_skin,Svartblá húð á fótum
+blue_complexion,Bláleitur yfirlitur
 blue_face,Blámi í andliti
 blue_lips,Bláar varir
 blue_red_skin,Blárauð húð
@@ -39,6 +41,7 @@ breast_swelling,Bólgin brjóst
 breath_obstruction,Andarteppa
 bruise_colours,Litabreyting í mari
 burn_scar,Ör eftir bruna
+burning_pain,Brennandi verkur
 burning_skin,Brennandi tilfinning í húð
 cannot_rise,Getur ekki staðið upp
 cannot_stand_walk,Getur hvorki staðið né gengið
@@ -74,6 +77,7 @@ dry_lips,Þurrar varir
 dry_skin,Þurr húð
 dry_tongue,Þurr tunga
 epigastric_pain,Verkur við flagbrjósk
+exercise_intolerance,Örmagnast við litla áreynslu
 exposed_skin,Húðlausir blettir
 eye_pain,Augnaverkur
 fainting,Óngvit
@@ -101,7 +105,9 @@ frothy_stools,Froða á hægðum
 frothy_urine,Froða á þvagi
 gaping_wound,Gapandi sár
 gasping,Andköf
+genital_pain,Verkur í kynfærum
 genital_sores,Sár á kynfærum
+green_complexion,Grænleitur yfirlitur
 green_stools,Grænleitar hægðir
 green_vomit,Grænleit uppköst
 groin_gland_swelling,Bólgnir lærkirtlar
@@ -148,6 +154,7 @@ loose_teeth,Lausar tennur
 lost_rumination,Jórturfall
 loud_sounds,Hávær hljóð
 lumbar_pain,Lendarverkur
+menstrual_pain,Verkir í tengslum við tíðir
 mouth_crust,Hrúður á munnbólum
 mouth_nose_sores,Útsláttur eða sár við munn og nasir
 mouth_stays_closed,Opnar ekki munninn
@@ -164,6 +171,7 @@ numb_limbs,Dofi í útlimum
 old_sores,Gömul sár
 open_wound,Opin und í húð
 pain_on_inspiration,Verkur við innöndun
+pain_radiates_to_thigh,Verkur leggur niður í læri
 painful_urination,Sviði við þvaglát
 pale_stools,Hvítar eða gráar hægðir
 pallor,Bleikur yfirlitur
@@ -180,6 +188,7 @@ protruding_rectum,Útsiginn endaþarmur
 pubic_lice_present,Flatlús á húð
 puncture_wound,Stungið sár
 purulent_ear_discharge,Graftarvilsa úr eyra
+purulent_genital_discharge,Graftarkennd útferð
 purulent_sputum,Gröftur í uppgangi
 pus_blisters,Bólur með límkenndri graftarvilsu
 pus_core,Þykkur fastur graftarnagli í kýli
@@ -223,6 +232,7 @@ skin_swelling,Bólga í húð
 skin_tear,Skinnspretta
 sleeplessness,Svefnleysi
 slimy_blood,Slímríkt blóð
+slow_pulse,Hægur púls
 small_thin_worms,Litlir og mjóir ormar
 sore_gums,Sárt tannhold
 sore_throat,Særindi í hálsi
@@ -231,10 +241,12 @@ sour_belching,Súr lykt af ropum
 sour_stools,Súr lykt af hægðum
 sour_vomit,Súr lykt af uppköstum
 speech_loss,Málleysi
+spits_blood,Spýtir blóði
 staining_urine,Þvag litar gult
 stiff_fingers,Stirðir fingur
 subjective_ear_sound,Hljóð fyrir eyrum
 sunken_eyes,Inndregin augu
+suppurating_breast_lesion,Gröftur myndast í brjóstmeini
 swallowing_difficulty,Erfitt að kyngja
 swelling,Bólga
 swollen_eyelid,Bólgið augnlok lokar auga
@@ -267,12 +279,14 @@ undigested_stools,Ómelt fæða í hægðum
 unusual_cravings,Óvenjuleg matarlöngun
 urethral_discharge,Seig slímkennd vilsa úr þvagrás
 urinary_retention,Getur ekki látið þvag
+viscous_genital_discharge,Seig útferð
 visible_worms,Ormar ganga upp eða niður
 vomiting,Uppköst
 vomits_blood,Blóðspýja
 wasting_limbs,Holdlitlir útlimir
 watery_bloody_wound_discharge,Vatnskennd blóðlituð sáravilsa
 watery_skin_discharge,Þunn vatnsglæta úr húð
+weak_pulse,Linn púls
 weakness,Máttleysi
 white_discharge_pressure,Hvít vilsa kemur við þrýsting
 white_genital_discharge,Hvítt slím frá móðurlífi
