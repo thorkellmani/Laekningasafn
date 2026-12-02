@@ -20,15 +20,15 @@ This is a generated, portable publication of the current text and source-backed 
 | `books` | Edition metadata, source links and scan checksums |
 | `text_parts` | The editable transcription parts, in order |
 | `pages` | All 566 transcribed PDF pages, with printed labels and text |
-| `symptoms` | The 400 directly supported normalized terms |
-| `symptom_evidence` | Their 810 exact page-level source records |
+| `symptoms` | The 494 directly supported normalized terms |
+| `symptom_evidence` | Their 1,026 exact page-level source records |
 | `plants` | 216 Grasnytjar source entries and cross-references |
 | `plant_names` | 1,187 historical name records with their source lines/pages |
 | `laekningabok_sections` | 389 source units, including sections, recipes, indexes and errata |
 | `laekningabok_plants` | 51 literal plant-register entries |
-| `ailment_attestations` | 342 exact historical name occurrences, without modernized grouping |
-| `ailment_symptoms` | 700 reviewed, qualified source associations; includes 263 from fresh extraction |
-| `source_reviews` | 188 bounded source-review records, including explicit deferrals and passages with no additions |
+| `ailment_attestations` | 349 exact historical name occurrences, without modernized grouping |
+| `ailment_symptoms` | 792 reviewed, qualified source associations; includes 355 from fresh extraction |
+| `source_reviews` | 605 bounded source-review records, including explicit deferrals and passages with no additions |
 
 The `symptom_sources` view joins terms to their books and citations for lookup. The `ailment_symptom_sources` view additionally exposes the reviewed associations, including exact qualification quotes; these are contextual historical descriptions rather than universal disease profiles:
 
@@ -110,7 +110,7 @@ python3 tools/build_database.py --check       # verify the downloadable database
 
 Preserve historical spelling and printed mistakes unless the scan proves a transcription error. Put interpretation or modernization outside the historical text. Cite printed pages first and PDF pages second; do not silently renumber misprinted sections or insert missing ones. Consult the book's reading conventions before changing uncertain letter forms.
 
-The per-book [Grasnytjar indexes](books/grasnytjar/indexes/README.md) and [Lækningabók indexes](books/laekningabok/indexes/README.md) expose historical entries, names, recipes and directly cited ailment-name occurrences. The [source-backed symptom index](catalogue/README.md) contains normalized terms and exact passages supporting them. Every concept requires direct source evidence; named complaints remain distinguished from descriptions. The index can be used independently by a historical lookup site, the game or another consumer.
+The per-book [Grasnytjar indexes](books/grasnytjar/indexes/README.md) and [Lækningabók indexes](books/laekningabok/indexes/README.md) expose historical entries, names, recipes and directly cited ailment-name occurrences. The [source-backed symptom index](catalogue/README.md) contains normalized terms and exact passages supporting them. Every concept requires direct source evidence; descriptions, named complaints and diagnostic question prompts remain distinguished. The fresh extraction pass covers all 389 indexed Lækningabók units and all 216 Grasnytjar entries/cross-references; the Grasnytjar afterword supplies six additional page-cited records. Explicit deferrals remain documented; this is not a claim that historical meanings or modern classifications are settled. The index can be used independently by a historical lookup site, the game or another consumer.
 
 Authored patient manifestations, fallback rules, material-display simplifications and animation design remain in **St Vincent's Snow Patrol**. They are not source facts and are not included in this catalogue.
 

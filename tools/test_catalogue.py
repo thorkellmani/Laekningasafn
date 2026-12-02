@@ -43,6 +43,12 @@ class AssociationValidationTests(unittest.TestCase):
         self.rows[0]['symptom_evidence_id'] = source['evidence_id']
         self.reject('Name-only evidence cannot establish an association')
 
+    def test_question_prompt_evidence(self):
+        evidence = read_csv(ROOT / 'catalogue/symptom_evidence.csv')
+        source = next(e for e in evidence if e['evidence_basis'] == 'question_prompt')
+        self.rows[0]['symptom_evidence_id'] = source['evidence_id']
+        self.reject('Question-prompt evidence cannot establish an association')
+
     def test_duplicate_association(self):
         self.rows.append(dict(self.rows[0]))
         self.reject('Duplicate or empty association')

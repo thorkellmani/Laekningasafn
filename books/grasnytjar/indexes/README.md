@@ -6,7 +6,7 @@ Structured access to the reviewed historical text. These files contain source en
 | --- | --- | --- |
 | [plant_entries.json](plant_entries.json) | 216 units: 190 numbered entries, one unnumbered entry, 25 printed cross-references | Generated from the transcription |
 | [plant_names.csv](plant_names.csv) | 1,187 historical name records in Icelandic, Latin, Danish, Norwegian, German and Swedish | Generated from the text and reviewed Latin-reference CSV |
-| [ailment_attestations.csv](ailment_attestations.csv) | 152 cited historical ailment-name occurrences | Reviewed source annotations; update with direct backing |
+| [ailment_attestations.csv](ailment_attestations.csv) | 153 cited historical ailment-name occurrences | Reviewed source annotations; update with direct backing |
 
 The same records are published in the depot database as `plants`, `plant_names` and the Grasnytjar rows of `ailment_attestations`. The JSON preserves ordered source blocks with printed/PDF page locations.
 
@@ -44,4 +44,16 @@ These raw occurrences do not import the game's modernized ailment labels or edit
 
 For transcription conventions and known glyph/numbering problems, start with [transcription/README.md](../transcription/README.md) and its linked character glossary.
 
-The shared [association catalogue](../../../catalogue/README.md#reviewed-associations) includes four reviewed links from this book: loss of rumination in livestock, poor digestion and sluggish stools in people with holds-veiki, and the horse-collapse definition called trøll-ridinn. They preserve the source’s conditions and attributions without adopting treatment efficacy or supernatural explanations. The holds-veiki observation is anchored to its actual passage, rather than a different plant’s remedy mention.
+The shared [association catalogue](../../../catalogue/README.md#reviewed-associations) includes five reviewed links from this book: loss of rumination in livestock, poor digestion and sluggish stools in people with holds-veiki, the horse-collapse definition called trøll-ridinn, and historically moldy-feed-associated rattling in livestock. They preserve the source’s conditions and attributions without adopting treatment efficacy or supernatural explanations. The holds-veiki observation is anchored to its actual passage, rather than a different plant’s remedy mention.
+
+## Extraction pass completed
+
+All 216 plant-entry/indexed cross-reference units have records in `catalogue/source_review.csv`: 190 numbered entries, unnumbered Sína and 25 cross-references. The pass adds 11 concepts, 46 citations and one qualified livestock lung-illness/rattling link. Other new evidence keeps historical remedy indications, anecdotes and attributed adverse effects separate. No plant names or earlier records were normalized again.
+
+Distinguish actual patient effects from plant properties: dye colors, aromatic herbs, spoiled food, burning seaweed and moldy hay are not automatically patient coloration, breath odor, bad mouth taste or a specific disease. The near-blindness anecdote (§96) follows an eye application and later improves; it does not establish complete permanent blindness. Open bowel effects can be dietary/treatment effects, and animal findings retain their species. Older stird augu, svefn-letta, glám-skygnir and sexual-function wording remain deferred where noted.
+
+The front matter (PDF 1–15) supplies publication and scope information, rather than additional specific patient findings. The registers (PDF 254–295) are navigation/name/claimed-use tables, not independent evidence of disease profiles. The closing letter (PDF 296–301) mentions the author's reduced working strength and three fingers holding a pen; it does not prove amputation or loss of seven fingers. Blank leaves and bindings add no findings.
+
+The afterword (PDF 247–253) was also inspected and adds six exact page-level citations to the shared evidence CSV. These lie outside `plant_entries.json`, so their entry locators are blank and they are not counted among the 216 ledger units. No ailment link or fabricated entry ID was created. Its venesection blood description spans PDF 251–252, whose printed labels are 136–137 [sic]. Black/clotted blood and the salty liquid above it remain sample observations with historical claims intact. Named memory loss/ofsvefn and chewing-attributed mucus/mouth warmth do not become modern diagnoses or authored patient animations.
+
+The evidence table still requires numeric printed-page values. Any future candidate on an unnumbered leaf must be held until that limitation is addressed; do not substitute the PDF number as a printed number.

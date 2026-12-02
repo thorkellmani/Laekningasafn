@@ -59,7 +59,7 @@ CREATE TABLE symptom_evidence (
  printed_section_label TEXT,
  entry_number INTEGER,
  printed_entry_label TEXT,
- evidence_basis TEXT NOT NULL CHECK (evidence_basis IN ('description', 'named_complaint')),
+ evidence_basis TEXT NOT NULL CHECK (evidence_basis IN ('description', 'named_complaint', 'question_prompt')),
  exact_excerpt TEXT NOT NULL,
  source_context TEXT NOT NULL,
  FOREIGN KEY (book, pdf_page) REFERENCES pages(book_id, pdf_page)

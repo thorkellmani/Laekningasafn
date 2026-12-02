@@ -23,7 +23,7 @@ Only add a concept when a passage directly supports it. Every evidence record mu
 - The printed page and PDF page.
 - The source section or plant-entry locator where available.
 - An exact excerpt and its source context.
-- The limited kind of evidence: `description` or `named_complaint`.
+- The limited kind of evidence: `description`, `named_complaint` or `question_prompt`.
 
 A `named_complaint` occurrence proves only that the complaint is named there, often in a remedy list. It does not establish a fuller symptom profile, remedy efficacy, or any neighboring complaint as an associated symptom. A description also retains its historical context; it is not automatically a modern diagnosis.
 
@@ -71,11 +71,11 @@ The source evidence remains searchable even where a relationship was excluded. H
 
 ## Fresh extraction beyond the inherited candidates
 
-The current catalogue contains **400 concepts, 810 evidence records and 700 qualified associations**. The completed inherited-candidate review above is a historical milestone, not the current total.
+The current catalogue contains **494 concepts, 1,026 evidence records and 792 qualified associations**. The completed inherited-candidate review above is a historical milestone, not the current total.
 
 The first fresh pass read all **41 previously uncited sections in Lækningabók chapter I**, measured against revision `3859cab`, plus a targeted reread of §55 to resolve §56's gland reference. It added **20 concepts, 65 citations and 49 associations**. This is a bounded gap pass, not a complete rereview of every childhood section or either entire book. Existing citations do not imply exhaustive extraction of their sections. That first pass did not cover later chapters or Grasnytjar; the chapter-II continuation is recorded below.
 
-The source-review ledger records 42 units: 20 with no additions, 16 with additions and six with explicit deferrals. Absence from the ledger makes no fresh-review claim. The `review_scope` identifies the bounded pass; `review_status` is not user approval or a medical confidence score. `reviewed_with_deferrals` means the source was read but a meaning or subject link remains held back, as described in `notes`. The JSON arrays in `evidence_ids` and `association_ids` list the evidence referenced and relationships added by that pass for the unit. Evidence IDs may be reused from an earlier extraction; they are not necessarily new citations. The same records appear in the database's `source_reviews` table.
+At the first milestone, the source-review ledger recorded 42 units: 20 with no additions, 16 with additions and six with explicit deferrals. Absence from the ledger makes no fresh-review claim. The `review_scope` identifies the bounded pass; `review_status` is not user approval or a medical confidence score. `reviewed_with_deferrals` means the source was read but a meaning or subject link remains held back, as described in `notes`. The JSON arrays in `evidence_ids` and `association_ids` list the evidence referenced and relationships added by that pass for the unit. Evidence IDs may be reused from an earlier extraction; they are not necessarily new citations. The same records appear in the database's `source_reviews` table.
 
 Sixteen new citations have **no ailment association**. Examples include the unexplained adult fainting case in the §31 editorial note, sour-milk/stomach observations without an invented modern diagnosis, and curdled milk in induced vomit. Likewise, worms seen only after stool stood for days are not relabeled as worms observed passing from a patient. The latter has its own literal observation concept, separate from `visible_worms`, whose existing label denotes worms passing up or down.
 
@@ -85,7 +85,7 @@ Deferrals include the unnormalized names *mænusótt/opistothonus*, *galinskapur
 
 ### Chapter II continuation
 
-The next pass read **all 38 chapter-II sections (§70–107)**, including sections with inherited citations. It added **14 concepts, 48 citations and 24 relationships**, with 38 additional source-review records. Of these records, 16 have no additions, 15 have additions, and seven retain explicit deferrals. Fresh extraction now totals 80 reviewed source units: the earlier 42 plus these 38. The following pass continues into chapter III; Grasnytjar and the still-unreviewed portions of chapter I remain outside these fresh-review claims.
+The next pass read **all 38 chapter-II sections (§70–107)**, including sections with inherited citations. It added **14 concepts, 48 citations and 24 relationships**, with 38 additional source-review records. Of these records, 16 have no additions, 15 have additions, and seven retain explicit deferrals. That milestone brought fresh extraction to 80 reviewed source units: the earlier 42 plus these 38. At that milestone, Grasnytjar and the remaining chapter-I sections were outside the fresh-review claim; later passes below complete them.
 
 Two new relationships reuse existing descriptive citations that were excluded under their former candidate subjects. In §82 the clotting description is now attached to the body passage's irregular-discharge subject, rather than its stopped-flow heading. In §85 severe weakness after bleeding is attached to the governing excessive-flow complaint, rather than a self-link from “weakness after blood loss.” The original 506-candidate audit remains a historical migration record; these new, differently anchored pairs do not retrospectively approve the rejected pairs.
 
@@ -109,13 +109,33 @@ Deferrals include older **sina-teygjur**, **qvidar**, **sóttarsnertur/kølda**,
 
 ### Chapter III, §147–216
 
-The continuation read **69 sections (§147–216; no §162 is printed)** and adds **46 concepts, 102 citations and 97 qualified relationships**. All 108 main sections of chapter III have now been read for this extraction pass; this is extraction from the existing transcription, not a new transcription or an approval of every interpretation. The ledger now covers 188 main sections across chapters I–III. Remaining chapter-I sections, chapters IV–X and Grasnytjar remain to be processed.
+The continuation read **69 sections (§147–216; no §162 is printed)** and adds **46 concepts, 102 citations and 97 qualified relationships**. All 108 main sections of chapter III have now been read for this extraction pass; this is extraction from the existing transcription, not a new transcription or an approval of every interpretation. At that milestone the ledger covered 188 main sections across chapters I–III; the subsequent passes below complete the indexed coverage.
 
 Direct additions include hard-only wound edges, difficulty evacuating stool and hand assistance, rectal pressure and blood/pus admixture, transient warning symptoms, passive limb drop on lifting, source-defined distributions of paralysis, difficulty using fingers for small tasks, and changing stool/pulse/awareness findings. These are observations explicitly in the text; they do not create gameplay animations, examination mechanics or a modern diagnosis.
 
 Material and scope distinctions remain explicit: yellow nails (§201) are evidence-only because the source warns that yellow appearance alone does not establish Gula. White urine sediment is not whiteness of the entire urine sample. Staining sweat has an unspecified stain color. Complete disappearance of yellow color is not automatically recovery. Eye soreness does not assert intraocular pain; felt coldness does not establish cold skin on touch. A perceived narrow-tube passage does not establish a stone passing. The late soft-center/hard-rim swelling remains a conditional finding, not a proved stone or abscess.
 
 Some observations have no new ailment link, including a separate calf-ulcer example, thin/weak hospital patients of unspecified diagnosis, nonspecific stomach contractions/upward fluid, ear pain without a redundant self-profile, and convalescent weak limbs. Existing entries and transcribed wording are preserved. Older words and causal claims noted as deferred remain in context rather than being silently mapped to speech, a temperature measurement, a modern stroke subtype or a new anatomy model.
+
+### Remaining Lækningabók extraction completed
+
+Chapter IV (§217–272) adds **36 concepts, 61 citations and 57 qualified links** across all 56 sections. Chapters V–X (§273–320) add **26 concepts, 76 citations and nine links** across 48 sections. The remaining 27 chapter-I sections add **15 concepts, 27 citations and 25 links**. These are additions to the existing transcription-based index; no source text or earlier catalogue record was rewritten.
+
+All **319 numbered sections** and **70 other indexed units** now have extraction-ledger records. Titles, registers and recipe lists generally add no descriptive findings. One incidental preface report of sight loss (PDF 10, printed VI) is explicitly deferred because the current symptom-evidence schema requires numeric printed pages. No fabricated Arabic page number was substituted. The review is complete as a bounded extraction pass, with unresolved readings/relationships retained in the ledger; it does not settle all historical meanings or promise that every future useful distinction has been found.
+
+Procedural observations stay procedural: bloodletting-incision blueness, boggy extremity swelling in a contraindication list, emetic-induced nausea/vomiting, cutting urinary pain attributed to Spansflugur, and pain/dryness of deliberately maintained wounds do not become invented disease profiles. Bitter mouth taste, bad-tasting food, unspecified bad-tasting output and alternating stool consistency retain their different contexts. Historical watnsspýtingur is preserved literally without deciding the fluid's origin or route.
+
+**Diagnostic questions are `question_prompt` evidence.** They document an observation the author asks about, not a positive finding in an actual patient. Examples include an infant arching backward, placing fingers in the mouth, marked chest movement, nasal mucus, and a yellow film on cooled blood. They may support a catalogue concept, but are rejected as evidence for an ailment association. Neutral questions about pulse, appetite or sleep do not establish a particular abnormality.
+
+### Grasnytjar extraction completed
+
+All **216 indexed units** (190 numbered entries, unnumbered Sína and 25 printed cross-references) were inspected for additional patient observations. This pass adds **11 concepts, 46 citations and one qualified relationship**. Named remedy indications remain name-only evidence. Plant odor, dye colors, food taste and descriptions of soil or healthy livestock are not reassigned to patients.
+
+New observations include reported tannkul and dimmer vision after berries, wounds that do not heal, contact cuts/bleeding, induced blisters, near-blindness after an eye application, dietary bowel effects, and animal-specific cough, jaw swelling and inability to rise. Moldy-feed-associated rattling is qualified as a historical livestock claim. Existing holds-veiki and trøll-ridinn relationships are preserved, without endorsing historical causes, supernatural explanations or remedy efficacy.
+
+The afterword (PDF 247–253) adds **six concepts and six citations**, with no new ailment associations: black/clotted blood from a venesection description, salty liquid above the sample, named memory loss and excessive sleep, and mouth warmth/production of hráki and mucus attributed to chewing certain herbs. The blood description crosses PDF 251–252, printed 136–137 [sic]; sample properties are not spontaneous bleeding or general skin findings. Afterword citations have blank entry locators because that text is outside the plant-entry index; no fictional entry was created. Supplementary coverage and pitfalls are documented in the book's index guide.
+
+The final ledger contains **605 distinct indexed units**, with explicit no-addition and deferred records. These are extraction decisions, not user approval of a modern taxonomy. The afterword's page-level citations are additional to that indexed-unit total.
 
 ## Editing and verification
 

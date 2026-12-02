@@ -53,7 +53,8 @@ def validate_associations(root, associations, evidence, page_cache):
             errors.append(f'Association has an unknown evidence reference: {rid}')
             continue
         if source['evidence_basis'] != 'description':
-            errors.append(f'Name-only evidence cannot establish an association: {rid}')
+            kind = 'Question-prompt' if source['evidence_basis'] == 'question_prompt' else 'Name-only'
+            errors.append(f'{kind} evidence cannot establish an association: {rid}')
         if anchor['book_id'] != source['book']:
             errors.append(f'Association evidence comes from different books: {rid}')
             continue
@@ -203,7 +204,7 @@ def main():
         sid = row['symptom_id']
         if sid not in labels:
             errors.append(f'Evidence references undefined symptom: {sid}')
-        if row['evidence_basis'] not in {'description', 'named_complaint'}:
+        if row['evidence_basis'] not in {'description', 'named_complaint', 'question_prompt'}:
             errors.append(f'Unsupported evidence basis: {eid}')
         book = root / 'books' / row['book']
         if not (book / 'book.json').is_file():
