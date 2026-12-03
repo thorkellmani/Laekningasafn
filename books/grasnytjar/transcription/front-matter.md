@@ -1,6 +1,6 @@
 # Grasnytjar — title page and preface
 
-Transcribed from the local PDF's page images. Original spelling and wording are retained; long s is rendered as s, and words split across lines are joined. `[?]` marks an uncertain reading. Decorative ornaments, signatures, and repeated catchwords are omitted. Printed text is distinguished from later markings and show-through. The initial manual transcription is complete. The second visual pass has checked all front matter, PDF pages 1–15; see second-pass-log.md.
+Editorial introduction. Transcribed from the local PDF's page images, PDF1–15. The inherited introduction reports completion of the initial transcription and a second visual pass of this range; this is earlier review provenance, not review under the current baseline. The former second-pass log is retired from the working tree. Use the [book review history](../README.md#review-history), [current editorial declaration](README.md#editorial-declaration) and [character reference](../reference/character-glossary.md) for present guidance. Historical spelling is retained with declared glyph/layout regularization; cross-page word continuations remain at their page boundaries. Legacy `[?]` marks require localized assessment under the current procedure.
 
 ## PDF page 1 — modern library cover sheet
 
@@ -10,7 +10,7 @@ Titill: Grasnytjar
 
 Ár: 1783
 
-Höfundur: Björn Halldórsson 1724 - 1794; Jón Eiríksson 1728 - 1787
+Höfundur: Björn Halldórsson 1724 - 1794; Jón Eiríksson 1728 - 1787; Jón Eiríksson 1728 - 1787
 
 Source identifier printed on the cover: `https://baekur.is/bok/5a8eb85a-396f-4a31-90c0-0ba113c2c581/Grasnytjar`
 

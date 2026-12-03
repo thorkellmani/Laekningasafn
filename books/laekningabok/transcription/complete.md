@@ -1,8 +1,8 @@
 # Lækningabók fyrir almúga (1834) — historical transcription
 
-All 261 scan pages transcribed and independently reviewed against the [scan](../source/Laekningabok_fyrir.pdf); every unresolved reading was ruled on by the user. Rulings and book-specific reading conventions are in [glossary-differences.md](../reference/glossary-differences.md); letter forms are in the [Grasnytjar character glossary](../../grasnytjar/reference/character-glossary.md).
+Editorial introduction. The inherited report describes transcription of all 261 PDF pages and a word-by-word scan comparison, followed by user decisions on outstanding questions on 2026-11-17 and 2026-11-18. Its description of that comparison as independent has not been independently established in the present work. Those reports do not establish that every reading is certain or that the whole book has been reviewed under the current baseline. See the [book review history](../README.md#review-history), [current editorial declaration](README.md#editorial-declaration) and [book-specific evidence records](../reference/glossary-differences.md). The [Grasnytjar reference](../../grasnytjar/reference/character-glossary.md) supplies comparison material; same-book/same-typeface evidence takes precedence.
 
-Printed page numbers come first; PDF numbers identify physical scan order, including misnumbered pages. Page boundaries and split-word continuations are preserved. Long s is rendered as s; bold records letterspacing; single emphasis records roman type; `>` lines are footnotes (`> [framh.]` continues a footnote from the previous page). Catchwords, ornaments and sheet signatures are omitted. Editorial notes by the transcribers (running heads, `[…]` notes, descriptions of blank and binding pages) are in English.
+Printed labels and PDF scan order are distinguished. Historical spelling is retained with declared glyph/layout regularization; within-page line divisions are normally joined, while cross-page continuations remain at their page boundaries. In running text, bold represents letterspacing and italics contrasting Roman type; the declaration records the title/heading exceptions. `>` marks footnote text and `[framh.]` is an editorial continuation label. English descriptions, running-head labels and bracketed layout notes are editorial scaffolding. The printed et-cetera abbreviation is represented by `&c.` where declared, without expanding it into words; see [L-D001](../reference/glossary-differences.md#l-d001--declaration-and-introduction-reconciliation).
 
 ## Unnumbered — PDF 1
 
@@ -170,7 +170,7 @@ Undir eins og ljósmódir fær tóm til, ber henni ad ransaka alla barnsins limu
 
 Um Laugun Barna.
 
-Eptir þetta skal lauga barnid, eda þvo af þeim saurindi þau, sem medfædd eru, í volgu vatni, hvert einkar gott væri ad blanda litlu víntári, helzt þegar børn eru líflítil; þannig skal þau lauga 3 eda 4 daga samfleytt, en sídan ecki. Satt er þad, ad medfæddur óhreinleiki er á sumum børnum fastari enn ødrum, ætti því ljósmædur ætíd ad hafa vid hønd lítid af **Kamille-blómstrum**, sem fást á læknisbúdum, edur **Baldursbráar brumi** — sem í flestum útvortis og jafnvel innvortis tilfellum, má brúka í stad Kamille-blómstra — sem sodin séu í laugarvatninu, skal þveginn þar útí lítill moli af **handsápu**, eptir ad urtabrumid er frásíad. Med þessu hreinsast þau mestu og føstustu saurindi øldúngis af líkamanum; þad styrkir líka hinn veika kropp og færir þá nytsemi med sér, sem lángt
+Eptir þetta skal lauga barnid, eda þvo af þeim saurindi þau, sem medfædd eru, í volgu vatni, hvert einkar gott væri ad blanda litlu víntári, helzt þegar børn eru líflítil; þannig skal þau lauga 3 eda 4 daga samfleytt, en sídan ecki. Satt er þad, ad medfæddur óhreinleiki er á sumum børnum fastari enn ødrum, ætti því ljósmædur ætíd ad hafa vid hønd lítid af **Kamille-blómstrum**, sem fást á læknisbúdum, edur **Baldursbráar brumi** — sem í flestum útvortis og jafnvel innvortis tilfellum, má brúka í stad Kamille-blómstra — sem sodin séu í laugarvatninu, skal þveginn þar útí lítill moli af **handsápu**, eptir ad urtabrumid er frásíad. Med þessu hreinsast þau mestu og føstustu saurindi øldúngis af líkamanum; þad styrkir líka hinn veika kropp og færir þá nytsemi med sér, sem lángt [editorial: “u” after “læknisbúd” unclear; L-R003]
 
 > [framh.] Landph. J. **Sveinssonar** ágæta Rit, um **ódýrustu og einføldustu læknis-medøl**, í Isl. Lærd. lista Fél. Rita 15 Bindi, bls. 154. P.
 
@@ -224,7 +224,7 @@ børnum mjøg háskalegar, og géta af því fallid, fyrr enn nockurn varir, í 
 
 Um Barna Saurbikid eda Bikslím (*Meconium*).
 
-Þad er flestum kunnugt, þegar børnin fædast í heiminn, ad þarmar þeirra eru fullir af svartleitum saurindum. Saurindi þessi egu ad réttu lagi ad hreinsast burt úr inníblum barnanna, ádur enn þau fá ad smacka nockra tegund mjólkur, ad frátekinni módurmjólkinni, annars skémma þau mjólkina, og verdur hvertveggja ad megnri ólifjun, sem orsakar enar sárustu innantøkur, óróa, harda teppun til baksins, og sídan á eptir daudlegt búkhlaup med flogum a), af hverjum qvølum og þjáníngum, samt inníflanna skémmdum líkaminn verdur blár eptir daudann, fyrir nedan bríngsmalirnar og vídar. Þessi høfudregla, á hverri svo mikid rídur, er í øllum løndum, þar tilveit, betur adgætt enn hér á landi, hvar yfir maklega má klaga; því litlu eptir fædínguna er børnum géfin annadhvert kúamjólk edur þau eru løgd á brjóst \*), þar þad er vandi, hversu, sem hér um
+Þad er flestum kunnugt, þegar børnin fædast í heiminn, ad þarmar þeirra eru fullir af svartleitum saurindum. Saurindi þessi egu ad réttu lagi ad hreinsast burt úr inníblum barnanna, ádur enn þau fá ad smacka nockra tegund mjólkur, ad frátekinni módurmjólkinni, annars skémma þau mjólkina, og verdur hvertveggja ad megnri ólifjun, sem orsakar enar sárustu innantøkur, óróa, harda teppun til baksins, og sídan á eptir daudlegt búkhlaup med flogum a), af hverjum qvølum og þjáníngum, samt inníflanna skémmdum líkaminn verdur blár eptir daudann, fyrir nedan bríngsmalirnar og vídar. Þessi høfudregla, á hverri svo mikid rídur, er í øllum løndum, þar tilveit, betur adgætt enn hér á landi, hvar yfir maklega má klaga; því litlu eptir fædínguna er børnum géfin annadhvert kúamjólk edur þau eru løgd á brjóst \*), þar þad er vandi, hversu, sem hér um [editorial: “a” after “innífl” unclear; L-R004]
 
 > \*) Sé hreina mjólk komin í módur-brjóstin, er varlegra ad børnin hreinsist vel, ádur þau séu løgd á brjóst, en alkunnugt er nú á døgum, ad broddur mædranna er besta lækníng afqvæmum þeirra í þessu efni, þegar þær ann-
 
@@ -1737,7 +1737,7 @@ hvern fisks-blód hefir borid verid. **Ristill** mun kalladur hafa verid af þv�
 
 ### §. 151.
 
-Jafnvel þótt þad beri tídum vid, ad **Amu** sjúkdómur komi med hægum tilfellum, þá skédur hitt ecki sjaldnar, ad hann heimsækir fólk med strídri sótt, svo sem: þúnga, máttleysi, sterkum høfudverki, ógledi og jafnvel uppsølu, sem ecki mínkar, fyrr enn raudur blettur sjest einhversstadar útkominn á líkama ens sjúka, hvad í fyrsta lagi er vant ad ské á 3ja eda 4da dægri; ad því búnu mínka hér greind tilfelli, medan **Aman** er út ad koma. Þegar hún kémur í andlitid, er høfudverkurinn ærid lángsamur; augnalokid bólgnar, svo augad lykst opt aptur, med sárri qvalar tilfinníngu. Stundum hleypur **Aman** úr einni kinn í adra, breidir sig um ennid, færist jafnvel aptur í hnackann, og varir hún þá optast lengi, opt med høfud-órum. Sama er ad segja um þad, þegar **Ristillinn** er mjøg breidur og lángur, er hann ætíd lángsamur og hvimleidt kránkdæmi. Þegar **Ama** kémur í fæturnar, finnst þeim veika, sem strengur liggi uppeptir lærunum ad innanverdu uppí lærkyrtilinn, sem
+Jafnvel þótt þad beri tídum vid, ad **Amu** sjúkdómur komi med hægum tilfellum, þá skédur hitt ecki sjaldnar, ad hann heimsækir fólk med strídri sótt, svo sem: þúnga, máttleysi, sterkum høfudverki, ógledi og jafnvel uppsølu, sem ecki mínkar, fyrr enn raudur blettur sjest einhversstadar útkominn á líkama ens sjúka, hvad í fyrsta lagi er vant ad ské á 3ja eda 4da dægri; ad því búnu mínka hér greind tilfelli, medan **Aman** er út ad koma. Þegar hún kémur í andlitid, er høfudverkurinn ærid lángsamur; augnalokid bólgnar, svo augad lykst opt aptur, med sárri qvalar tilfinníngu. Stundum hleypur **Aman** úr einni kinn í adra, breidir sig um ennid, færist jafnvel aptur í hnackann, og varir hún þá optast lengi, opt med høfud-órum. Sama er ad segja um þad, þegar **Ristillinn** er mjøg breidur og lángur, er hann ætíd lángsamur og hvimleidt kránkdæmi. Þegar **Ama** kémur í fæturnar, finnst þeim veika, sem strengur liggi uppeptir lærunum ad innanverdu uppí lærkyrtilinn, sem [editorial: “k” after “ly” unclear; L-R005]
 
 > [framh.] blódid drjúpa nidur á málmpløtu, setja sídan yfir glód og brenna blódid til øsku, dreifa sídan øskunni milli fíngra sinna ofaní benjarnar; og hér til stundum brúkad hunds- edur kattar-blód. Sjed hefi eg þetta hrífa, þegar ýms Apótheks medøl vóru forgéfins reynd; og þykir þeim engin hjátrú, er nockud þeckja til øskunnar náttúrlega edlis. Vid **hring-** og **ref-orma** brúkast sama húsrád, líka, ad bera þar á fastandi manns munnvatn, eda nudda um þá blómblødum af **Brenni-sóley** (*Ranunculus acris*) edur og **Baldursbráar** løg. P.
 
@@ -3484,7 +3484,7 @@ Running head: `223` (page number only).
 
 eptir §. tølu.
 
-Double rule.
+[Double rule.]
 
 ### A.
 
@@ -3743,8 +3743,8 @@ Running head: `228 Adal-Registur.`
 - Herdakalda, 175.
 - Herdslu-vatn smida, sjá Járnvatn.
 - Hettusótt, 149.
-- Heybad, 78, nót.
-- Hjartarhorns salt, 86. — Spiritus, 34, 86.
+- Heybad, 78, nót. [editorial: initial “Hey” unclear; L-R001]
+- Hjartarhorns salt, 86. — Spiritus, 34, 86. [editorial: initial “Hj” supplied; following “a” unclear; L-R002]
 
 ## Printed page 229 — PDF 242
 

@@ -38,7 +38,8 @@ CREATE TABLE plant_names (
   source_file TEXT,
   source_context TEXT,
   printed_reference TEXT,      -- literal reference token, including idem
-  reference_inherited INTEGER  -- 1 when the reference uses an inherited idem
+  reference_inherited INTEGER,  -- 1 when the reference uses an inherited idem
+  editorial_annotation_ids TEXT NOT NULL DEFAULT '[]'  -- JSON IDs; [] is not a verification claim
 );
 CREATE INDEX plant_names_plant ON plant_names (plant_id);
 CREATE INDEX plant_names_name ON plant_names (name);

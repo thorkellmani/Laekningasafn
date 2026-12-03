@@ -1,6 +1,6 @@
 # Grasnytjar — registers
 
-Original-spelling transcription from the page images. Full second visual review completed 2026-11-15; corrections incorporated into this source text. Numbers in the registers are retained as printed; the Icelandic register uses entry numbers, not PDF pages. Long s is rendered as s. Ornaments and catchwords are omitted. Uncertain readings are marked `[?]`.
+Editorial introduction. Original-spelling register transcription from the page images. The inherited report records completion of a second visual review on 2026-11-15 and incorporation of its corrections; this is historical provenance, not a full review under the current baseline. Follow the [editorial declaration](README.md#editorial-declaration) and [current reference records](../reference/character-glossary.md#baseline-review-records). Register numbers remain literal; the Icelandic register refers to entries, not PDF pages. G-R001 now qualifies the r in one Latin-register reading. Legacy `[?]` notation does not constitute a complete uncertainty audit.
 
 ## PDF page 254
 
@@ -524,7 +524,7 @@ Original-spelling transcription from the page images. Full second visual review 
 
 | Nafn | Pag. |
 | --- | --- |
-| Lichen fruticulosus perforatus | 65 |
+| Lichen fruticulosus perforatus [editorial: “r” after “f” unclear; G-R001] | 65 |
 | — saxalitis imbricatus | 98 |
 | — coralloides | 86 |
 | — foliis eringii | 82 |

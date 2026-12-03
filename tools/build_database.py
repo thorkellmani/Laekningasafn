@@ -12,6 +12,9 @@ import tempfile
 from pathlib import Path
 from contextlib import closing
 import build_indexes
+from transcription_annotations import load_annotations
+from source_pages import arabic_number
+from remedies import load_remedies
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGE = re.compile(r'^## (?:PDF page (?P<gras>\d+)(?P<gras_label>[^\n]*)|(?P<laek_label>Printed page .+|Unnumbered) — PDF (?P<laek>\d+))$', re.MULTILINE)
@@ -42,6 +45,7 @@ CREATE TABLE pages (
  printed_page_label TEXT,
  heading TEXT NOT NULL,
  content TEXT NOT NULL,
+ editorial_annotation_ids TEXT NOT NULL,
  PRIMARY KEY (book_id, pdf_page)
 );
 CREATE TABLE symptoms (
@@ -53,7 +57,7 @@ CREATE TABLE symptom_evidence (
  symptom_id TEXT NOT NULL REFERENCES symptoms(symptom_id),
  book TEXT NOT NULL,
  source_file TEXT NOT NULL,
- printed_page INTEGER NOT NULL,
+ printed_page INTEGER,
  pdf_page INTEGER NOT NULL,
  section_number INTEGER,
  printed_section_label TEXT,
@@ -62,6 +66,7 @@ CREATE TABLE symptom_evidence (
  evidence_basis TEXT NOT NULL CHECK (evidence_basis IN ('description', 'named_complaint', 'question_prompt')),
  exact_excerpt TEXT NOT NULL,
  source_context TEXT NOT NULL,
+ printed_page_label TEXT,
  FOREIGN KEY (book, pdf_page) REFERENCES pages(book_id, pdf_page)
 );
 CREATE INDEX symptom_evidence_symptom ON symptom_evidence(symptom_id);
@@ -69,16 +74,17 @@ CREATE INDEX symptom_evidence_page ON symptom_evidence(book, pdf_page);
 CREATE VIEW symptom_sources AS
  SELECT s.symptom_id, s.label, b.title AS book_title, b.edition_year,
         e.printed_page, e.pdf_page, e.evidence_basis, e.exact_excerpt,
-        e.source_context, e.source_file, b.source_url, e.evidence_id
+        e.source_context, e.source_file, b.source_url, e.evidence_id,
+        e.printed_page_label
  FROM symptoms s JOIN symptom_evidence e ON e.symptom_id = s.symptom_id
  JOIN books b ON b.id = e.book;
 '''
 COLUMNS = {
  'books': ('id','title','author','edition_year','language','source_url','source_pdf','source_sha256','pdf_page_count','metadata_json'),
  'text_parts': ('book_id','position','source_file','content'),
- 'pages': ('book_id','pdf_page','printed_page_label','heading','content'),
+ 'pages': ('book_id','pdf_page','printed_page_label','heading','content','editorial_annotation_ids'),
  'symptoms': ('symptom_id','label'),
- 'symptom_evidence': ('evidence_id','symptom_id','book','source_file','printed_page','pdf_page','section_number','printed_section_label','entry_number','printed_entry_label','evidence_basis','exact_excerpt','source_context'),
+ 'symptom_evidence': ('evidence_id','symptom_id','book','source_file','printed_page','pdf_page','section_number','printed_section_label','entry_number','printed_entry_label','evidence_basis','exact_excerpt','source_context','printed_page_label'),
 }
 COLUMNS.update({'plants': ('id',
             'sequence',
@@ -103,7 +109,8 @@ COLUMNS.update({'plants': ('id',
                  'source_file',
                  'source_context',
                  'printed_reference',
-                 'reference_inherited'),
+                 'reference_inherited',
+                 'editorial_annotation_ids'),
  'laekningabok_sections': ('id',
                            'sequence',
                            'kind',
@@ -175,7 +182,8 @@ CREATE VIEW ailment_symptom_sources AS
         e.source_context, e.source_file,
         a.printed_page_number AS ailment_printed_page,
         a.source_text AS ailment_heading,
-        a.basis AS ailment_basis, a.source_unit_id AS ailment_source_unit_id
+        a.basis AS ailment_basis, a.source_unit_id AS ailment_source_unit_id,
+        e.printed_page_label
  FROM ailment_symptoms r
  JOIN ailment_attestations a ON a.id = r.ailment_attestation_id
  JOIN symptom_evidence e ON e.evidence_id = r.symptom_evidence_id
@@ -199,10 +207,54 @@ CREATE TABLE source_reviews (
 """
 COLUMNS['source_reviews'] = ('book','source_unit_id','section_number','review_scope','review_status','evidence_ids','association_ids','notes')
 
+ANNOTATION_SCHEMA = """
+CREATE TABLE editorial_annotations (
+ id TEXT PRIMARY KEY,
+ book_id TEXT NOT NULL REFERENCES books(id),
+ source_file TEXT NOT NULL REFERENCES text_parts(source_file),
+ pdf_page INTEGER NOT NULL,
+ source_text TEXT NOT NULL,
+ source_context TEXT NOT NULL,
+ display_note TEXT NOT NULL,
+ readings TEXT NOT NULL,
+ review_file TEXT NOT NULL,
+ review_anchor TEXT NOT NULL,
+ FOREIGN KEY (book_id,pdf_page) REFERENCES pages(book_id,pdf_page)
+);
+CREATE INDEX editorial_annotations_page ON editorial_annotations(book_id,pdf_page);
+CREATE VIEW plant_name_annotations AS
+ SELECT p.id AS plant_name_id, p.name, a.*
+ FROM plant_names p JOIN editorial_annotations a
+ ON a.book_id = 'grasnytjar' AND a.source_file = p.source_file
+ AND a.pdf_page = p.pdf_page AND a.source_context = p.source_context;
+"""
+COLUMNS['editorial_annotations'] = ('id','book_id','source_file','pdf_page','source_text','source_context','display_note','readings','review_file','review_anchor')
+
+REMEDY_SCHEMA = """
+CREATE TABLE remedies (
+ id TEXT PRIMARY KEY,
+ book TEXT NOT NULL REFERENCES books(id),
+ source_unit_id TEXT NOT NULL,
+ source_file TEXT NOT NULL REFERENCES text_parts(source_file),
+ pdf_page INTEGER NOT NULL,
+ printed_page_label TEXT,
+ discourse TEXT NOT NULL,
+ source_excerpt TEXT NOT NULL,
+ review_status TEXT NOT NULL,
+ record_json TEXT NOT NULL,
+ FOREIGN KEY (book,pdf_page) REFERENCES pages(book_id,pdf_page)
+);
+CREATE INDEX remedies_source_unit ON remedies(book,source_unit_id);
+"""
+COLUMNS['remedies'] = ('id','book','source_unit_id','source_file','pdf_page',
+                       'printed_page_label','discourse','source_excerpt','review_status','record_json')
+
 ORDER = {'books':'id','text_parts':'book_id, position','pages':'book_id, pdf_page','symptoms':'symptom_id','symptom_evidence':'evidence_id'}
 ORDER.update({'plants':'sequence','plant_names':'id','laekningabok_sections':'sequence','laekningabok_plants':'sequence','ailment_attestations':'id'})
 ORDER['ailment_symptoms'] = 'association_id'
 ORDER['source_reviews'] = 'book, source_unit_id, review_scope'
+ORDER['editorial_annotations'] = 'id'
+ORDER['remedies'] = 'id'
 
 
 def read_csv(path):
@@ -212,6 +264,11 @@ def read_csv(path):
 
 def expected_rows(root):
     records = {table: [] for table in COLUMNS}
+    annotations = load_annotations(root)
+    for annotation in annotations:
+        values = dict(annotation)
+        values['readings'] = json.dumps(values['readings'],ensure_ascii=False)
+        records['editorial_annotations'].append(tuple(values[c] for c in COLUMNS['editorial_annotations']))
     for manifest in sorted((root / 'books').glob('*/book.json')):
         metadata = json.loads(manifest.read_text())
         book = manifest.parent.name
@@ -232,16 +289,18 @@ def expected_rows(root):
             label = re.search(r'(?:printed|Printed) page (.+)',raw or '')
             printed = label[1].strip() if label else None
             end = headings[index+1].start() if index+1<len(headings) else len(text)
-            records['pages'].append((book,number,printed,match[0],text[match.start():end]))
+            ids = [a['id'] for a in annotations if a['book_id']==book and a['pdf_page']==number]
+            records['pages'].append((book,number,printed,match[0],text[match.start():end],json.dumps(ids)))
         if seen != set(range(1,source['pdf_pages']+1)):
             raise ValueError(f'PDF-page coverage mismatch: {book}')
     for row in read_csv(root / 'catalogue/symptoms.csv'):
         records['symptoms'].append((row['symptom_id'],row['label']))
     for row in read_csv(root / 'catalogue/symptom_evidence.csv'):
         values = dict(row)
-        for column in ['printed_page','pdf_page','section_number','entry_number']:
+        values['printed_page'] = arabic_number(values['printed_page'])
+        for column in ['pdf_page','section_number','entry_number']:
             values[column] = int(values[column]) if values[column] else None
-        for column in ['printed_section_label','printed_entry_label']:
+        for column in ['printed_section_label','printed_entry_label','printed_page_label']:
             values[column] = values[column] or None
         records['symptom_evidence'].append(tuple(values[c] for c in COLUMNS['symptom_evidence']))
     for table, rows in build_indexes.load_published(root).items():
@@ -256,6 +315,9 @@ def expected_rows(root):
         values = dict(row)
         values['section_number'] = int(values['section_number']) if values['section_number'] else None
         records['source_reviews'].append(tuple(values[c] for c in COLUMNS['source_reviews']))
+    for row in load_remedies(root):
+        values = dict(row, record_json=json.dumps(row, ensure_ascii=False))
+        records['remedies'].append(tuple(values[c] for c in COLUMNS['remedies']))
     return records
 
 
@@ -278,6 +340,16 @@ def check_database(path, expected):
             raise ValueError('Source lookup view has incomplete evidence')
         if database.execute('SELECT count(*) FROM ailment_symptom_sources').fetchone()[0] != len(expected['ailment_symptoms']):
             raise ValueError('Association lookup view has incomplete evidence')
+        annotations = {row[0]:row for row in expected['editorial_annotations']}
+        for book, page, ids in database.execute('SELECT book_id,pdf_page,editorial_annotation_ids FROM pages'):
+            expected_ids = [a[0] for a in annotations.values() if a[1]==book and a[3]==page]
+            if json.loads(ids) != expected_ids:
+                raise ValueError('Page lost editorial annotation links')
+        expected_links = sorted((row[0], rid) for row in expected['plant_names']
+                                for rid in json.loads(row[COLUMNS['plant_names'].index('editorial_annotation_ids')]))
+        actual_links = database.execute('SELECT plant_name_id,id FROM plant_name_annotations ORDER BY plant_name_id,id').fetchall()
+        if actual_links != expected_links:
+            raise ValueError('Plant-name annotation view has incomplete links')
 
 
 def main():
@@ -304,7 +376,7 @@ def main():
         temporary = Path(stream.name)
     try:
         with closing(sqlite3.connect(temporary)) as database:
-            database.executescript(SCHEMA+(root/'tools/source_schema.sql').read_text()+ATTESTATION_SCHEMA+ASSOCIATION_SCHEMA+SOURCE_REVIEW_SCHEMA)
+            database.executescript(SCHEMA+(root/'tools/source_schema.sql').read_text()+ATTESTATION_SCHEMA+ASSOCIATION_SCHEMA+SOURCE_REVIEW_SCHEMA+ANNOTATION_SCHEMA+REMEDY_SCHEMA)
             for table, columns in COLUMNS.items():
                 database.executemany(f'INSERT INTO {table} ({", ".join(columns)}) VALUES ({", ".join("?" for _ in columns)})',expected[table])
             database.commit()

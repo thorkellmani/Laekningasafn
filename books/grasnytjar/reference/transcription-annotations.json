@@ -1,0 +1,19 @@
+[
+  {
+    "id": "G-R001",
+    "source_file": "books/grasnytjar/transcription/indexes.md",
+    "pdf_page": 273,
+    "source_text": "| Lichen fruticulosus perforatus | 65 |",
+    "display_note": "[editorial: “r” after “f” unclear; G-R001]",
+    "readings": [
+      {
+        "start": 10,
+        "end": 11,
+        "text": "r",
+        "kind": "unclear"
+      }
+    ],
+    "review_file": "books/grasnytjar/reference/character-glossary.md",
+    "review_anchor": "g-r001--latin-register-r"
+  }
+]

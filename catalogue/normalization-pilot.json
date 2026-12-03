@@ -1,0 +1,426 @@
+{
+  "schema_version": 1,
+  "policy_version": "NS-0.3",
+  "review": {
+    "date": "2026-12-03",
+    "reviewer": "Codex, incorporating user project review",
+    "method": "Interactive review identified missed spellings; BÍN supports haulinn, lýkst, kirtilinn and svefnlétta. Historical readings and source fingerprints unchanged.",
+    "independent_human_review": false,
+    "status": "Proposed search layer revised after project review; not independently specialist-reviewed. Reading and semantic qualifications retained."
+  },
+  "authorities": {
+    "TEI-N": {
+      "url": "https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-normalization.html",
+      "locator": "definition, method, orig/reg example",
+      "applicability": "Declaring transformations and keeping both layers; does not prescribe Icelandic spellings.",
+      "version": "P5 4.12.0 (2026-07-28), revision 113e933e2"
+    },
+    "RIT": {
+      "url": "https://ritreglur.arnastofnun.is/",
+      "locator": "2.6.1, 10.4.1, 13.1, 13.3.2",
+      "applicability": "Modern division, j and p/f conventions applied only to listed contextual pairs."
+    },
+    "CLARIN-F": {
+      "url": "https://clarin.is/gogn/fornritin/",
+      "locator": "Hverju var breytt?",
+      "applicability": "Explicit þat > það precedent. Medieval source editions differ from this print; other listed morphological modernizations are not adopted."
+    },
+    "MEN-IM": {
+      "url": "https://menota.bgo1.prod.rail.uib.no/HB3_ch11.xml",
+      "locator": "11.5.13, compared with 11.5.10",
+      "version": "chapter 11 version 3.2 (2025-12-30), Odd Einar Haugen",
+      "applicability": "Historical at can be an infinitive marker or preposition. Application to at meria is contextual editorial interpretation, not automatic tagging."
+    },
+    "BIN-A": {
+      "url": "https://bin.arnastofnun.is/beyging/4315",
+      "retrieval_url": "https://bin.arnastofnun.is/php_bin/ajaxleit2.php?id=4315",
+      "locator": "auga, noun, singular nominative/accusative with article",
+      "observed_form": "augað",
+      "response_sha256": "a9c96ef45d73acae808c5ec168647331f5eb9a8d272689f4f3bcba2509dade95",
+      "applicability": "Supports modern noun form, not the historical printed letters."
+    },
+    "BIN-L": {
+      "url": "https://bin.arnastofnun.is/leit/augnalok",
+      "retrieval_url": "https://bin.arnastofnun.is/php_bin/ajaxleit2.php?q=augnalok",
+      "locator": "augnalok, noun, singular nominative/accusative with article",
+      "observed_form": "augnalokið",
+      "response_sha256": "15d1f1ea01e86bac6c2c963ef78f7b54bf7304f5bc948655ab29ba5db8f85870",
+      "applicability": "Supports modern noun form; retained augnalok is not replaced by synonym augnlok."
+    },
+    "CH-IM": {
+      "url": "https://pure.au.dk/ws/files/41629815/Christensen_2007_Infinitive_Nordlyd34.pdf",
+      "locator": "Ken Ramshøj Christensen, The Infinitive Marker across Scandinavian, Nordlyd 34 (2007), pp.145–163, §4 pp.151–152, examples19–21",
+      "applicability": "Supports modern Icelandic infinitive marker að. Does not establish the reading or analysis of at meria in Grasnytjar."
+    },
+    "BIN-H": {
+      "url": "https://bin.arnastofnun.is/leit/haull",
+      "retrieval_url": "https://bin.arnastofnun.is/php_bin/ajaxleit2.php?q=haull",
+      "locator": "definite accusative singular: haulinn",
+      "consulted": "2026-12-03",
+      "applicability": "Modern inflection supports haulin → haulinn in this context, not a specific hernia subtype."
+    },
+    "BIN-J": {
+      "url": "https://bin.arnastofnun.is/leit/lj%C3%BAka",
+      "retrieval_url": "https://bin.arnastofnun.is/php_bin/ajaxleit2.php?q=lj%C3%BAka",
+      "locator": "miðmynd, present indicative, third-person singular: lýkst",
+      "consulted": "2026-12-03",
+      "applicability": "Supports ly → lý within retained candidate lykst. The unclear k remains unchanged and qualified; the paradigm does not prove its printed shape."
+    },
+    "BIN-K": {
+      "url": "https://bin.arnastofnun.is/leit/kirtill",
+      "retrieval_url": "https://bin.arnastofnun.is/php_bin/ajaxleit2.php?q=kirtill",
+      "locator": "usage note contrasting anatomical kirtill with garment kyrtill; definite accusative singular kirtilinn",
+      "consulted": "2026-12-03",
+      "applicability": "Contextual application within lærkyrtilinn → lærkirtilinn; compound word identity is editorial, not a precise anatomical identification."
+    },
+    "BIN-S": {
+      "url": "https://bin.arnastofnun.is/leit/svefnl%C3%A9ttur",
+      "retrieval_url": "https://bin.arnastofnun.is/php_bin/ajaxleit2.php?q=svefnl%C3%A9ttur",
+      "locator": "strong masculine accusative plural: svefnlétta",
+      "consulted": "2026-12-03",
+      "applicability": "Supports joined, accented adjective agreeing with menn. Does not settle the historical sleep-related claim or its efficacy."
+    }
+  },
+  "rules": {
+    "NS-J": {
+      "pairs": [
+        [
+          "meria",
+          "merja"
+        ],
+        [
+          "leggia",
+          "leggja"
+        ]
+      ],
+      "citations": [
+        "RIT"
+      ],
+      "decision": "Contextual modern spelling, adapted under §10.4.1; no global i/j replacement."
+    },
+    "NS-D": {
+      "pairs": [
+        [
+          "þat",
+          "það"
+        ],
+        [
+          "at",
+          "að"
+        ],
+        [
+          "augnalokid",
+          "augnalokið"
+        ],
+        [
+          "augad",
+          "augað"
+        ]
+      ],
+      "citations": [
+        "CLARIN-F",
+        "MEN-IM",
+        "BIN-A",
+        "BIN-L",
+        "TEI-N",
+        "CH-IM"
+      ],
+      "decision": "Source-assisted contextual editorial proposals. þat has direct precedent; nouns have modern paradigm evidence; infinitival at is interpreted in this clause. Not a global t/d replacement."
+    },
+    "NS-F": {
+      "pairs": [
+        [
+          "opt",
+          "oft"
+        ],
+        [
+          "aptur",
+          "aftur"
+        ]
+      ],
+      "citations": [
+        "RIT"
+      ],
+      "decision": "Adaptation of §§13.1/13.3.2 for two words only; many modern pt sequences remain."
+    },
+    "NS-W": {
+      "pairs": [
+        [
+          "uppí",
+          "upp í"
+        ]
+      ],
+      "citations": [
+        "RIT"
+      ],
+      "decision": "Follows §2.6.1 in this context; one-to-many alignment, not general compound splitting."
+    },
+    "NS-N": {
+      "pairs": [
+        [
+          "haulin",
+          "haulinn"
+        ],
+        [
+          "lærkyrtilinn",
+          "lærkirtilinn"
+        ],
+        [
+          "svefn-letta",
+          "svefnlétta"
+        ]
+      ],
+      "citations": [
+        "BIN-H",
+        "BIN-K",
+        "BIN-S"
+      ],
+      "decision": "Finite contextual noun/adjective spelling proposals after project review. No diagnostic substitution, anatomical identification or semantic expansion."
+    },
+    "NS-A": {
+      "pairs": [
+        [
+          "ly",
+          "lý"
+        ]
+      ],
+      "citations": [
+        "BIN-J"
+      ],
+      "decision": "Only the initial ly in NS-L001 candidate lykst is accented. Split alignment keeps the unclear k in an unchanged segment. Not a general prefix or y/ý replacement."
+    }
+  },
+  "records": [
+    {
+      "id": "NS-G001",
+      "book": "grasnytjar",
+      "source_file": "books/grasnytjar/transcription/plant-entries.md",
+      "source_file_sha256": "902d9e1e4c677a019d2e43d7835711551e0a6cbeb7864e842f69172ed4b60f9b",
+      "pdf_page": 108,
+      "printed_page_label": "93",
+      "language": "is",
+      "source_text": "líka þat, at meria urtina, og leggia yfir haulin;",
+      "search_text": "líka það, að merja urtina, og leggja yfir haulinn;",
+      "alignment": [
+        {
+          "source": "líka ",
+          "search": "líka ",
+          "rule": null
+        },
+        {
+          "source": "þat",
+          "search": "það",
+          "rule": "NS-D"
+        },
+        {
+          "source": ", ",
+          "search": ", ",
+          "rule": null
+        },
+        {
+          "source": "at",
+          "search": "að",
+          "rule": "NS-D"
+        },
+        {
+          "source": " ",
+          "search": " ",
+          "rule": null
+        },
+        {
+          "source": "meria",
+          "search": "merja",
+          "rule": "NS-J"
+        },
+        {
+          "source": " urtina, og ",
+          "search": " urtina, og ",
+          "rule": null
+        },
+        {
+          "source": "leggia",
+          "search": "leggja",
+          "rule": "NS-J"
+        },
+        {
+          "source": " yfir ",
+          "search": " yfir ",
+          "rule": null
+        },
+        {
+          "source": "haulin",
+          "search": "haulinn",
+          "rule": "NS-N"
+        },
+        {
+          "source": ";",
+          "search": ";",
+          "rule": null
+        }
+      ],
+      "editorial_annotation_ids": [],
+      "qualifications": [
+        "Contextual spelling proposal haulin → haulinn, supported by BÍN and the preceding qvidslitna menn. No diagnosis subtype or medical synonym is inserted."
+      ],
+      "review_status": "reviewed—proposed"
+    },
+    {
+      "id": "NS-L001",
+      "book": "laekningabok",
+      "source_file": "books/laekningabok/transcription/chapters/03.md",
+      "source_file_sha256": "83d2ab16f84167dfaf43192c51c89980e1cf41ea0c35680047dfe03fb0787944",
+      "pdf_page": 119,
+      "printed_page_label": "106",
+      "language": "is",
+      "source_text": "augnalokid bólgnar, svo augad lykst opt aptur",
+      "search_text": "augnalokið bólgnar, svo augað lýkst oft aftur",
+      "alignment": [
+        {
+          "source": "augnalokid",
+          "search": "augnalokið",
+          "rule": "NS-D"
+        },
+        {
+          "source": " bólgnar, svo ",
+          "search": " bólgnar, svo ",
+          "rule": null
+        },
+        {
+          "source": "augad",
+          "search": "augað",
+          "rule": "NS-D"
+        },
+        {
+          "source": " ",
+          "search": " ",
+          "rule": null
+        },
+        {
+          "source": "ly",
+          "search": "lý",
+          "rule": "NS-A"
+        },
+        {
+          "source": "k",
+          "search": "k",
+          "rule": null
+        },
+        {
+          "source": "st ",
+          "search": "st ",
+          "rule": null
+        },
+        {
+          "source": "opt",
+          "search": "oft",
+          "rule": "NS-F"
+        },
+        {
+          "source": " ",
+          "search": " ",
+          "rule": null
+        },
+        {
+          "source": "aptur",
+          "search": "aftur",
+          "rule": "NS-F"
+        }
+      ],
+      "editorial_annotation_ids": [
+        "L-R005"
+      ],
+      "qualifications": [
+        "L-R005: k after ly in source lykst is unclear. Proposed lýkst accents the vowel while retaining the candidate k unchanged; either search layer must display this caveat.",
+        "Context suggests closes/shuts in lýkst aftur, not opens again. This interpretation is editorial and does not resolve the printed k."
+      ],
+      "review_status": "reviewed—open"
+    },
+    {
+      "id": "NS-L002",
+      "book": "laekningabok",
+      "source_file": "books/laekningabok/transcription/chapters/03.md",
+      "source_file_sha256": "83d2ab16f84167dfaf43192c51c89980e1cf41ea0c35680047dfe03fb0787944",
+      "pdf_page": 119,
+      "printed_page_label": "106",
+      "language": "is",
+      "source_text": "uppí lærkyrtilinn",
+      "search_text": "upp í lærkirtilinn",
+      "alignment": [
+        {
+          "source": "uppí",
+          "search": "upp í",
+          "rule": "NS-W"
+        },
+        {
+          "source": " ",
+          "search": " ",
+          "rule": null
+        },
+        {
+          "source": "lærkyrtilinn",
+          "search": "lærkirtilinn",
+          "rule": "NS-N"
+        }
+      ],
+      "editorial_annotation_ids": [
+        "L-R005"
+      ],
+      "qualifications": [
+        "The selected span has no registered unclear letter, but its surrounding paragraph carries L-R005. No modern anatomical identification is added.",
+        "Modern kirtill denotes a gland; kyrtill denotes a garment. The user identified this distinction; BÍN confirms it. No precise modern anatomical identification is inferred."
+      ],
+      "review_status": "reviewed—proposed"
+    },
+    {
+      "id": "NS-G002",
+      "book": "grasnytjar",
+      "source_file": "books/grasnytjar/transcription/plant-entries.md",
+      "source_file_sha256": "902d9e1e4c677a019d2e43d7835711551e0a6cbeb7864e842f69172ed4b60f9b",
+      "pdf_page": 108,
+      "printed_page_label": "93",
+      "language": "is",
+      "source_text": "svefn-letta menn, þá sem hana eta",
+      "search_text": "svefnlétta menn, þá sem hana eta",
+      "alignment": [
+        {
+          "source": "svefn-letta",
+          "search": "svefnlétta",
+          "rule": "NS-N"
+        },
+        {
+          "source": " menn, þá sem hana eta",
+          "search": " menn, þá sem hana eta",
+          "rule": null
+        }
+      ],
+      "editorial_annotation_ids": [],
+      "qualifications": [
+        "G-H001: proposed joined/accented spelling svefnlétta is distinct from interpretation. Wakefulness/rousing is a user-proposed candidate with a qualified historical parallel; exact sleep-related meaning remains open. No insomnia, sedation or medical synonym is added."
+      ],
+      "review_status": "reviewed—open"
+    },
+    {
+      "id": "NS-G003",
+      "book": "grasnytjar",
+      "source_file": "books/grasnytjar/transcription/plant-entries.md",
+      "source_file_sha256": "902d9e1e4c677a019d2e43d7835711551e0a6cbeb7864e842f69172ed4b60f9b",
+      "pdf_page": 108,
+      "printed_page_label": "93",
+      "language": "la",
+      "source_text": "Nasturtium aqvaticum",
+      "search_text": "Nasturtium aqvaticum",
+      "alignment": [
+        {
+          "source": "Nasturtium aqvaticum",
+          "search": "Nasturtium aqvaticum",
+          "rule": null
+        }
+      ],
+      "editorial_annotation_ids": [],
+      "qualifications": [
+        "Latin excluded from Icelandic modernization; no Latin correction or modern taxon substitution."
+      ],
+      "review_status": "excluded—foreign language"
+    }
+  ]
+}

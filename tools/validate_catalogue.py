@@ -7,6 +7,9 @@ import json
 import re
 from collections import defaultdict
 from pathlib import Path
+from transcription_annotations import reject_editorial
+from source_pages import arabic_number, matches_printed_locator, printed_label
+from remedies import load_remedies
 
 PAGE = re.compile(r'^## (?:PDF page (?P<gras>\d+).*|(?:Printed page .+|Unnumbered) — PDF (?P<laek>\d+))$', re.MULTILINE)
 
@@ -115,9 +118,17 @@ def validate_associations(root, associations, evidence, page_cache):
                    and block.get('printed_page') == int(anchor['printed_page_number'])
                    for block in heading['section_content']['blocks']):
             errors.append(f'Ailment attestation does not belong to its source unit: {rid}')
-        if not any(block['text'] == source['source_context'] and block['pdf_page'] == int(source['pdf_page']) and block.get('printed_page') == int(source['printed_page']) for block in target['section_content']['blocks']):
+        if not any(block['text'] == source['source_context']
+                   and block['pdf_page'] == int(source['pdf_page'])
+                   and block.get('printed_page') == arabic_number(source['printed_page'])
+                   and printed_label('Printed page '+str(block.get('printed_page_label') or block.get('printed_page') or '')) == (source['printed_page_label'] or None)
+                   for block in target['section_content']['blocks']):
             errors.append(f'Symptom evidence does not belong to the cited source unit: {rid}')
         qualification = row['qualification_excerpt']
+        try:
+            reject_editorial(qualification, 'exact qualification excerpt')
+        except ValueError as exc:
+            errors.append(str(exc)+': '+rid)
         if not row['qualification_summary'].strip() or not qualification.strip() or qualification not in source['source_context']:
             errors.append(f'Association qualification lacks exact source backing: {rid}')
     return errors
@@ -168,6 +179,11 @@ def validate_source_reviews(root, reviews, evidence, associations):
                     or citation['section_number'] != row['section_number']
                     or (row['book'] == 'grasnytjar' and citation['entry_number'] != str(located[1].get('entry_number') or ''))):
                 errors.append(f'Source review cites evidence from another unit: {key}')
+            elif row['book'] == 'laekningabok' and not row['section_number']:
+                if not any(block['text'] == citation['source_context']
+                           and block['pdf_page'] == int(citation['pdf_page'])
+                           for block in located[1]['section_content']['blocks']):
+                    errors.append(f'Source review cites evidence outside its source unit: {key}')
         for aid in lists['association_ids']:
             association = associations_by_id.get(aid)
             if association is None or association['symptom_evidence_id'] not in lists['evidence_ids']:
@@ -193,6 +209,10 @@ def main():
         if sid in labels or not sid.strip() or not row['label'].strip():
             errors.append(f'Duplicate or empty symptom definition: {sid}')
         labels[sid] = row['label']
+        try:
+            reject_editorial(row['label'], 'normalized symptom label')
+        except ValueError as exc:
+            errors.append(str(exc)+': '+sid)
     ids = set()
     backed = set()
     page_cache = {}
@@ -211,7 +231,7 @@ def main():
             errors.append(f'Unknown source book: {eid}')
             continue
         metadata = json.loads((book / 'book.json').read_text())
-        if not row['printed_page'].isdigit() or not row['pdf_page'].isdigit():
+        if not re.fullmatch(r'[0-9]+', row['pdf_page']):
             errors.append(f'Missing page evidence: {eid}')
             continue
         page_number = int(row['pdf_page'])
@@ -234,16 +254,17 @@ def main():
         fragments = page_cache[source].get(page_number, [])
         context = row['source_context']
         excerpt = row['exact_excerpt']
+        try:
+            reject_editorial(excerpt, 'exact source excerpt')
+        except ValueError as exc:
+            errors.append(str(exc)+': '+eid)
         valid = bool(excerpt.strip() and context.strip() and excerpt in context)
         valid = valid and any(context in page for page in fragments)
         # The source page heading must also attest the claimed printed page.
         printed_ok = False
         for page in fragments:
             heading = page.splitlines()[0]
-            if row['book'] == 'grasnytjar':
-                printed_ok |= bool(re.search(r'printed page \[?' + re.escape(row['printed_page']) + r'\]?(?:\D|$)', heading))
-            else:
-                printed_ok |= bool(re.search(r'Printed page \[?' + re.escape(row['printed_page']) + r'\]?(?:\D|$)', heading))
+            printed_ok |= matches_printed_locator(row, heading)
         if not valid or not printed_ok:
             errors.append(f'Exact source/page evidence not found: {eid} ({sid})')
         else:
@@ -252,6 +273,10 @@ def main():
         errors.append(f'Symptom has no valid direct source evidence: {sid}')
     errors.extend(validate_associations(root, associations, evidence, page_cache))
     errors.extend(validate_source_reviews(root, reviews, evidence, associations))
+    try:
+        load_remedies(root)
+    except (ValueError, KeyError, TypeError) as exc:
+        errors.append('Remedy pilot: '+str(exc))
     for error in errors[:30]:
         print('ERROR:', error)
     if len(errors) > 30:

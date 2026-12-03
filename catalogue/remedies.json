@@ -1,0 +1,296 @@
+[
+  {
+    "id": "1b66bd87-53ba-5dac-a285-29d11bd34742",
+    "book": "grasnytjar",
+    "source_unit_id": "f7199ee0-8acf-58cb-91bb-ef6825144597",
+    "source_file": "books/grasnytjar/transcription/plant-entries.md",
+    "pdf_page": 108,
+    "printed_page_label": "93",
+    "source_excerpt": "líka þat, at meria urtina, og leggia yfir haulin; þanninn er hún brúkud vid allann þrota, til at eyda hønum og dreifa.",
+    "discourse": "remedy_claim",
+    "materials": [
+      {
+        "quote": "urtina",
+        "quantity_quote": null
+      }
+    ],
+    "name_quotes": [],
+    "target_quotes": [
+      "allann þrota"
+    ],
+    "preparation_quotes": [
+      "meria urtina"
+    ],
+    "administration_quotes": [
+      "leggia yfir haulin"
+    ],
+    "frequency_duration_quotes": [],
+    "alternative_quotes": [],
+    "qualification_quotes": [],
+    "claim_quotes": [
+      "til at eyda hønum og dreifa"
+    ],
+    "attribution_quotes": [],
+    "editorial_notes": [
+      "Only the topical branch is indexed here. The earlier oral preparation in the same paragraph is not merged with it.",
+      "urtina refers back to the existing Hrafna-klucka entry; no modern taxon or plant part is supplied. Amount and frequency are unstated in this branch.",
+      "The claim is historical use/aim, not established efficacy or proof of a folk-medicine classification."
+    ],
+    "review_date": "2026-12-03",
+    "reviewer": "Codex (AI-assisted; no independent human check)",
+    "review_status": "reviewed—no open findings in scope",
+    "review_file": "books/grasnytjar/reference/character-glossary.md",
+    "review_anchor": "g-med001--remedy-pilot-topical-branch"
+  },
+  {
+    "id": "6e82abfa-c647-52fe-a516-b080cc9a6124",
+    "book": "laekningabok",
+    "source_unit_id": "212cdf2d-5f00-565d-abdb-29b191131367",
+    "source_file": "books/laekningabok/transcription/back-matter/recipes.md",
+    "pdf_page": 254,
+    "printed_page_label": "241",
+    "source_excerpt": "### No. 8.\n\n℞ *Saponis Venetæ* ʒj\n\n*Fellis tauri inspissati* *gr. x*\n\n*pulveris radicis ari* ʒß\n\n*Misce fiat pillulæ pondere.* *gr. j*\n\n*Consperge Pulvere Cinnamomi.*\n\n*S.* Rósensteens Barnapillur.",
+    "discourse": "instruction",
+    "materials": [
+      {
+        "quote": "Saponis Venetæ",
+        "quantity_quote": "ʒj"
+      },
+      {
+        "quote": "Fellis tauri inspissati",
+        "quantity_quote": "*gr. x*"
+      },
+      {
+        "quote": "pulveris radicis ari",
+        "quantity_quote": "ʒß"
+      },
+      {
+        "quote": "Pulvere Cinnamomi",
+        "quantity_quote": null
+      }
+    ],
+    "name_quotes": [
+      "Rósensteens Barnapillur."
+    ],
+    "target_quotes": [],
+    "preparation_quotes": [
+      "*Misce fiat pillulæ pondere.* *gr. j*",
+      "Consperge Pulvere Cinnamomi."
+    ],
+    "administration_quotes": [],
+    "frequency_duration_quotes": [],
+    "alternative_quotes": [],
+    "qualification_quotes": [],
+    "claim_quotes": [],
+    "attribution_quotes": [],
+    "editorial_notes": [
+      "The source names pills but states no route, administration frequency or target complaint in this recipe; these remain unrecorded.",
+      "Quantities are literal strings, including the per-pill gr. j phrase in preparation. No modern weight or dose is inferred. ß is the declared semis display proxy; exact historical glyph identity remains open in L-S001.",
+      "The final material is a dusting instruction rather than an additional quantified mixture component. No modern botanical/pharmaceutical identification is supplied."
+    ],
+    "review_date": "2026-12-03",
+    "reviewer": "Codex (AI-assisted; no independent human check)",
+    "review_status": "reviewed—open",
+    "review_file": "books/laekningabok/reference/glossary-differences.md",
+    "review_anchor": "l-med001--remedy-pilot-three-passages"
+  },
+  {
+    "id": "983b2cbb-82c0-51f8-bddc-0594ead6b0a4",
+    "book": "laekningabok",
+    "source_unit_id": "df392743-c333-5c9e-a8c5-212224c23d9d",
+    "source_file": "books/laekningabok/transcription/chapters/02.md",
+    "pdf_page": 75,
+    "printed_page_label": "62",
+    "source_excerpt": "Tak: hálfmørk **bygg-grjóna**, sjód þau í 2ur pottum vatns uns þau sprínga, med 2ur qvintínum **Saltpéturs**, sía svo grjónin frá, en blanda vid seydid 6 matskeidum af gódu Vínediki \\*) og 3ur lódum af **hunángi** \\*\\*); þetta er ágætur kjælandi dryckur.",
+    "discourse": "instruction",
+    "materials": [
+      {
+        "quote": "bygg-grjóna",
+        "quantity_quote": "hálfmørk"
+      },
+      {
+        "quote": "vatns",
+        "quantity_quote": "2ur pottum"
+      },
+      {
+        "quote": "Saltpéturs",
+        "quantity_quote": "2ur qvintínum"
+      },
+      {
+        "quote": "Vínediki",
+        "quantity_quote": "6 matskeidum"
+      },
+      {
+        "quote": "hunángi",
+        "quantity_quote": "3ur lódum"
+      }
+    ],
+    "name_quotes": [],
+    "target_quotes": [],
+    "preparation_quotes": [
+      "sjód þau í 2ur pottum vatns uns þau sprínga",
+      "med 2ur qvintínum **Saltpéturs**",
+      "sía svo grjónin frá",
+      "blanda vid seydid 6 matskeidum af gódu Vínediki \\*) og 3ur lódum af **hunángi**"
+    ],
+    "administration_quotes": [],
+    "frequency_duration_quotes": [],
+    "alternative_quotes": [],
+    "qualification_quotes": [],
+    "claim_quotes": [
+      "þetta er ágætur kjælandi dryckur"
+    ],
+    "attribution_quotes": [],
+    "editorial_notes": [
+      "This is a household-style preparation selected for its kitchen operations; the source does not establish popular/folk transmission.",
+      "Only this preparation paragraph is indexed. Serving amount, frequency, duration and a named target complaint are not stated here and are not inferred from neighbouring instructions.",
+      "Source measures remain literal; no modern volume/weight conversion. The footnote call signs remain source scaffolding within the excerpt; their notes are not silently made part of this preparation."
+    ],
+    "review_date": "2026-12-03",
+    "reviewer": "Codex (AI-assisted; no independent human check)",
+    "review_status": "reviewed—no open findings in scope",
+    "review_file": "books/laekningabok/reference/glossary-differences.md",
+    "review_anchor": "l-med001--remedy-pilot-three-passages"
+  },
+  {
+    "id": "185fba20-83e0-5276-85a0-3075cf629ce8",
+    "book": "laekningabok",
+    "source_unit_id": "5c98d804-960e-5d6c-aa51-0d11ac985d04",
+    "source_file": "books/laekningabok/transcription/chapters/02.md",
+    "pdf_page": 73,
+    "printed_page_label": "60",
+    "source_excerpt": "> \\*\\*) **Blódbergs-seydi** eda theevatn af **Blódbergi** (*Thymas Serpillum*), mætti vel brúka fyrir **Einirberja-seydi**; þad er bædi blódþynnandi og blódleysandi, og hjálpar mørgum eingaungu yduglega druckid, jafnframt volgu fótabadi, eda einkum því í Skír. gr. til §. 78, umtalada **Gufubadi**. Th.",
+    "discourse": "attributed_recommendation",
+    "materials": [
+      {
+        "quote": "Blódbergi",
+        "quantity_quote": null
+      }
+    ],
+    "name_quotes": [
+      "Blódbergs-seydi",
+      "Thymas Serpillum"
+    ],
+    "target_quotes": [],
+    "preparation_quotes": [
+      "theevatn af **Blódbergi**"
+    ],
+    "administration_quotes": [
+      "yduglega druckid"
+    ],
+    "frequency_duration_quotes": [],
+    "alternative_quotes": [
+      "mætti vel brúka fyrir **Einirberja-seydi**"
+    ],
+    "qualification_quotes": [
+      "jafnframt volgu fótabadi, eda einkum því í Skír. gr. til §. 78, umtalada **Gufubadi**"
+    ],
+    "claim_quotes": [
+      "blódþynnandi og blódleysandi",
+      "hjálpar mørgum eingaungu yduglega druckid"
+    ],
+    "attribution_quotes": [
+      "Th."
+    ],
+    "editorial_notes": [
+      "Signed Th.; the literal signature is retained. The edition’s preface, printedV/PDF10, ascribes Th. notes to the Landlæknir named there as Thorsteinsen. This is edition-ascribed identity, not independent authentication of composition; see L-H001 in glossary-differences.md.",
+      "The indexed block belongs to the §82 unit because of its physical position, but its double-asterisk call is in §81. It is not assigned to the new §82 topic. See L-E001 and this pilot review.",
+      "This is a proposed substitute with accompanying bathing alternatives, not a complete recipe. No amount or quantified schedule is stated. Historical blood claims are not modern pharmacological findings.",
+      "Thymas is retained literally; L-E001 records the separate errata quotation Fhymas and proposed Thymus. No modern taxon identity is inferred.",
+      "The adverb yduglega is preserved in the administration/claim quotes without assigning a numerical rate or fixed duration."
+    ],
+    "review_date": "2026-12-03",
+    "reviewer": "Codex (AI-assisted; no independent human check)",
+    "review_status": "reviewed—no open findings in scope",
+    "review_file": "books/laekningabok/reference/glossary-differences.md",
+    "review_anchor": "l-med001--remedy-pilot-three-passages"
+  },
+  {
+    "id": "d1cd141b-12e1-54cb-a2e7-f8aab77b88ee",
+    "book": "grasnytjar",
+    "source_unit_id": "f7199ee0-8acf-58cb-91bb-ef6825144597",
+    "source_file": "books/grasnytjar/transcription/plant-entries.md",
+    "pdf_page": 108,
+    "printed_page_label": "93",
+    "source_excerpt": "drepr orma i mønnum, og er þá best ad seyda urtina i mísu, og dreka sídan;",
+    "discourse": "remedy_claim",
+    "materials": [
+      {
+        "quote": "urtina",
+        "quantity_quote": null
+      },
+      {
+        "quote": "mísu",
+        "quantity_quote": null
+      }
+    ],
+    "name_quotes": [],
+    "target_quotes": [
+      "orma i mønnum"
+    ],
+    "preparation_quotes": [
+      "seyda urtina i mísu"
+    ],
+    "administration_quotes": [
+      "dreka sídan"
+    ],
+    "frequency_duration_quotes": [],
+    "alternative_quotes": [],
+    "qualification_quotes": [],
+    "claim_quotes": [
+      "drepr orma i mønnum"
+    ],
+    "attribution_quotes": [],
+    "editorial_notes": [
+      "Only the oral branch associated with the worm claim is indexed; it remains separate from the existing topical remedy in the same paragraph. The following reported application to qvidslitna menn is outside this excerpt.",
+      "urtina refers to LXIII Hrafna-klucka through the existing source unit. Keep both material names literally; no modern taxon, plant part, pharmaceutical identity or efficacy is supplied.",
+      "No amount, concentration, preparation time or administration schedule is stated. sídan records sequence after preparation, not a frequency or duration. The historical claim does not identify a worm species or establish folk transmission."
+    ],
+    "review_date": "2026-12-03",
+    "reviewer": "Codex (AI-assisted; no independent human check)",
+    "review_status": "reviewed—no open findings in scope",
+    "review_file": "books/grasnytjar/reference/character-glossary.md",
+    "review_anchor": "g-med002--remedy-batch-2-oral-preparation"
+  },
+  {
+    "id": "9b639e78-86f5-5c5d-b824-8480898429db",
+    "book": "laekningabok",
+    "source_unit_id": "f91568b0-02da-590b-bebd-ec895295af66",
+    "source_file": "books/laekningabok/transcription/back-matter/recipes.md",
+    "pdf_page": 254,
+    "printed_page_label": "241",
+    "source_excerpt": "### No. 4.\n\n℞ *Olei ricini Americani. qvantum sat.*\n\n*S.* Orma-olía (af henni takist hálf, 1 eda allt ad 2ur matskeidum í einu, eptir aldri.)",
+    "discourse": "instruction",
+    "materials": [
+      {
+        "quote": "Olei ricini Americani.",
+        "quantity_quote": "qvantum sat."
+      }
+    ],
+    "name_quotes": [
+      "Orma-olía"
+    ],
+    "target_quotes": [],
+    "preparation_quotes": [],
+    "administration_quotes": [
+      "af henni takist hálf, 1 eda allt ad 2ur matskeidum í einu, eptir aldri."
+    ],
+    "frequency_duration_quotes": [],
+    "alternative_quotes": [],
+    "qualification_quotes": [
+      "eptir aldri"
+    ],
+    "claim_quotes": [],
+    "attribution_quotes": [],
+    "editorial_notes": [
+      "The full recipe4 block is selected, read down the left column, separately from recipe8 in the right column. Its name Orma-olía is recorded as a name; no worm species, separate explicit target statement or accepted efficacy is inferred from the name.",
+      "The material quantity qvantum sat. remains a literal Latin string. The separate administration phrase retains hálf, 1 eda allt ad 2ur matskeidum í einu and eptir aldri together. No modern unit conversion, age bands, fixed dose or daily frequency is supplied.",
+      "No preparation operation, treatment duration or explicitly named route is stated in this selected recipe. takist is retained literally without inventing additional instructions. Pharmacological identification/translation of Olei ricini Americani is outside this batch."
+    ],
+    "review_date": "2026-12-03",
+    "reviewer": "Codex (AI-assisted; no independent human check)",
+    "review_status": "reviewed—no open findings in scope",
+    "review_file": "books/laekningabok/reference/glossary-differences.md",
+    "review_anchor": "l-med002--remedy-batch-2-recipe-4"
+  }
+]

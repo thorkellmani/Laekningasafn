@@ -11,6 +11,7 @@ import sys
 from collections import defaultdict,deque
 from contextlib import closing
 from pathlib import Path
+from transcription_annotations import load_annotations, matching_annotations, annotate_blocks, reject_editorial
 
 ROOT = Path(__file__).resolve().parents[1]
 FILES = {
@@ -42,6 +43,7 @@ def page_texts(path):
 
 
 def source_records(root):
+    annotations = load_annotations(root)
     with closing(sqlite3.connect(':memory:')) as database:
         database.row_factory=sqlite3.Row
         database.executescript((root/'tools/source_schema.sql').read_text())
@@ -79,7 +81,12 @@ def source_records(root):
             specific=[line for line in candidates if not reference or reference in line]
             context=(specific or candidates)[0]
         name.update(printed_page_number=printed,pdf_page=page,source_file=file.relative_to(root).as_posix(),source_context=context,printed_reference=reference,reference_inherited=inherited)
+        matches = matching_annotations(annotations, 'grasnytjar', page, context)
+        name['editorial_annotation_ids'] = json.dumps([row['id'] for row in matches])
+        reject_editorial(name['name'], 'plant name')
+        reject_editorial(name['source_text'], 'printed plant-name label')
     if any(queue for queue in register.values()):raise ValueError('Unmatched Latin register rows')
+    annotate_blocks(records, annotations)
     return records
 
 
@@ -99,6 +106,7 @@ def whole_term(term,text):
 
 
 def validate(root,records):
+    annotations = load_annotations(root)
     units={row['id']:('grasnytjar',row) for row in records['plants']}
     units.update({row['id']:('laekningabok',row) for row in records['laekningabok_sections']})
     pages={}
@@ -110,7 +118,14 @@ def validate(root,records):
             for block in row['section_content']['blocks']:
                 if block['text'] not in pages[source].get(block['pdf_page'],''):
                     raise ValueError('Source block not found on its page: '+row['id'])
+                matches = matching_annotations(annotations, book, block['pdf_page'], block['text'])
+                if matches and block.get('editorial_annotation_ids') != [a['id'] for a in matches]:
+                    raise ValueError('Source block lost editorial annotations: '+row['id'])
+                if matches and block.get('transcribed_text') != matches[0]['source_text']:
+                    raise ValueError('Source block has incorrect transcribed_text: '+row['id'])
     for row in records['plant_names']:
+        reject_editorial(row['name'], 'plant name')
+        reject_editorial(row['source_text'], 'printed plant-name label')
         source=(root/row['source_file']).resolve()
         if not source.is_relative_to((root/'books/grasnytjar/transcription').resolve()):raise ValueError('Invalid name source path')
         if source not in pages:pages[source]=page_texts(source)
@@ -120,14 +135,21 @@ def validate(root,records):
             raise ValueError('Printed name/line not in source context: '+str(row['id']))
         if row['printed_reference'] and row['printed_reference'] not in row['source_context'].replace('*',''):
             raise ValueError('Printed reference not in source context: '+str(row['id']))
+        expected_ids = [a['id'] for a in matching_annotations(annotations, 'grasnytjar', row['pdf_page'], row['source_context'])]
+        if json.loads(row['editorial_annotation_ids']) != expected_ids:
+            raise ValueError('Plant name lost editorial annotations: '+str(row['id']))
     register_source=root/'books/laekningabok/transcription/complete.md'
     if register_source not in pages:pages[register_source]=page_texts(register_source)
     for row in records['laekningabok_plants']:
+        for field in ['name', 'name_text', 'latin_text']:
+            reject_editorial(row[field] or '', 'plant register '+field)
         if row['entry_text'] not in pages[register_source].get(row['pdf_page'],''):
             raise ValueError('Plant-register entry missing source backing: '+row['id'])
     seen=set()
     occurrences=set()
     for row in records['ailment_attestations']:
+        reject_editorial(row['historical_name'], 'historical ailment name')
+        reject_editorial(row['latin_name'] or '', 'historical Latin name')
         occurrence=tuple(row.get(key) for key in ("book_id","source_unit_id","historical_name","latin_name","basis","printed_page_number","pdf_page","source_text"))
         if occurrence in occurrences:raise ValueError("Duplicate historical-name occurrence")
         occurrences.add(occurrence)

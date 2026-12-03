@@ -1,0 +1,93 @@
+[
+  {
+    "id": "L-R001",
+    "source_file": "books/laekningabok/transcription/back-matter/index.md",
+    "pdf_page": 241,
+    "source_text": "- Heybad, 78, nót.",
+    "display_note": "[editorial: initial “Hey” unclear; L-R001]",
+    "readings": [
+      {
+        "start": 2,
+        "end": 5,
+        "text": "Hey",
+        "kind": "unclear"
+      }
+    ],
+    "review_file": "books/laekningabok/reference/glossary-differences.md",
+    "review_anchor": "l-r001--heybad-initials"
+  },
+  {
+    "id": "L-R002",
+    "source_file": "books/laekningabok/transcription/back-matter/index.md",
+    "pdf_page": 241,
+    "source_text": "- Hjartarhorns salt, 86. — Spiritus, 34, 86.",
+    "display_note": "[editorial: initial “Hj” supplied; following “a” unclear; L-R002]",
+    "readings": [
+      {
+        "start": 2,
+        "end": 4,
+        "text": "Hj",
+        "kind": "supplied"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "text": "a",
+        "kind": "unclear"
+      }
+    ],
+    "review_file": "books/laekningabok/reference/glossary-differences.md",
+    "review_anchor": "l-r002--hjartarhorns-initials"
+  },
+  {
+    "id": "L-R003",
+    "source_file": "books/laekningabok/transcription/chapters/01.md",
+    "pdf_page": 16,
+    "source_text": "Eptir þetta skal lauga barnid, eda þvo af þeim saurindi þau, sem medfædd eru, í volgu vatni, hvert einkar gott væri ad blanda litlu víntári, helzt þegar børn eru líflítil; þannig skal þau lauga 3 eda 4 daga samfleytt, en sídan ecki. Satt er þad, ad medfæddur óhreinleiki er á sumum børnum fastari enn ødrum, ætti því ljósmædur ætíd ad hafa vid hønd lítid af **Kamille-blómstrum**, sem fást á læknisbúdum, edur **Baldursbráar brumi** — sem í flestum útvortis og jafnvel innvortis tilfellum, má brúka í stad Kamille-blómstra — sem sodin séu í laugarvatninu, skal þveginn þar útí lítill moli af **handsápu**, eptir ad urtabrumid er frásíad. Med þessu hreinsast þau mestu og føstustu saurindi øldúngis af líkamanum; þad styrkir líka hinn veika kropp og færir þá nytsemi med sér, sem lángt",
+    "display_note": "[editorial: “u” after “læknisbúd” unclear; L-R003]",
+    "readings": [
+      {
+        "start": 401,
+        "end": 402,
+        "text": "u",
+        "kind": "unclear"
+      }
+    ],
+    "review_file": "books/laekningabok/reference/glossary-differences.md",
+    "review_anchor": "l-r003--laeknisbudum-final-u"
+  },
+  {
+    "id": "L-R004",
+    "source_file": "books/laekningabok/transcription/chapters/01.md",
+    "pdf_page": 19,
+    "source_text": "Þad er flestum kunnugt, þegar børnin fædast í heiminn, ad þarmar þeirra eru fullir af svartleitum saurindum. Saurindi þessi egu ad réttu lagi ad hreinsast burt úr inníblum barnanna, ádur enn þau fá ad smacka nockra tegund mjólkur, ad frátekinni módurmjólkinni, annars skémma þau mjólkina, og verdur hvertveggja ad megnri ólifjun, sem orsakar enar sárustu innantøkur, óróa, harda teppun til baksins, og sídan á eptir daudlegt búkhlaup med flogum a), af hverjum qvølum og þjáníngum, samt inníflanna skémmdum líkaminn verdur blár eptir daudann, fyrir nedan bríngsmalirnar og vídar. Þessi høfudregla, á hverri svo mikid rídur, er í øllum løndum, þar tilveit, betur adgætt enn hér á landi, hvar yfir maklega má klaga; því litlu eptir fædínguna er børnum géfin annadhvert kúamjólk edur þau eru løgd á brjóst \\*), þar þad er vandi, hversu, sem hér um",
+    "display_note": "[editorial: “a” after “innífl” unclear; L-R004]",
+    "readings": [
+      {
+        "start": 492,
+        "end": 493,
+        "text": "a",
+        "kind": "unclear"
+      }
+    ],
+    "review_file": "books/laekningabok/reference/glossary-differences.md",
+    "review_anchor": "l-r004--inniflanna-first-a"
+  },
+  {
+    "id": "L-R005",
+    "source_file": "books/laekningabok/transcription/chapters/03.md",
+    "pdf_page": 119,
+    "source_text": "Jafnvel þótt þad beri tídum vid, ad **Amu** sjúkdómur komi med hægum tilfellum, þá skédur hitt ecki sjaldnar, ad hann heimsækir fólk med strídri sótt, svo sem: þúnga, máttleysi, sterkum høfudverki, ógledi og jafnvel uppsølu, sem ecki mínkar, fyrr enn raudur blettur sjest einhversstadar útkominn á líkama ens sjúka, hvad í fyrsta lagi er vant ad ské á 3ja eda 4da dægri; ad því búnu mínka hér greind tilfelli, medan **Aman** er út ad koma. Þegar hún kémur í andlitid, er høfudverkurinn ærid lángsamur; augnalokid bólgnar, svo augad lykst opt aptur, med sárri qvalar tilfinníngu. Stundum hleypur **Aman** úr einni kinn í adra, breidir sig um ennid, færist jafnvel aptur í hnackann, og varir hún þá optast lengi, opt med høfud-órum. Sama er ad segja um þad, þegar **Ristillinn** er mjøg breidur og lángur, er hann ætíd lángsamur og hvimleidt kránkdæmi. Þegar **Ama** kémur í fæturnar, finnst þeim veika, sem strengur liggi uppeptir lærunum ad innanverdu uppí lærkyrtilinn, sem",
+    "display_note": "[editorial: “k” after “ly” unclear; L-R005]",
+    "readings": [
+      {
+        "start": 534,
+        "end": 535,
+        "text": "k",
+        "kind": "unclear"
+      }
+    ],
+    "review_file": "books/laekningabok/reference/glossary-differences.md",
+    "review_anchor": "l-r005--lykst-k"
+  }
+]

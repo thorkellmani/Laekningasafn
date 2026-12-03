@@ -4,14 +4,9 @@ Source: Björn Halldórsson, *Grasnytjar* (1783), local scan: [Grasnytjar.pdf](.
 
 ## Status and conventions
 
-This transcription covers the complete main text, PDF pages 16–246 (printed pages 1–231). A full second visual review is complete, with user-confirmed readings and corrections from parallel reviewers merged on 2026-11-15. Historical spelling is preserved. Remaining transcription errors are possible; the separate OCR files remain unreviewed machine output.
+Editorial introduction. This part covers PDF16–246 (printed1–231). The inherited report describes a second visual review and the merging of user-confirmed readings and parallel-reviewer corrections on 2026-11-15. That report is provenance, not certification under the current baseline. The earlier introduction also referred to separate unreviewed OCR files; those files are not present in the current tree and are not an active editing source.
 
-- Preserve historical spelling, names, and wording, including historical botanical identifications.
-- Render the long s (ſ) as s and blackletter as ordinary Unicode text.
-- Join words split across lines; preserve compound hyphens as hyphens.
-- Omit decorative ornaments, signatures, and repeated catchwords at page bottoms.
-- Mark uncertain readings with `[?]` and unreadable text with `[ólesanlegt]`.
-- Keep source transcription separate from modern botanical interpretation and fictional game effects.
+Follow the [current editorial declaration](README.md#editorial-declaration) and [review procedure](../../../METHODOLOGY.md#scan-review-and-correction-procedure). Historical spelling and literal source errors are retained with declared glyph/layout regularization. Ordinary within-page line divisions are joined; cross-page word continuations remain locatable at their page boundaries. Legacy `[?]` and `[ólesanlegt]` notation must not be mistaken for a complete current uncertainty audit. Modern identification and game interpretation remain separate from source transcription.
 
 Complete main-text coverage: entries I–CXC, including cross-references. The source’s inconsistent entry numbering and apparent misprints are retained. Read the [front matter](front-matter.md), [afterword](eftirmali.md), [three registers](indexes.md), and [closing letters](end-matter.md) separately. See the [reference guide](../README.md) for coverage and review status.
 

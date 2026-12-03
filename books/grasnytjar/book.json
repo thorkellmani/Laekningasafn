@@ -35,5 +35,30 @@
     "source_annotations": [
       "indexes/ailment_attestations.csv"
     ]
+  },
+  "publication": {
+    "title_as_transcribed": "Gras-nytiar",
+    "place_as_transcribed": "Kaupmannahøfn",
+    "printer_as_transcribed": "August Friderich Stein",
+    "evidence_pdf_page": 6
+  },
+  "edition_credits": [
+    {
+      "name_as_credited": "Jón Eiríksson",
+      "role": "Additional credit on the digitizer’s cover; no sole editorial role inferred here.",
+      "evidence_pdf_page": 1,
+      "evidence_kind": "digitizer_cover"
+    }
+  ],
+  "editorial": {
+    "methodology": "../../METHODOLOGY.md",
+    "declaration": "transcription/README.md#editorial-declaration",
+    "review_records": "reference/character-glossary.md",
+    "reading_annotations": "reference/transcription-annotations.json"
+  },
+  "licensing": {
+    "editorial_contributions": "CC0-1.0",
+    "editorial_license": "../../LICENSE",
+    "scope": "Transcription and editorial contributions. This does not license third-party source scans."
   }
 }

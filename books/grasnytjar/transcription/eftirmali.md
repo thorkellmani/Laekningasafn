@@ -1,8 +1,8 @@
 # Grasnytjar — Eftir-máli
 
-Source transcription of the complete afterword, PDF pages 247–253, checked against the scan. Historical spelling and claims are retained; these describe the author's historical system. PDF pages 247–253 received a second visual proofreading pass on 2026-11-13 by the same assistant; this is not an independent review. `[?]` marks uncertain readings. Long s is rendered as s; line-break hyphenation is joined. Original compounds retain hyphens. The abbreviation `&c.` represents the printed et-cetera sign.
+Editorial introduction. This part transcribes the afterword, PDF247–253, retaining the author's historical spelling and claims. The inherited report records a second visual pass on 2026-11-13 by the same assistant, not an independent review or a full review under the current baseline. Follow the [editorial declaration](README.md#editorial-declaration) for glyph/layout regularization, page-boundary exceptions and uncertainty. In items 13 and 25, `&c.` is a declared representation of the printed et-cetera abbreviation, not a facsimile of its first sign or an expansion into words; see [G-D001](../reference/character-glossary.md#g-d001--declaration-and-introduction-reconciliation).
 
-The first two printed page numbers read **132** and **133**, although they follow page 231. Page 251 reads **136** and page 252 **137**. PDF page numbers below avoid this ambiguity.
+The first two printed page numbers read **132** and **133**, although they follow page231. PDF251 reads **136** and PDF252 **137**. PDF page numbers below avoid this ambiguity; printed labels remain literal.
 
 ## PDF page 247 — printed page 132 [sic]
 

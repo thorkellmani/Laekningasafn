@@ -25,6 +25,8 @@ The source parser lives in `tools/extract_laekningabok.py`; downstream game impo
 
 Ordered JSON blocks preserve their original wording and page. Stable UUIDs are retained for consumer compatibility. The historical namespace strings used for those IDs do not imply game-specific data.
 
+Qualified blocks retain their annotated `text` and add `transcribed_text` plus `editorial_annotation_ids`. Current cases are the two index entries on PDF241 (L-R001/L-R002) and body paragraphs on PDF16/PDF19/PDF119 (L-R003–L-R005); IDs link to the [annotation registry](../reference/transcription-annotations.json). `transcribed_text` omits the editorial label but retains candidate/supplied letters, so publish it with the linked qualifications. The SQLite `editorial_annotations` table contains the complete records; standalone structural SQL needs its companion registry. Blocks without this metadata have no registered annotation, not a guarantee of certainty. See the [shared format](../../../METHODOLOGY.md#machine-readable-editorial-annotations).
+
 ## Decisions and pitfalls
 
 - Preserve both logical section order and the printed section label. §162 is missing; logical §287 is printed as 237. The index records that distinction instead of repairing the transcription.
@@ -43,7 +45,7 @@ The shared [association catalogue](../../../catalogue/README.md#reviewed-associa
 
 ## First fresh extraction pass
 
-The [source-review ledger](../../../catalogue/source_review.csv) records the 41 chapter-I sections lacking symptom citations at revision `3859cab`, plus a targeted §55 context reread: 65 new descriptive citations and 49 relationships. Other already cited sections have not thereby been exhaustively rereviewed, and later chapters remain for a subsequent fresh pass.
+The [source-review ledger](../../../catalogue/source_review.csv) records the 41 chapter-I sections lacking symptom citations at revision `3859cab`, plus a targeted §55 context reread: 65 new descriptive citations and 49 relationships. At that first milestone, other already cited sections had not thereby been exhaustively rereviewed and later chapters remained outside the pass. Subsequent bounded passes below complete indexed-unit extraction coverage; they do not certify exhaustive interpretation or a full visual transcription review.
 
 Reading decisions include preserving the author's disagreement with the popular Adsókn attribution (§19); distinguishing ordinary/newborn material and postmortem coloration from live-patient disease findings (§9, §12); retaining the unrelated adult editorial case spanning §31 and §34; and keeping treatment-induced vomit and venesection specimens explicitly procedural. The §53 mouth eruptions have white/yellow versus darker/pitted descriptions, not an inferred mandatory color sequence. Bólur is retained as spots/eruptions rather than automatically converted to fluid blisters.
 
@@ -83,4 +85,6 @@ Specific observations in the diagnostic question lists (§313–315, and §20) u
 
 Treatment-produced effects, conditional contraindications and uncertain historical terms retain their context. New labels are editorial, not quotations or animation specifications. In §37 dreams of falling/swimming do not become actual movements; in §47 gripping something during a cough is a literal observation, with no game asset assigned. Blood from vitum has no invented precise opening. In §62 the hard/nodular abdomen belongs to the preceding comparison subject, not automatically Rachitis.
 
-**Deferred citation:** the preface reports Haldór losing his sight (PDF 10, printed VI). This remains in the ledger notes only because symptom evidence currently requires numeric printed pages. Roman-page support must be added before publishing that citation; no cause or new disease identity is inferred. Other explicit deferrals remain unresolved, not retroactively approved.
+**Former pagination-only deferral, resolved 2026-12-03:** the preface reports `Haldór misti sjón sína` on **printedV/PDF10** (the earlier note incorrectly said VI). [L-P001](../reference/glossary-differences.md#l-p001--roman-page-sight-loss-evidence) checks the scan and records admission as sight_loss evidence only, ID `1c57f251-1381-5216-905d-ca9e354474a6`. The [page-label format](../../../catalogue/README.md#page-labels-and-compatibility) retains V without inventing an Arabic page. No cause, diagnosis or ailment association is inferred. Other deferrals remain unresolved, not retroactively approved.
+
+The [remedy pilot](../../../catalogue/README.md#remedy-and-preparation-pilot) adds three curated records: recipe8, §84’s preparation paragraph and the signed Blódberg footnote on PDF73. The latter is physically indexed under §82 but answers a call in §81. Source-unit storage alone does not establish therapeutic topic or attribution; see L-MED001. Other recipe/section units are not remedy-reviewed by this pilot.

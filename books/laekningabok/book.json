@@ -46,5 +46,42 @@
     "source_annotations": [
       "indexes/ailment_attestations.csv"
     ]
+  },
+  "publication": {
+    "title_as_transcribed": "Læknínga-Bók fyrir almúga.",
+    "place_as_transcribed": "Kaupmannahöfn",
+    "printer_as_transcribed": "S. L. Møller",
+    "evidence_pdf_page": 6
+  },
+  "edition_credits": [
+    {
+      "name_as_credited": "Jóni Þorsteinssyni",
+      "role": "Named under Yfirlesin, aukin og endurbætt on the title page.",
+      "evidence_pdf_page": 6,
+      "evidence_kind": "printed_title"
+    },
+    {
+      "name_as_credited": "Sveini Pálssyni",
+      "role": "Named under Yfirlesin, aukin og endurbætt on the title page.",
+      "evidence_pdf_page": 6,
+      "evidence_kind": "printed_title"
+    },
+    {
+      "name_as_credited": "Þorsteini Jónssyni",
+      "role": "Named after Utgéfin ... af on the title page.",
+      "evidence_pdf_page": 6,
+      "evidence_kind": "printed_title"
+    }
+  ],
+  "editorial": {
+    "methodology": "../../METHODOLOGY.md",
+    "declaration": "transcription/README.md#editorial-declaration",
+    "review_records": "reference/glossary-differences.md",
+    "reading_annotations": "reference/transcription-annotations.json"
+  },
+  "licensing": {
+    "editorial_contributions": "CC0-1.0",
+    "editorial_license": "../../LICENSE",
+    "scope": "Transcription and editorial contributions. This does not license third-party source scans."
   }
 }

@@ -28,6 +28,7 @@ Do not edit generated snapshots independently. Make a transcription or reference
 ## Names, normalization and pitfalls
 
 - `name` is an extracted search label, not necessarily a verbatim whole printed phrase. `source_text` and the exact `source_context` preserve what supports it, with PDF/printed page and file locators.
+- `editorial_annotation_ids` is a JSON list linking a name occurrence to the [localized annotation registry](../reference/transcription-annotations.json). In particular, the Latin-register occurrence of `Lichen fruticulosus perforatus` links to G-R001; the intact body occurrence is separate. Keep the IDs/registry with CSV or structural SQL exports. The database contains the full records in `editorial_annotations` and the joined `plant_name_annotations` view. An empty list does not certify a reading.
 - Heading/name-line languages follow printed language markers. Extraction separates alternate names and omits descriptive qualifiers; the original line is retained for review.
 - Latin-register labels can expand a repeated genus abbreviation. Preserve the printed wording, original reference and exact source context alongside that expansion. Expansion does not establish a modern taxon identity.
 - The reviewed [Latin cross-reference table](../reference/latin-crossreferences.csv) retains all 306 rows, including printed reference errors. Four wrong source-to-body links are deliberately excluded from the associated name index; their printed names and reference problems remain in that reference table.
@@ -56,4 +57,6 @@ The front matter (PDF 1–15) supplies publication and scope information, rather
 
 The afterword (PDF 247–253) was also inspected and adds six exact page-level citations to the shared evidence CSV. These lie outside `plant_entries.json`, so their entry locators are blank and they are not counted among the 216 ledger units. No ailment link or fabricated entry ID was created. Its venesection blood description spans PDF 251–252, whose printed labels are 136–137 [sic]. Black/clotted blood and the salty liquid above it remain sample observations with historical claims intact. Named memory loss/ofsvefn and chewing-attributed mucus/mouth warmth do not become modern diagnoses or authored patient animations.
 
-The evidence table still requires numeric printed-page values. Any future candidate on an unnumbered leaf must be held until that limitation is addressed; do not substitute the PDF number as a printed number.
+The [page-label format](../../../catalogue/README.md#page-labels-and-compatibility) now supports Roman labels and unnumbered leaves alongside required PDF locators. Do not substitute a PDF number for a printed label.
+
+The [remedy pilot](../../../catalogue/README.md#remedy-and-preparation-pilot) indexes one topical branch of LXIII with exact material/preparation/use/claim quotations. It reuses the existing source unit; this does not imply remedy-extraction coverage of all216 units or turn the symptom ledger into a remedy ledger.

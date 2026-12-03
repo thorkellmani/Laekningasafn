@@ -2,7 +2,7 @@
 
 eptir §. tølu.
 
-Double rule.
+[Double rule.]
 
 ### A.
 
@@ -261,8 +261,8 @@ Running head: `228 Adal-Registur.`
 - Herdakalda, 175.
 - Herdslu-vatn smida, sjá Járnvatn.
 - Hettusótt, 149.
-- Heybad, 78, nót.
-- Hjartarhorns salt, 86. — Spiritus, 34, 86.
+- Heybad, 78, nót. [editorial: initial “Hey” unclear; L-R001]
+- Hjartarhorns salt, 86. — Spiritus, 34, 86. [editorial: initial “Hj” supplied; following “a” unclear; L-R002]
 
 ## Printed page 229 — PDF 242
 
