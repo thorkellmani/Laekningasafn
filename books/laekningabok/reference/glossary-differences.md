@@ -1,6 +1,6 @@
 # Lækningabók — additions to the shared glossary
 
-**Authority and status (2026-12-02):** apply the [shared scholarly baseline](../../../METHODOLOGY.md) and this book's [editorial declaration](../transcription/README.md#editorial-declaration). Dated user rulings below are inherited review provenance. They are not independent scholarly support, and an apparent word identity does not prove unprinted letters. The qualifications and open records below supersede categorical inherited claims. The task1 review has now qualified the two index restorations in the text; other inherited readings remain subject to bounded review.
+**Authority and status (2026-12-02):** apply the [shared scholarly baseline](../../../METHODOLOGY.md) and this book's [editorial declaration](../METHODOLOGY.md). Dated user rulings below are inherited review provenance. They are not independent scholarly support, and an apparent word identity does not prove unprinted letters. The qualifications and open records below supersede categorical inherited claims. The task1 review has now qualified the two index restorations in the text; other inherited readings remain subject to bounded review.
 
 Use [Grasnytjar’s character glossary](../../grasnytjar/reference/character-glossary.md) as the shared foundation. Consult its images on demand. These differences apply only to Lækningabók; do not change the shared reference to match this later book. Same-page, same-typeface comparisons take precedence over analogies between books.
 
@@ -28,7 +28,7 @@ Report a new systematic spelling once per chunk, not per word. Flag `content-odd
 
 ## Baseline review records
 
-Common metadata for L-M001–L-M003: **2026-12-02; Codex, AI-assisted visual inspection; no independent human check in this pass**. Source: 1834 edition, PDF/checksum in [book.json](../book.json); inspected working tree based on `fffa42155f3f238589d8a00aae6f78d1865139f7`. All actions are documentation only; transcription before → after: unchanged. Scholarly source IDs resolve to exact sections in the [baseline register](../../../METHODOLOGY.md#cited-methodological-sources). Whole-book status remains **not reviewed under this baseline**. Other inherited damage/capital/errata decisions above were not newly verified by these samples.
+Common metadata for L-M001–L-M003: **2026-12-02; Codex, AI-assisted visual inspection; no independent human check in this pass**. Source: 1834 edition, PDF/checksum in [book.json](../book.json); inspected working tree based on `fffa42155f3f238589d8a00aae6f78d1865139f7`. All actions are documentation only; transcription before → after: unchanged. Scholarly source IDs resolve to exact sections in the [baseline register](../../../reference/methodological-sources.md). Whole-book status remains **not reviewed under this baseline**. Other inherited damage/capital/errata decisions above were not newly verified by these samples.
 
 ### L-M001 — letterspacing, divisions, notes and signature
 

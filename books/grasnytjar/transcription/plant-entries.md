@@ -1,14 +1,4 @@
-# Grasnytjar — plant entries, original spelling
-
-Source: Björn Halldórsson, *Grasnytjar* (1783), local scan: [Grasnytjar.pdf](../source/Grasnytjar.pdf).
-
-## Status and conventions
-
-Editorial introduction. This part covers PDF16–246 (printed1–231). The inherited report describes a second visual review and the merging of user-confirmed readings and parallel-reviewer corrections on 2026-11-15. That report is provenance, not certification under the current baseline. The earlier introduction also referred to separate unreviewed OCR files; those files are not present in the current tree and are not an active editing source.
-
-Follow the [current editorial declaration](README.md#editorial-declaration) and [review procedure](../../../METHODOLOGY.md#scan-review-and-correction-procedure). Historical spelling and literal source errors are retained with declared glyph/layout regularization. Ordinary within-page line divisions are joined; cross-page word continuations remain locatable at their page boundaries. Legacy `[?]` and `[ólesanlegt]` notation must not be mistaken for a complete current uncertainty audit. Modern identification and game interpretation remain separate from source transcription.
-
-Complete main-text coverage: entries I–CXC, including cross-references. The source’s inconsistent entry numbering and apparent misprints are retained. Read the [front matter](front-matter.md), [afterword](eftirmali.md), [three registers](indexes.md), and [closing letters](end-matter.md) separately. See the [reference guide](../README.md) for coverage and review status.
+# Grasnytjar — plant entries
 
 ## PDF page 16 — printed page [1]
 

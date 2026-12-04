@@ -1,7 +1,5 @@
 # Grasnytjar — registers
 
-Editorial introduction. Original-spelling register transcription from the page images. The inherited report records completion of a second visual review on 2026-11-15 and incorporation of its corrections; this is historical provenance, not a full review under the current baseline. Follow the [editorial declaration](README.md#editorial-declaration) and [current reference records](../reference/character-glossary.md#baseline-review-records). Register numbers remain literal; the Icelandic register refers to entries, not PDF pages. G-R001 now qualifies the r in one Latin-register reading. Legacy `[?]` notation does not constitute a complete uncertainty audit.
-
 ## PDF page 254
 
 ### Registr yfir framanskrifud íslendsk Urta-Nøfn.

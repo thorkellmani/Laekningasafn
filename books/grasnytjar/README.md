@@ -1,11 +1,11 @@
 # Grasnytjar (1783)
 
-**Björn Halldórsson, *Grasnytjar*, 1783.** The scan's library cover also credits Jón Eiríksson. This folder preserves the historical edition and its reviewed transcription; botanical identification and modern interpretation are separate work.
+**Björn Halldórsson, *Grasnytjar*, 1783.** The scan's library cover also credits Jón Eiríksson. This folder preserves the historical edition and its transcription; botanical identification and modern interpretation are separate work.
 
 - [Original scan on Bækur.is](https://baekur.is/bok/5a8eb85a-396f-4a31-90c0-0ba113c2c581)
 - [PDF scan](source/Grasnytjar.pdf): **305 PDF pages**, including covers, binding and blank leaves; stored with Git LFS.
 - [Complete reading copy](transcription/complete.md)
-- [Editorial declaration, decisions and editing instructions](transcription/README.md#editorial-declaration)
+- [Transcription conventions](METHODOLOGY.md)
 - [Shared methodology and convention audit](../../METHODOLOGY.md)
 - [Edition metadata and assembly order](book.json)
 - [Binary checksums](checksums.sha256)
@@ -23,7 +23,7 @@ The depot retains this existing 1783 scan as its transcription witness; this aud
 | `indexes/` | [Source entries, historical names and directly cited ailment occurrences](indexes/README.md) |
 | `reference/` | Character glossary, source-image comparisons and Latin cross-reference table |
 
-The transcription guide and shared methodology are the starting points for editing. The [character glossary](reference/character-glossary.md) carries detailed source comparisons, reading history and bounded review records. Earlier agreement is not independent evidence; unresolved readings remain qualified. Modern plant names do not override the scan. This methodology audit does not constitute a full scan review under the new baseline.
+The [transcription contents](transcription/README.md) link to individual parts. The [character glossary](reference/character-glossary.md) contains scan comparisons, reading decisions and review records.
 
 ## Source-backed index
 

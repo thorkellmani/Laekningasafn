@@ -5,7 +5,7 @@
 - [Original scan on Bækur.is](https://baekur.is/bok/48e797f0-2c3d-412f-ba22-c6a9884fb3cf)
 - [PDF scan](source/Laekningabok_fyrir.pdf): **261 PDF pages**, including cover, binding and blank leaves; stored with Git LFS.
 - [Complete reading copy](transcription/complete.md)
-- [Editorial declaration, chapter navigation and reading pitfalls](transcription/README.md#editorial-declaration)
+- [Transcription conventions](METHODOLOGY.md)
 - [Shared methodology and convention audit](../../METHODOLOGY.md)
 - [Edition metadata and assembly order](book.json)
 - [Binary checksums](checksums.sha256)
@@ -23,7 +23,7 @@ The depot retains this existing 1834 scan as its transcription witness; this aud
 | `indexes/` | [Source entries, historical names and directly cited ailment occurrences](indexes/README.md) |
 | `reference/` | This book's differences from the shared character glossary and detailed user rulings |
 
-The [transcription guide](transcription/README.md) declares this book's editorial practices and identifies files to edit. The [book-specific reference](reference/glossary-differences.md) holds reading history, evidence and open issues; same-typeface evidence takes precedence over cross-book analogy. Earlier agreement does not settle an unsupported restoration or glyph identity. This methodology audit does not constitute a full scan review under the new baseline.
+The [transcription contents](transcription/README.md) link to individual parts. The [book-specific reference](reference/glossary-differences.md) contains scan comparisons, reading decisions and open questions.
 
 ## Source-backed index
 

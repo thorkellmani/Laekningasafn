@@ -33,7 +33,9 @@ class NormalizationPilotTests(unittest.TestCase):
         bundle = json.loads(json.dumps(export_pilot(self.root)))
         self.assertEqual(bundle['records'], self.data['records'])
         self.assertEqual(set(bundle['books']), {'grasnytjar', 'laekningabok'})
-        self.assertIn('editorial_declaration_markdown', bundle['books']['grasnytjar'])
+        for book, exported in bundle['books'].items():
+            self.assertEqual(exported['editorial_declaration_markdown'],
+                             (ROOT/'books'/book/'METHODOLOGY.md').read_text())
         annotation = bundle['editorial_annotations'][0]
         self.assertEqual(annotation['id'], 'L-R005')
         self.assertEqual(annotation['readings'][0]['kind'], 'unclear')

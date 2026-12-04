@@ -1,7 +1,5 @@
 # Grasnytjar — title page and preface
 
-Editorial introduction. Transcribed from the local PDF's page images, PDF1–15. The inherited introduction reports completion of the initial transcription and a second visual pass of this range; this is earlier review provenance, not review under the current baseline. The former second-pass log is retired from the working tree. Use the [book review history](../README.md#review-history), [current editorial declaration](README.md#editorial-declaration) and [character reference](../reference/character-glossary.md) for present guidance. Historical spelling is retained with declared glyph/layout regularization; cross-page word continuations remain at their page boundaries. Legacy `[?]` marks require localized assessment under the current procedure.
-
 ## PDF page 1 — modern library cover sheet
 
 Bækur.is — Landsbókasafn Íslands – Háskólabókasafn

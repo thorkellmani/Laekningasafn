@@ -119,7 +119,7 @@ def export_pilot(root=ROOT):
         metadata = json.loads((folder/'book.json').read_text())
         data['books'][book] = {
             'metadata': metadata,
-            'editorial_declaration_markdown': (folder/'transcription/README.md').read_text(),
+            'editorial_declaration_markdown': (folder/metadata['editorial']['declaration'].split('#', 1)[0]).read_text(),
         }
     ids = {i for r in data['records'] for i in r['editorial_annotation_ids']}
     data['editorial_annotations'] = [a for a in load_annotations(root) if a['id'] in ids]

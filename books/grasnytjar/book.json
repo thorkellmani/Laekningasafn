@@ -52,7 +52,7 @@
   ],
   "editorial": {
     "methodology": "../../METHODOLOGY.md",
-    "declaration": "transcription/README.md#editorial-declaration",
+    "declaration": "METHODOLOGY.md",
     "review_records": "reference/character-glossary.md",
     "reading_annotations": "reference/transcription-annotations.json"
   },

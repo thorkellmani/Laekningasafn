@@ -1,7 +1,5 @@
 # Grasnytjar — title page and preface
 
-Editorial introduction. Transcribed from the local PDF's page images, PDF1–15. The inherited introduction reports completion of the initial transcription and a second visual pass of this range; this is earlier review provenance, not review under the current baseline. The former second-pass log is retired from the working tree. Use the [book review history](../README.md#review-history), [current editorial declaration](README.md#editorial-declaration) and [character reference](../reference/character-glossary.md) for present guidance. Historical spelling is retained with declared glyph/layout regularization; cross-page word continuations remain at their page boundaries. Legacy `[?]` marks require localized assessment under the current procedure.
-
 ## PDF page 1 — modern library cover sheet
 
 Bækur.is — Landsbókasafn Íslands – Háskólabókasafn
@@ -101,17 +99,7 @@ Nafnid bæklingsins er ecki mikid umtals efni; menn hafa her i landi kallad gras
 ## PDF page 15 — end of preface
 
 einginn lagamadr mun banna buanda, at øfna ser þar nyt-urtum, sem hann á friálsa gras-nyt. Eg óska heilshugar at lesarinn lifi sæll, vid grøsin græn, og geti þetta mitt ømak ordid honum at gagni, eins og gras-nytiar hafa mer ordid, þá gledr þat mig alla æfi, þángat til vid leggiumz, at sofa sætt og vært undir grænni torfu.
-# Grasnytjar — plant entries, original spelling
-
-Source: Björn Halldórsson, *Grasnytjar* (1783), local scan: [Grasnytjar.pdf](../source/Grasnytjar.pdf).
-
-## Status and conventions
-
-Editorial introduction. This part covers PDF16–246 (printed1–231). The inherited report describes a second visual review and the merging of user-confirmed readings and parallel-reviewer corrections on 2026-11-15. That report is provenance, not certification under the current baseline. The earlier introduction also referred to separate unreviewed OCR files; those files are not present in the current tree and are not an active editing source.
-
-Follow the [current editorial declaration](README.md#editorial-declaration) and [review procedure](../../../METHODOLOGY.md#scan-review-and-correction-procedure). Historical spelling and literal source errors are retained with declared glyph/layout regularization. Ordinary within-page line divisions are joined; cross-page word continuations remain locatable at their page boundaries. Legacy `[?]` and `[ólesanlegt]` notation must not be mistaken for a complete current uncertainty audit. Modern identification and game interpretation remain separate from source transcription.
-
-Complete main-text coverage: entries I–CXC, including cross-references. The source’s inconsistent entry numbering and apparent misprints are retained. Read the [front matter](front-matter.md), [afterword](eftirmali.md), [three registers](indexes.md), and [closing letters](end-matter.md) separately. See the [reference guide](../README.md) for coverage and review status.
+# Grasnytjar — plant entries
 
 ## PDF page 16 — printed page [1]
 
@@ -3839,10 +3827,6 @@ Bialla, hún er nedri partr marikiarnans.
 Allar þessar tegundir matbúaz eins og æti-þáng, og allar þær eru betri til mann-elldis enn æti þángid, sem einasta lengir líf manns i húngurs tíd.
 # Grasnytjar — Eftir-máli
 
-Editorial introduction. This part transcribes the afterword, PDF247–253, retaining the author's historical spelling and claims. The inherited report records a second visual pass on 2026-11-13 by the same assistant, not an independent review or a full review under the current baseline. Follow the [editorial declaration](README.md#editorial-declaration) for glyph/layout regularization, page-boundary exceptions and uncertainty. In items 13 and 25, `&c.` is a declared representation of the printed et-cetera abbreviation, not a facsimile of its first sign or an expansion into words; see [G-D001](../reference/character-glossary.md#g-d001--declaration-and-introduction-reconciliation).
-
-The first two printed page numbers read **132** and **133**, although they follow page231. PDF251 reads **136** and PDF252 **137**. PDF page numbers below avoid this ambiguity; printed labels remain literal.
-
 ## PDF page 247 — printed page 132 [sic]
 
 ### Eftir-máli.
@@ -3921,8 +3905,6 @@ um eda hnettum, vatnid ofaná því hefir skarpan seltu smeck, þessa bresti bl�
 
 Þetta er at mestu leiti tekid úr Hr. v Aphelens Historia naturali, enn hann qvadst tekid hafa af forsøgnum Hr. Bernards de Jussieu, sem var urtagards madr Fracka-Kóngs.
 # Grasnytjar — registers
-
-Editorial introduction. Original-spelling register transcription from the page images. The inherited report records completion of a second visual review on 2026-11-15 and incorporation of its corrections; this is historical provenance, not a full review under the current baseline. Follow the [editorial declaration](README.md#editorial-declaration) and [current reference records](../reference/character-glossary.md#baseline-review-records). Register numbers remain literal; the Icelandic register refers to entries, not PDF pages. G-R001 now qualifies the r in one Latin-register reading. Legacy `[?]` notation does not constitute a complete uncertainty audit.
 
 ## PDF page 254
 
@@ -5048,8 +5030,6 @@ Editorial introduction. Original-spelling register transcription from the page i
 | Æti-þari | 81, 109, 190. |
 | Æxli, siá Hnútar. | |
 # Grasnytjar — end matter
-
-Editorial introduction. This part contains transcribed closing material on PDF296–301 and descriptions of the remaining blank/binding pages through PDF305. The inherited report records a second visual review of PDF296–305 on 2026-11-15; that is provenance, not a full review under the current baseline. Use the [editorial declaration](README.md#editorial-declaration) for glyph/layout regularization and cross-page continuations, and the [book review history](../README.md#review-history) for earlier coverage. Descriptions of blank leaves, binding and later marks are editorial, separate from the historical letters.
 
 ## PDF page 296
 

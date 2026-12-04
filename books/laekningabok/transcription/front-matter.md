@@ -1,8 +1,4 @@
-# Lækningabók fyrir almúga (1834) — historical transcription
-
-Editorial introduction. The inherited report describes transcription of all 261 PDF pages and a word-by-word scan comparison, followed by user decisions on outstanding questions on 2026-11-17 and 2026-11-18. Its description of that comparison as independent has not been independently established in the present work. Those reports do not establish that every reading is certain or that the whole book has been reviewed under the current baseline. See the [book review history](../README.md#review-history), [current editorial declaration](README.md#editorial-declaration) and [book-specific evidence records](../reference/glossary-differences.md). The [Grasnytjar reference](../../grasnytjar/reference/character-glossary.md) supplies comparison material; same-book/same-typeface evidence takes precedence.
-
-Printed labels and PDF scan order are distinguished. Historical spelling is retained with declared glyph/layout regularization; within-page line divisions are normally joined, while cross-page continuations remain at their page boundaries. In running text, bold represents letterspacing and italics contrasting Roman type; the declaration records the title/heading exceptions. `>` marks footnote text and `[framh.]` is an editorial continuation label. English descriptions, running-head labels and bracketed layout notes are editorial scaffolding. The printed et-cetera abbreviation is represented by `&c.` where declared, without expanding it into words; see [L-D001](../reference/glossary-differences.md#l-d001--declaration-and-introduction-reconciliation).
+# Lækningabók fyrir almúga (1834)
 
 ## Unnumbered — PDF 1
 

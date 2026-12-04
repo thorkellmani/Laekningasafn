@@ -1,7 +1,5 @@
 # Grasnytjar — end matter
 
-Editorial introduction. This part contains transcribed closing material on PDF296–301 and descriptions of the remaining blank/binding pages through PDF305. The inherited report records a second visual review of PDF296–305 on 2026-11-15; that is provenance, not a full review under the current baseline. Use the [editorial declaration](README.md#editorial-declaration) for glyph/layout regularization and cross-page continuations, and the [book review history](../README.md#review-history) for earlier coverage. Descriptions of blank leaves, binding and later marks are editorial, separate from the historical letters.
-
 ## PDF page 296
 
 Til Herr Conferentzraad Erichsen.
