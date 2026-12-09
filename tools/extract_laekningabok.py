@@ -14,6 +14,7 @@ import sys
 import uuid
 from pathlib import Path
 from transcription_annotations import load_annotations, annotate_block_list
+from modern_spellings import search_text
 
 ROOT = Path(__file__).resolve().parents[1]
 DEPOT = ROOT
@@ -47,6 +48,11 @@ TOPIC_LINE_RE = re.compile(r"^(?!\*\*|>|\||- |\[).{3,110}\.(?:\s*(?:\\\*)+\))?$"
 
 def die(message):
     sys.exit(f"extract_laekningabok: {message}")
+
+
+def source_id(key):
+    """Keep existing identifiers when a source s form is restored."""
+    return str(uuid.uuid5(NAMESPACE, search_text(key)))
 
 
 def warn(message):
@@ -108,9 +114,9 @@ def parse():
             start("chapter_intro", heading=line[3:])
             current["blocks"].append(block("heading", line, page))
             continue
-        if line in BACK_MATTER:
+        if search_text(line) in BACK_MATTER:
             chapter, topic = None, None
-            start(BACK_MATTER[line], heading=line[3:])
+            start(BACK_MATTER[search_text(line)], heading=line[3:])
             current["blocks"].append(block("heading", line, page))
             continue
         if m := SECTION_RE.match(line):
@@ -164,7 +170,7 @@ def parse():
 
 # Italic spans in a register line; "\\*" is an escaped asterisk (a footnote marker), not italics.
 ITALIC_RE = re.compile(r"(?<!\\)\*")
-SEE_RE = re.compile(r"(?:^|,)\s*sjá\s+(?P<target>[^.,]+)\.?\s*$")
+SEE_RE = re.compile(r"(?:^|,)\s*[sſ]já\s+(?P<target>[^.,]+)\.?\s*$")
 
 
 def register_plants(units):
@@ -196,7 +202,7 @@ def register_plants(units):
         plants.append({"name": name, "name_text": name_text, "latin_text": latin,
                        "see_target": see.group("target").strip() if see else None,
                        "entry_text": entry, "page": b["printed_page"], "pdf": b["pdf_page"],
-                       "id": str(uuid.uuid5(NAMESPACE, f"register_plant:{name}"))})
+                       "id": source_id(f"register_plant:{name}")})
     if len({p["name"] for p in plants}) != len(plants):
         die("duplicate names in the plant register")
     return plants
@@ -244,7 +250,7 @@ def main():
             key = f"recipe:{u['recipe_number']}"
         else:
             key = f"{u['kind']}:{u['heading']}:{u['page']['pdf']}"
-        u["id"] = str(uuid.uuid5(NAMESPACE, key))
+        u["id"] = source_id(key)
         if not u["blocks"]:
             die(f"empty unit {key}")
     if len({u["id"] for u in units}) != len(units):

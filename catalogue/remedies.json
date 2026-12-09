@@ -39,7 +39,7 @@
     "review_date": "2026-12-03",
     "reviewer": "Codex (AI-assisted; no independent human check)",
     "review_status": "reviewed—no open findings in scope",
-    "review_file": "books/grasnytjar/reference/character-glossary.md",
+    "review_file": "books/grasnytjar/reference/review-records.md",
     "review_anchor": "g-med001--remedy-pilot-topical-branch"
   },
   {
@@ -49,7 +49,7 @@
     "source_file": "books/laekningabok/transcription/back-matter/recipes.md",
     "pdf_page": 254,
     "printed_page_label": "241",
-    "source_excerpt": "### No. 8.\n\n℞ *Saponis Venetæ* ʒj\n\n*Fellis tauri inspissati* *gr. x*\n\n*pulveris radicis ari* ʒß\n\n*Misce fiat pillulæ pondere.* *gr. j*\n\n*Consperge Pulvere Cinnamomi.*\n\n*S.* Rósensteens Barnapillur.",
+    "source_excerpt": "### No. 8.\n\n℞ *Saponis Venetæ* ʒj\n\n*Fellis tauri inspissati* *gr. x*\n\n*pulveris radicis ari* ʒß\n\n*Misce fiat pillulæ pondere.* *gr. j*\n\n*Consperge Pulvere Cinnamomi.*\n\n*S.* Róſenſteens Barnapillur.",
     "discourse": "instruction",
     "materials": [
       {
@@ -70,7 +70,7 @@
       }
     ],
     "name_quotes": [
-      "Rósensteens Barnapillur."
+      "Róſenſteens Barnapillur."
     ],
     "target_quotes": [],
     "preparation_quotes": [
@@ -91,7 +91,7 @@
     "review_date": "2026-12-03",
     "reviewer": "Codex (AI-assisted; no independent human check)",
     "review_status": "reviewed—open",
-    "review_file": "books/laekningabok/reference/glossary-differences.md",
+    "review_file": "books/laekningabok/reference/review-records.md",
     "review_anchor": "l-med001--remedy-pilot-three-passages"
   },
   {
@@ -101,7 +101,7 @@
     "source_file": "books/laekningabok/transcription/chapters/02.md",
     "pdf_page": 75,
     "printed_page_label": "62",
-    "source_excerpt": "Tak: hálfmørk **bygg-grjóna**, sjód þau í 2ur pottum vatns uns þau sprínga, med 2ur qvintínum **Saltpéturs**, sía svo grjónin frá, en blanda vid seydid 6 matskeidum af gódu Vínediki \\*) og 3ur lódum af **hunángi** \\*\\*); þetta er ágætur kjælandi dryckur.",
+    "source_excerpt": "Tak: hálfmørk **bygg-grjóna**, ſjód þau í 2ur pottum vatns uns þau ſprínga, med 2ur qvintínum **Saltpéturs**, ſía ſvo grjónin frá, en blanda vid ſeydid 6 matſkeidum af gódu Vínediki \\*) og 3ur lódum af **hunángi** \\*\\*); þetta er ágætur kjælandi dryckur.",
     "discourse": "instruction",
     "materials": [
       {
@@ -118,7 +118,7 @@
       },
       {
         "quote": "Vínediki",
-        "quantity_quote": "6 matskeidum"
+        "quantity_quote": "6 matſkeidum"
       },
       {
         "quote": "hunángi",
@@ -128,10 +128,10 @@
     "name_quotes": [],
     "target_quotes": [],
     "preparation_quotes": [
-      "sjód þau í 2ur pottum vatns uns þau sprínga",
+      "ſjód þau í 2ur pottum vatns uns þau ſprínga",
       "med 2ur qvintínum **Saltpéturs**",
-      "sía svo grjónin frá",
-      "blanda vid seydid 6 matskeidum af gódu Vínediki \\*) og 3ur lódum af **hunángi**"
+      "ſía ſvo grjónin frá",
+      "blanda vid ſeydid 6 matſkeidum af gódu Vínediki \\*) og 3ur lódum af **hunángi**"
     ],
     "administration_quotes": [],
     "frequency_duration_quotes": [],
@@ -149,7 +149,7 @@
     "review_date": "2026-12-03",
     "reviewer": "Codex (AI-assisted; no independent human check)",
     "review_status": "reviewed—no open findings in scope",
-    "review_file": "books/laekningabok/reference/glossary-differences.md",
+    "review_file": "books/laekningabok/reference/review-records.md",
     "review_anchor": "l-med001--remedy-pilot-three-passages"
   },
   {
@@ -159,7 +159,7 @@
     "source_file": "books/laekningabok/transcription/chapters/02.md",
     "pdf_page": 73,
     "printed_page_label": "60",
-    "source_excerpt": "> \\*\\*) **Blódbergs-seydi** eda theevatn af **Blódbergi** (*Thymas Serpillum*), mætti vel brúka fyrir **Einirberja-seydi**; þad er bædi blódþynnandi og blódleysandi, og hjálpar mørgum eingaungu yduglega druckid, jafnframt volgu fótabadi, eda einkum því í Skír. gr. til §. 78, umtalada **Gufubadi**. Th.",
+    "source_excerpt": "> \\*\\*) **Blódbergs-ſeydi** eda theevatn af **Blódbergi** (*Thymas Serpillum*), mætti vel brúka fyrir **Einirberja-ſeydi**; þad er bædi blódþynnandi og blódleyſandi, og hjálpar mørgum eingaungu yduglega druckid, jafnframt volgu fótabadi, eda einkum því í Skír. gr. til §. 78, umtalada **Gufubadi**. Th.",
     "discourse": "attributed_recommendation",
     "materials": [
       {
@@ -168,7 +168,7 @@
       }
     ],
     "name_quotes": [
-      "Blódbergs-seydi",
+      "Blódbergs-ſeydi",
       "Thymas Serpillum"
     ],
     "target_quotes": [],
@@ -180,13 +180,13 @@
     ],
     "frequency_duration_quotes": [],
     "alternative_quotes": [
-      "mætti vel brúka fyrir **Einirberja-seydi**"
+      "mætti vel brúka fyrir **Einirberja-ſeydi**"
     ],
     "qualification_quotes": [
       "jafnframt volgu fótabadi, eda einkum því í Skír. gr. til §. 78, umtalada **Gufubadi**"
     ],
     "claim_quotes": [
-      "blódþynnandi og blódleysandi",
+      "blódþynnandi og blódleyſandi",
       "hjálpar mørgum eingaungu yduglega druckid"
     ],
     "attribution_quotes": [
@@ -194,7 +194,7 @@
     ],
     "editorial_notes": [
       "Signed Th.; the literal signature is retained. The edition’s preface, printedV/PDF10, ascribes Th. notes to the Landlæknir named there as Thorsteinsen. This is edition-ascribed identity, not independent authentication of composition; see L-H001 in glossary-differences.md.",
-      "The indexed block belongs to the §82 unit because of its physical position, but its double-asterisk call is in §81. It is not assigned to the new §82 topic. See L-E001 and this pilot review.",
+      "The indexed block belongs to the §82 unit because of its physical position, but its double-asterisk call is in §81. It is not assigned to the new §82 topic. See L-E001 and this remedy review.",
       "This is a proposed substitute with accompanying bathing alternatives, not a complete recipe. No amount or quantified schedule is stated. Historical blood claims are not modern pharmacological findings.",
       "Thymas is retained literally; L-E001 records the separate errata quotation Fhymas and proposed Thymus. No modern taxon identity is inferred.",
       "The adverb yduglega is preserved in the administration/claim quotes without assigning a numerical rate or fixed duration."
@@ -202,7 +202,7 @@
     "review_date": "2026-12-03",
     "reviewer": "Codex (AI-assisted; no independent human check)",
     "review_status": "reviewed—no open findings in scope",
-    "review_file": "books/laekningabok/reference/glossary-differences.md",
+    "review_file": "books/laekningabok/reference/review-records.md",
     "review_anchor": "l-med001--remedy-pilot-three-passages"
   },
   {
@@ -212,7 +212,7 @@
     "source_file": "books/grasnytjar/transcription/plant-entries.md",
     "pdf_page": 108,
     "printed_page_label": "93",
-    "source_excerpt": "drepr orma i mønnum, og er þá best ad seyda urtina i mísu, og dreka sídan;",
+    "source_excerpt": "drepr orma i mønnum, og er þá beſt ad ſeyda urtina i míſu, og dreka ſídan;",
     "discourse": "remedy_claim",
     "materials": [
       {
@@ -220,7 +220,7 @@
         "quantity_quote": null
       },
       {
-        "quote": "mísu",
+        "quote": "míſu",
         "quantity_quote": null
       }
     ],
@@ -229,10 +229,10 @@
       "orma i mønnum"
     ],
     "preparation_quotes": [
-      "seyda urtina i mísu"
+      "ſeyda urtina i míſu"
     ],
     "administration_quotes": [
-      "dreka sídan"
+      "dreka ſídan"
     ],
     "frequency_duration_quotes": [],
     "alternative_quotes": [],
@@ -249,7 +249,7 @@
     "review_date": "2026-12-03",
     "reviewer": "Codex (AI-assisted; no independent human check)",
     "review_status": "reviewed—no open findings in scope",
-    "review_file": "books/grasnytjar/reference/character-glossary.md",
+    "review_file": "books/grasnytjar/reference/review-records.md",
     "review_anchor": "g-med002--remedy-batch-2-oral-preparation"
   },
   {
@@ -259,7 +259,7 @@
     "source_file": "books/laekningabok/transcription/back-matter/recipes.md",
     "pdf_page": 254,
     "printed_page_label": "241",
-    "source_excerpt": "### No. 4.\n\n℞ *Olei ricini Americani. qvantum sat.*\n\n*S.* Orma-olía (af henni takist hálf, 1 eda allt ad 2ur matskeidum í einu, eptir aldri.)",
+    "source_excerpt": "### No. 4.\n\n℞ *Olei ricini Americani. qvantum sat.*\n\n*S.* Orma-olía (af henni takiſt hálf, 1 eda allt ad 2ur matſkeidum í einu, eptir aldri.)",
     "discourse": "instruction",
     "materials": [
       {
@@ -273,7 +273,7 @@
     "target_quotes": [],
     "preparation_quotes": [],
     "administration_quotes": [
-      "af henni takist hálf, 1 eda allt ad 2ur matskeidum í einu, eptir aldri."
+      "af henni takiſt hálf, 1 eda allt ad 2ur matſkeidum í einu, eptir aldri."
     ],
     "frequency_duration_quotes": [],
     "alternative_quotes": [],
@@ -290,7 +290,7 @@
     "review_date": "2026-12-03",
     "reviewer": "Codex (AI-assisted; no independent human check)",
     "review_status": "reviewed—no open findings in scope",
-    "review_file": "books/laekningabok/reference/glossary-differences.md",
+    "review_file": "books/laekningabok/reference/review-records.md",
     "review_anchor": "l-med002--remedy-batch-2-recipe-4"
   }
 ]

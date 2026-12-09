@@ -15,6 +15,7 @@ import sys
 import uuid
 from pathlib import Path
 from transcription_annotations import load_annotations, annotate_block_list
+from modern_spellings import search_text
 
 ROOT = Path(__file__).resolve().parents[1]
 DEPOT = ROOT
@@ -51,12 +52,18 @@ MARKERS = [
     (r"Svíar kalla(?: þessa urt| hana| hann)?:?", ("sv",)),
     (r"Sv\.", ("sv",)),
 ]
+MARKERS = [(re.sub(r'(?<!\\)s', '[sſ]', pattern), languages) for pattern, languages in MARKERS]
 MARKER_RE = re.compile("|".join(f"(?:{m})" for m, _ in MARKERS))
 LINE_START_MARKER_RE = re.compile(rf"^(?:{MARKER_RE.pattern})(?= )")
 
 
 def die(message):
     sys.exit(f"extract_grasnytjar: {message}")
+
+
+def source_id(key):
+    """Keep existing identifiers when a source s form is restored."""
+    return str(uuid.uuid5(NAMESPACE, search_text(key)))
 
 
 def warn(message):
@@ -225,7 +232,7 @@ def main():
         else:
             s["entry_number"] = None
             key = f"{s['kind']}:{s['plant_name']}:{s['printed_page']}"
-        s["id"] = str(uuid.uuid5(NAMESPACE, key))
+        s["id"] = source_id(key)
         latin = [b["text"] for b in s["blocks"] if b["type"] == "latin"]
         s["latin_heading"] = latin[0].strip("*") if latin else None
 

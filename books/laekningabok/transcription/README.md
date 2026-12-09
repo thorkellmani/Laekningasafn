@@ -19,8 +19,8 @@
 | Errata | [back-matter/errata.md](back-matter/errata.md) |
 | Closing binding/blank pages | [back-matter/closing-pages.md](back-matter/closing-pages.md) |
 
-[complete.md](complete.md) joins these files into a single reading copy. It is generated; the individual parts are the editable originals.
+[Download the complete text](https://github.com/thorkellmani/transcription-depot/releases/latest/download/laekningabok.md) as a single Markdown file.
 
-## Editorial declaration
+## Conventions and review
 
-See the [transcription conventions](../METHODOLOGY.md) for how the printed text is represented, and the [book overview](../README.md#review-history) for review history.
+See the [transcription conventions](../METHODOLOGY.md) for how the printed text is represented, and the [review records](../reference/review-records.md#review-history) for review history.

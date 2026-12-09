@@ -30,7 +30,16 @@ class RemedyTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, message):
             load_remedies(self.root)
 
-    def test_pilot_including_page_marker_in_preceding_part(self):
+    def test_missing_catalogue_is_rejected(self):
+        with self.assertRaisesRegex(ValueError, 'Missing remedy catalogue'):
+            load_remedies(self.root)
+
+    def test_empty_catalogue_is_explicit(self):
+        self.rows = []
+        self.save()
+        self.assertEqual(load_remedies(self.root), [])
+
+    def test_remedies_including_page_marker_in_preceding_part(self):
         self.save()
         rows = load_remedies(self.root)
         self.assertEqual(len(rows), 6)

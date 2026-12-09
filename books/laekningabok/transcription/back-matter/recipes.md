@@ -1,6 +1,6 @@
-## Listi
+## Liſti
 
-### yfir þau Recept sem til er vísad í Bók þessari.
+### yfir þau Recept ſem til er víſad í Bók þeſsari.
 
 [Column order: left, No. 1–5; then right, No. 6–8.]
 
@@ -22,13 +22,13 @@
 
 *Pulveris Radicis Jalappæ.* ʒj
 
-*S.* Laxersaft handa Børnum. (Héraf takist hálf eda næstum full theeskeid í einu eptir aldri.)
+*S.* Laxerſaft handa Børnum. (Héraf takiſt hálf eda næſtum full theeſkeid í einu eptir aldri.)
 
 ### No. 4.
 
 ℞ *Olei ricini Americani. qvantum sat.*
 
-*S.* Orma-olía (af henni takist hálf, 1 eda allt ad 2ur matskeidum í einu, eptir aldri.)
+*S.* Orma-olía (af henni takiſt hálf, 1 eda allt ad 2ur matſkeidum í einu, eptir aldri.)
 
 ### No. 5.
 
@@ -42,7 +42,7 @@
 
 *Mercurii dulcis.* ℈j
 
-*S.* Púlver ámóti Strúbehóstanum, eptir sem Bókin til segir.
+*S.* Púlver ámóti Strúbehóſtanum, eptir ſem Bókin til ſegir.
 
 ### No. 7.
 
@@ -52,7 +52,7 @@
 
 *fiat pulvis divide in partes xij æqvales.*
 
-*S.* Púlver ámóti Strúbehóstanum.
+*S.* Púlver ámóti Strúbehóſtanum.
 
 ### No. 8.
 
@@ -66,11 +66,11 @@
 
 *Consperge Pulvere Cinnamomi.*
 
-*S.* Rósensteens Barnapillur.
+*S.* Róſenſteens Barnapillur.
 
 ## Printed page 242 — PDF 255
 
-Running head: `242 Recepta Listi.`
+Running head: `242 Recepta Liſti.`
 
 [Column order: left, No. 9–14; then right, continuation of No. 14 and No. 15–19.]
 
@@ -90,7 +90,7 @@ Running head: `242 Recepta Listi.`
 
 *Divide in v partes æqvales.*
 
-*S.* 1 Púlver takist Qvøld og morgna.
+*S.* 1 Púlver takiſt Qvøld og morgna.
 
 ### No. 11.
 
@@ -98,19 +98,19 @@ Running head: `242 Recepta Listi.`
 
 *Mercurii Dulcis.* *gr. vj*
 
-*S.* Þetta er sidvanalig Laxerportión fyrir flesta menn.
+*S.* Þetta er ſidvanalig Laxerportión fyrir fleſta menn.
 
 ### No. 12.
 
 ℞ *Pulveris refrigerantis qvantum sufficit.*
 
-*S.* Kjælandi Pulver, af því takist 1 theeskeid 3var sinnum dagliga.
+*S.* Kjælandi Pulver, af því takiſt 1 theeſkeid 3var ſinnum dagliga.
 
 ### No. 13.
 
 ℞ *Spiritus Vitrioli qvantum sufficit*
 
-*S.* Blódstillandi Dropar (60 til 80 takist í einu í theekopp af køldu vatni.)
+*S.* Blódſtillandi Dropar (60 til 80 takiſt í einu í theekopp af køldu vatni.)
 
 ### No. 14.
 
@@ -122,7 +122,7 @@ Running head: `242 Recepta Listi.`
 
 *Mellis rosati qvant. sufficit fiant pillulæ. Num. 50*
 
-*S.* Hóstapillur.
+*S.* Hóſtapillur.
 
 ### No. 15.
 
@@ -132,7 +132,7 @@ Running head: `242 Recepta Listi.`
 
 *Misce fiant pillulæ pondere granorum jjj*
 
-*S.* Opnandi Sápupillur med alóe, 6 til 8 takist í einu.
+*S.* Opnandi Sápupillur med alóe, 6 til 8 takiſt í einu.
 
 ### No. 16.
 
@@ -172,9 +172,9 @@ Running head: `242 Recepta Listi.`
 
 ## Printed page 243 — PDF 256
 
-Running head: `Recepta Listi. 243`
+Running head: `Recepta Liſti. 243`
 
-*S.* Púlver vid kláda, 1 theeskeid takist í einu 3var sinnum dagliga.
+*S.* Púlver vid kláda, 1 theeſkeid takiſt í einu 3var ſinnum dagliga.
 
 [Continuation of No. 19 from printed 242 / PDF 255. Column order: left, continuation and No. 20–24; then right, No. 25–30. Attestation follows both columns.]
 
@@ -186,19 +186,19 @@ Running head: `Recepta Listi. 243`
 
 *axungiæ porci* ℥vjjj
 
-*S.* Kládasalve.
+*S.* Kládaſalve.
 
 ### No. 21.
 
 ℞ *Theæ amaræ. qvantum vis*
 
-*S.* Bittert eda blódhreinsandi thee.
+*S.* Bittert eda blódhreinſandi thee.
 
 ### No. 22.
 
 ℞ *Ungventi contra pediculos pharmacopeæ Danicæ 1771. qvant. vis*
 
-*S.* Lúsasalve.
+*S.* Lúſaſalve.
 
 ### No. 23.
 
@@ -210,7 +210,7 @@ Running head: `Recepta Listi. 243`
 
 *Misce fiat Emplastrum.*
 
-*S.* Dreifandi plástur.
+*S.* Dreifandi pláſtur.
 
 ### No. 24.
 
@@ -224,45 +224,45 @@ Running head: `Recepta Listi. 243`
 
 *solutionis Tartari tartarisati* āā *partes æqvales*
 
-*S.* Uppleisandi dropar.
+*S.* Uppleiſandi dropar.
 
 ### No. 26.
 
 ℞ *aceti saturnini olei olivarum* āā *partes æqvales*
 
-*S.* Salve vid Bruna (Brunasalve.)
+*S.* Salve vid Bruna (Brunaſalve.)
 
 ### No. 27.
 
 ℞ *Salis anglicani. qvantum vis*
 
-*S.* 1 matskeid uppleisist í heitu vatni handa veikbigdum.
+*S.* 1 matſkeid uppleiſiſt í heitu vatni handa veikbigdum.
 
 ### No. 28.
 
 ℞ *Emplastri Vesicatorii ordinarii. qvantum sufficit*
 
-*S.* Spansflugnaplástur.
+*S.* Spansflugnapláſtur.
 
 ### No. 29.
 
 ℞ *Ungventi cantharidum Pharmacopeæ Nosocomii Fridriciani.*
 
-*S.* Dragsalve.
+*S.* Dragſalve.
 
 ### No. 30.
 
 ℞ *Emplastri Diacylon. Compositi. qvantum sufficit*
 
-*S.* Dreifandi og grædandi plástur.
+*S.* Dreifandi og grædandi pláſtur.
 
-Samhljóda manuscriptets Receptlista — vitnar
+Samhljóda manuſcriptets Receptliſta — vitnar
 
-Ness Apoth. 28da Febr. 1829.
+Neſs Apoth. 28da Febr. 1829.
 
-J. Thorsteinsen,
+J. Thorſteinſen,
 
-Landphysicus.
+Landphyſicus.
 
 ## Unnumbered — PDF 257
 

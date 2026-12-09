@@ -2,7 +2,7 @@
 
 ## PDF page 296
 
-Til Herr Conferentzraad Erichsen.
+Til Herr Conferentzraad Erichſen.
 
 ## PDF page 297
 
@@ -12,17 +12,17 @@ Til Herr Conferentzraad Erichsen.
 
 Há-velborne Herra!
 
-Þegar eg feck at siá Ydar Hávelborinheita bók Islands opkomst, hreifdi ser vidqvæmlega hiá mer nyr þanki um skylldu þá er sú jørd á at mer, er hefir fædt mig og alid: eg fór at hugsa framm á málæfid, lítid er betra enn ecki, nema illt se: þvi villda eg vidleitni sýna. I þær mundir eda litlu seinna barz mer ydar Hávelborinheita náduga skrif og skipan, at eg skyllda rita nockud, þat bæta mætti hag fátækra og fáfródra landsmanna. Frá slíkum manni, sem ydar Hávelborinheitum, mátti þetta ei annad, enn miklu valda, til vidstødulausrar hlýdni. Þó hefir þat dregiz fyri mer, þvi á medan mer vanst hand-afl til
+Þegar eg feck at ſiá Ydar Hávelborinheita bók Iſlands opkomſt, hreifdi ſer vidqvæmlega hiá mer nyr þanki um ſkylldu þá er ſú jørd á at mer, er hefir fædt mig og alid: eg fór at hugſa framm á málæfid, lítid er betra enn ecki, nema illt ſe: þvi villda eg vidleitni ſýna. I þær mundir eda litlu ſeinna barz mer ydar Hávelborinheita náduga ſkrif og ſkipan, at eg ſkyllda rita nockud, þat bæta mætti hag fátækra og fáfródra landsmanna. Frá ſlíkum manni, ſem ydar Hávelborinheitum, mátti þetta ei annad, enn miklu valda, til vidſtødulauſrar hlýdni. Þó hefir þat dregiz fyri mer, þvi á medan mer vanſt hand-afl til
 
 ## PDF page 299
 
-nockurrar starfsemi, neytta eg hans med mínum tíu fingrum; enn sídan þeirri atorku er lokid. neyti eg þriggia fíngra at eins til pennans, og þeirra verk er bæklingr þessi, sem eg dirfiz nú at leggia undir ydar hávísa yfirskodan, i þvi trausti, at tiltæki mitt virdiz vel. Láti Gud ydar Hávelborinheit lengi lifa, og nióta verdugs soma og sælu alla æfi! Island at sælla fyrir Ydar rád og forsýn! Þess metr sig einnin at sællri.
+nockurrar ſtarfſemi, neytta eg hans med mínum tíu fingrum; enn ſídan þeirri atorku er lokid. neyti eg þriggia fíngra at eins til pennans, og þeirra verk er bæklingr þeſsi, ſem eg dirfiz nú at leggia undir ydar hávíſa yfirſkodan, i þvi trauſti, at tiltæki mitt virdiz vel. Láti Gud ydar Hávelborinheit lengi lifa, og nióta verdugs ſoma og ſælu alla æfi! Iſland at ſælla fyrir Ydar rád og forſýn! Þess metr ſig einnin at ſællri.
 
 Ydar Hávelborinheita
 
-aumiúkasti þienari
+aumiúkaſti þienari
 
-Biørn Halldórsson.
+Biørn Halldórsſon.
 
 Saudlauksdal vid Patriksfiørd 18 Aug. 1781.
 
@@ -30,15 +30,15 @@ Saudlauksdal vid Patriksfiørd 18 Aug. 1781.
 
 P. M.
 
-Sva er Profastrinn Sira Biørn þiódkunnr at mannkostum og lærdómi, eigi einungis uti á Islandi og vídar her i ríkinom, helldr og einnig um sudr lønd og vestr á Franz, at eigi þarf eg leita hærum, ne rítt hans, lofs med línum þessum. Enn skylldan býdr mer alúdligast at þacka vinsamligt ávarp hans til mín i fyrirfaranda brefi, og elska
+Sva er Profaſtrinn Sira Biørn þiódkunnr at mannkoſtum og lærdómi, eigi einungis uti á Iſlandi og vídar her i ríkinom, helldr og einnig um ſudr lønd og veſtr á Franz, at eigi þarf eg leita hærum, ne rítt hans, lofs med línum þeſsum. Enn ſkylldan býdr mer alúdligaſt at þacka vinſamligt ávarp hans til mín i fyrirfaranda brefi, og elſka
 
 ## PDF page 301
 
-Fødr-landsins at óska af alhuga, at landar vorir meig sva hagnyta ser bókina, sem innihalld hennar i siálf ser er at øllu ágiætt, nytsamlegt og næsta naudsynlegt.
+Fødr-landſins at óſka af alhuga, at landar vorir meig ſva hagnyta ſer bókina, ſem innihalld hennar i ſiálf ſer er at øllu ágiætt, nytſamlegt og næſta naudſynlegt.
 
 Kaupmannahøfn, þann 19 Jul. 1782.
 
-J. Eiríksson.
+J. Eiríksſon.
 
 ## PDF page 302
 

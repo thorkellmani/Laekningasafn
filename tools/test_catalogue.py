@@ -48,6 +48,7 @@ class PageLocatorTests(unittest.TestCase):
                                      '## PDF page 2\n\nLost sight again.\n')
             folder = root/'catalogue'
             folder.mkdir()
+            (folder/'remedies.json').write_text('[]\n')
             fields = list(read_csv(ROOT/'catalogue/symptom_evidence.csv')[0])
             rows = []
             for page, label, text in [(1, 'IV', 'Lost sight.'), (2, '', 'Lost sight again.')]:

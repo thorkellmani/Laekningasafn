@@ -276,7 +276,7 @@ def main():
     try:
         load_remedies(root)
     except (ValueError, KeyError, TypeError) as exc:
-        errors.append('Remedy pilot: '+str(exc))
+        errors.append('Remedies: '+str(exc))
     for error in errors[:30]:
         print('ERROR:', error)
     if len(errors) > 30:

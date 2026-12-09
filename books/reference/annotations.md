@@ -1,0 +1,10 @@
+# Editorial annotation format
+
+Localized reading records have machine-readable companions: [Grasnytjar](../grasnytjar/reference/transcription-annotations.json) and [Lækningabók](../laekningabok/reference/transcription-annotations.json). Label clauses include `initial “Hey” unclear`, `following “a” unclear`, or `“r” after “f” unclear` (and `supplied`/`illegible` as appropriate), followed by the record ID.
+
+Each registry record identifies the source file, PDF page, exact source line without its editorial label, visible label and review-file anchor. Its `readings` list localizes affected text using **zero-based, end-exclusive Unicode character offsets in `source_text`**, including Markdown syntax. These are not UTF-8 byte offsets, rendered-text offsets or scan coordinates. Each span has its candidate `text` and `kind` (`unclear`, `supplied` or `illegible`). A label-free line still contains the candidate/restored reading; removing the editorial label does not make that reading certain.
+
+Builders verify the spans, visible-label agreement, review links, source page and assembled copy; unregistered explicit labels fail validation. Known qualifications propagate as `editorial_annotation_ids` in page/name exports and affected structured blocks. Annotated blocks retain their original `text` and add `transcribed_text` without the editorial label. The linked reading records carry the qualifications for that text. An empty/missing annotation list means **no registered annotation**, not that a passage is verified or contains no uncertainty; legacy `[?]` and inherited review questions still need assessment.
+
+The SQLite publication includes full `editorial_annotations` records and a `plant_name_annotations` lookup view. Standalone structural SQL exports retain annotation IDs and block qualifiers; their interpretation requires the companion per-book registries. Builders reject explicit editorial labels in indexed names, normalized symptom labels and exact quotation fields. Context fields retain the editorial labels for reference. These checks preserve declared distinctions; they do not decide the historical reading.
+

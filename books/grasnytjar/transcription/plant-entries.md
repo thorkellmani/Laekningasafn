@@ -4,177 +4,177 @@
 
 ### I. Adal-bláberia-lyng.
 
-*Vaccinium uliginosum, vitis idæ Anophorum, Myrtillus sempervivens. Octandria monogynia.*
+*Vaccinium uliginoſum, vitis idæ Anophorum, Myrtillus ſempervivens. Octandria monogynia.*
 
 Danir kalla: Bøller, Bølleber.
 
-Þydskir: Trunkel eda Tunckel-beeren.
+Þydſkir: Trunkel eda Tunckel-beeren.
 
-Ber þessa lyngs hafa þægann smeck, og etaz því giarnan med rióma edr ødrum ymislegum miólkur-mati, ellegar líka med vín-saupi.
+Ber þeſsa lyngs hafa þægann ſmeck, og etaz því giarnan med rióma edr ødrum ymiſlegum miólkur-mati, ellegar líka med vín-ſaupi.
 
-Þau má þurka, og brúka so á vetri, í stadinn fyri rósínur, eda þurkud vínber.
+Þau má þurka, og brúka ſo á vetri, í ſtadinn fyri róſínur, eda þurkud vínber.
 
 ## PDF page 17 — printed page 2
 
-Þau má meria og láta so liggia nockra daga, hvar ei er miøg kallt; þá súrnar þetta mauk, og geriz; fær þat þá sterkann svartann lit, sem er gódr at lita skinn. Þó verdr liturinn varanlegri, ef menn láta koma i beria løginn nockud af járn-svarfi, jarn-rydi, eda jarn-vítríli, og litid alún, þar eptir standi þetta mauk tvo eda þriá daga á hlyum stadi, þá síaz þad, og er borid á skinn, eda stinn føt, sem eingin feiti er i, því annars taka þaug ecki á móti neinum gódum liti, og verdr sá litr at eingvu verri, enn almennr danskr skinn litr, á þeirra svørtu føtum.
+Þau má meria og láta ſo liggia nockra daga, hvar ei er miøg kallt; þá ſúrnar þetta mauk, og geriz; fær þat þá ſterkann ſvartann lit, ſem er gódr at lita ſkinn. Þó verdr liturinn varanlegri, ef menn láta koma i beria løginn nockud af járn-ſvarfi, jarn-rydi, eda jarn-vítríli, og litid alún, þar eptir ſtandi þetta mauk tvo eda þriá daga á hlyum ſtadi, þá ſíaz þad, og er borid á ſkinn, eda ſtinn føt, ſem eingin feiti er i, því annars taka þaug ecki á móti neinum gódum liti, og verdr ſá litr at eingvu verri, enn almennr danſkr ſkinn litr, á þeirra ſvørtu føtum.
 
-Þennann síada løg má líka fyri blek brúka, sem vel má nytia, enn er þó ecki gott á bækur, eda þá skript, sem lengi á at hallda ser, og vid at vara.
+Þennann ſíada løg má líka fyri blek brúka, ſem vel má nytia, enn er þó ecki gott á bækur, eda þá ſkript, ſem lengi á at hallda ſer, og vid at vara.
 
-Þegar adal-bláberia-lyng er i blómstri, sem alment kallaz sætu-koppar, þá má taka laufin med blómstrinu og so mikid af leggnum, sem ecki er trenad, brúka þat sem thee, og
+Þegar adal-bláberia-lyng er i blómſtri, ſem alment kallaz ſætu-koppar, þá má taka laufin med blómſtrinu og ſo mikid af leggnum, ſem ecki er trenad, brúka þat ſem thee, og
 
 ## PDF page 18 — printed page 3
 
-í þess stad; þykir þat mørgum gódr smeckr, og líka bætir þat qvef. Þetta thee kalla sviar gott medal til at ørfa blódrás um líkaminn: item at bædi þat, og berin líka, se gód á móti hollds veiki og stein-sótt. Gunn.
+í þeſs ſtad; þykir þat mørgum gódr ſmeckr, og líka bætir þat qvef. Þetta thee kalla ſviar gott medal til at ørfa blódrás um líkaminn: item at bædi þat, og berin líka, ſe gód á móti hollds veiki og ſtein-ſótt. Gunn.
 
-Adal-bláberia lauf gefa gulann lit, enn berin fallegann lit raudleitan, þegar þaug eru sprengd, sódin, og garnid, sem litaz á, af ullu eda líni, þar nidri í, med alúni, edr ein hvøriu ødru sem festir; því annars er sá litr laus.
+Adal-bláberia lauf gefa gulann lit, enn berin fallegann lit raudleitan, þegar þaug eru ſprengd, ſódin, og garnid, ſem litaz á, af ullu eda líni, þar nidri í, med alúni, edr ein hvøriu ødru ſem feſtir; því annars er ſá litr laus.
 
-Finnar giøra gódann ost af þessum berium, hvørium Linne, riddarinn af leidarstiørnunni, hrósar. Þeir sióda hreindyra miólk, taka vel af skán og sengiu, blanda þar saman vid adal-blá-beria musti, og koma øllu samt i þurkada hrein-dyra maga, sem þeir hafa til þess aptr bleytt; hengia so magann upp og þurka lengi, til þess osturinn er ordinn hardr.
+Finnar giøra gódann oſt af þeſsum berium, hvørium Linne, riddarinn af leidarſtiørnunni, hróſar. Þeir ſióda hreindyra miólk, taka vel af ſkán og ſengiu, blanda þar ſaman vid adal-blá-beria muſti, og koma øllu ſamt i þurkada hrein-dyra maga, ſem þeir hafa til þeſs aptr bleytt; hengia ſo magann upp og þurka lengi, til þeſs oſturinn er ordinn hardr.
 
-Zinche segir, at þydskir mat reidi þessi ber, med því móti: þeir siódi þaug i vatni
+Zinche ſegir, at þydſkir mat reidi þeſsi ber, med því móti: þeir ſiódi þaug i vatni
 
 ## PDF page 19 — printed page 4
 
-eda miólk, þá hreinsi þeir þaug, bæti þar vid sykri og nelliker, vid mølldu braudi, eda bøknudu hveiti degi; er þá þetta allt saman frammborid á einu fati og so etid.
+eda miólk, þá hreinſi þeir þaug, bæti þar vid ſykri og nelliker, vid mølldu braudi, eda bøknudu hveiti degi; er þá þetta allt ſaman frammborid á einu fati og ſo etid.
 
-Víni kann madr at gefa fagrann lit, med þessum berium, nær þat er sett á þaug.
+Víni kann madr at gefa fagrann lit, med þeſsum berium, nær þat er ſett á þaug.
 
-Enn segir Dr. Zinche, at þessi ber sé svalandi á sumri, nockud samandragandi: bædi ny og þurkud berin sé gód vid blódgángi, og annari líf-syki: at rótin þurkud, og malin i duft, eydi holldfúa úr sárum, og lækni þaug, sídan vel: at vatn eda løgr berianna sé gódr fyri menn, sem hafa heita kølldu; líka sé þat fyri børn, sem hafa bólu eda flecku-sótt, þegar þau drecka hann.
+Enn ſegir Dr. Zinche, at þeſsi ber ſé ſvalandi á ſumri, nockud ſamandragandi: bædi ny og þurkud berin ſé gód vid blódgángi, og annari líf-ſyki: at rótin þurkud, og malin i duft, eydi holldfúa úr ſárum, og lækni þaug, ſídan vel: at vatn eda løgr berianna ſé gódr fyri menn, ſem hafa heita kølldu; líka ſé þat fyri børn, ſem hafa bólu eda flecku-ſótt, þegar þau drecka hann.
 
-Gullsmidir i Þrándheimi, brúka þessi ber, til at sióda silfr i, so þat fái sinn hvíta lit.
+Gullſmidir i Þrándheimi, brúka þeſsi ber, til at ſióda ſilfr i, ſo þat fái ſinn hvíta lit.
 
-Bædi adal-bláber og bláber, hallda menn at spilli tønnum, ef at þaug eru miøg etin, og mørgum manni giøra þaug tanna kul.
+Bædi adal-bláber og bláber, hallda menn at ſpilli tønnum, ef at þaug eru miøg etin, og mørgum manni giøra þaug tanna kul.
 
 ## PDF page 20 — printed page 5
 
-Þat hefir eg reynt, at eg hefi á á einni ferd her vestra, etid adal-blá-ber næsta því á hvørium degi i hálfan mánud, med miólk eda rióma, og þat mikid um sinn, eda nær halfa máltíd, og funduz mer augun daprari nockurn tíma þar eptir, nær eg var heimkominn.
+Þat hefir eg reynt, at eg hefi á á einni ferd her veſtra, etid adal-blá-ber næſta því á hvørium degi i hálfan mánud, med miólk eda rióma, og þat mikid um ſinn, eda nær halfa máltíd, og funduz mer augun daprari nockurn tíma þar eptir, nær eg var heimkominn.
 
 ### II. Arbi.
 
-*Alsine media, Morsus Gallinæ, Decandria Trigynia.*
+*Alſine media, Morſus Gallinæ, Decandria Trigynia.*
 
-Danir kalla: Arve, Jord-Arve, Hønsebid, Fugle-Græs, Fugle-Snærre.
+Danir kalla: Arve, Jord-Arve, Hønſebid, Fugle-Græs, Fugle-Snærre.
 
-Þydskir kalla: Hünerdarm, Hünerbiß, Meyrich, Vogel-Kraut.
+Þydſkir kalla: Hünerdarm, Hünerbiß, Meyrich, Vogel-Kraut.
 
-Þetta gras geldr þess hiá oss, at þat er audfengid, og kemr óbodid inn í aldingardana, at óvilia vorum, enn er þó samt þarfa-gras, þegar vel er med þat farid.
+Þetta gras geldr þeſs hiá oſs, at þat er audfengid, og kemr óbodid inn í aldingardana, at óvilia vorum, enn er þó ſamt þarfa-gras, þegar vel er med þat farid.
 
 ## PDF page 21 — printed page 6
 
-Arbi tekinn ádr enn hann kemr i blómstr, og tilbúinn rett eins og súpukál, er hin hollasta og miúkasta fæda, fyri sóttlega menn, helst þá sem ei eru frier fyri køldu-syki. Þat er þeim líka hollr matr, sem hafa veikann maga, ellegar og so rírnunar sótt. Hefir þessi jurt vidlíka smeck og verkan, sem spinat, þá hún er eins tilbúin. Þetta hefir eg reynt, enn hitt hefir eg heyrt, at arbi etinn, sem fyrir segir, stilli allslags Blódgang.
+Arbi tekinn ádr enn hann kemr i blómſtr, og tilbúinn rett eins og ſúpukál, er hin hollaſta og miúkaſta fæda, fyri ſóttlega menn, helſt þá ſem ei eru frier fyri køldu-ſyki. Þat er þeim líka hollr matr, ſem hafa veikann maga, ellegar og ſo rírnunar ſótt. Hefir þeſsi jurt vidlíka ſmeck og verkan, ſem ſpinat, þá hún er eins tilbúin. Þetta hefir eg reynt, enn hitt hefir eg heyrt, at arbi etinn, ſem fyrir ſegir, ſtilli allslags Blódgang.
 
-Vid ofmiklu blód-þyckni qvenna veit eg arbi hefir dugad heittr i potti, og sem bakstr vid lagdr. Hann er og so eins brúkadr, at leggia yfir alla harda bólgu, því hann mykir vel.
+Vid ofmiklu blód-þyckni qvenna veit eg arbi hefir dugad heittr i potti, og ſem bakſtr vid lagdr. Hann er og ſo eins brúkadr, at leggia yfir alla harda bólgu, því hann mykir vel.
 
-Arba-fræ er gott hænsa-fódr á vetrum, og eykr þat frióvsemi þeirra, vegna þess næma salts, sem i því er, má því hæglega safna á sumrum, því arbinn hefir marga fræ-púnga ofan eptir leggnum, sem gefa fræ hvøreptir annann allt sumarid.
+Arba-fræ er gott hænſa-fódr á vetrum, og eykr þat frióvſemi þeirra, vegna þeſs næma ſalts, ſem i því er, má því hæglega ſafna á ſumrum, því arbinn hefir marga fræ-púnga ofan eptir leggnum, ſem gefa fræ hvøreptir annann allt ſumarid.
 
 ## PDF page 22 — printed page 7
 
-Dr. Zinche hrósar arba, at hann se kalldrar og votrar náttúru: at vatn af honum brent, se rett gott at taka til sín i heitum siúkdómum, til at kæla: utvortis lækni hann hita-þrúngin augu, lagdr vid eyru og gangn-augu: nyr arbi, sódinn i gódri kiøt-súpu, se gódr vid lungna og rírnunarsótt: løgr arbans verki hid sama.
+Dr. Zinche hróſar arba, at hann ſe kalldrar og votrar náttúru: at vatn af honum brent, ſe rett gott at taka til ſín i heitum ſiúkdómum, til at kæla: utvortis lækni hann hita-þrúngin augu, lagdr vid eyru og gangn-augu: nyr arbi, ſódinn i gódri kiøt-ſúpu, ſe gódr vid lungna og rírnunarſótt: løgr arbans verki hid ſama.
 
 Arba-fræ þurt má mala, og med ødru miøli til braudgerdar brúka.
 
-Vid kaun brúka nockrir nyann marinn arba, at koma þeim út, sem Gunnerus biskup skrifar.
+Vid kaun brúka nockrir nyann marinn arba, at koma þeim út, ſem Gunnerus biſkup ſkrifar.
 
-### III. Argríóts-mosi.
+### III. Argríóts-moſi.
 
 *Conferva fluviatilis. Cryptogamia.*
 
-Nordmenn kalla: Tagl-slinka.
+Nordmenn kalla: Tagl-ſlinka.
 
-Þessi mosi má brúkaz sem kaldaveslis mosi.
+Þeſsi moſi má brúkaz ſem kaldaveſlis moſi.
 
-Arin-eskia, v. hrossa-puntr.
+Arin-eſkia, v. hroſsa-puntr.
 
 ## PDF page 23 — printed page 8
 
 ### IV. Augna-fró.
 
-*Euphrasia officialis. Euphragia. Didynamia. Angiosperma.*
+*Euphraſia officialis. Euphragia. Didynamia. Angioſperma.*
 
-Danir kalla: Øien-Trøst.
+Danir kalla: Øien-Trøſt.
 
-Tydskir: Augen-Trost, Tage-Leucht.
+Tydſkir: Augen-Troſt, Tage-Leucht.
 
-Þessi urt er ein af þeim, sem dreifir og sundrar, og er í beisk at smeck.
+Þeſsi urt er ein af þeim, ſem dreifir og ſundrar, og er í beiſk at ſmeck.
 
-Einkanlega er þessari urt eignadr kraftr til at lækna þrútin og óskyr augu: hún er þá marinn, og løgr hennar i augu borinn, qvølld og morgna. Líka er þat til bragds tekid, at menn setia vín á urtina, og drecka þat sídan, og þat segia menn hafi sama krapt at lækna augu; hún má og marin yfir augu leggiaz. Hr. von Linne er sá einn madr, sem eignar henni minni kraft enn adrir, i þessu efni, sem nú var mælt: enn her þykiz eg, med mørgum fleirum, sem reynt hafa, vera sannfærdr um gott gagn hennar, vid sár, og stird eda døpur augu.
+Einkanlega er þeſsari urt eignadr kraftr til at lækna þrútin og óſkyr augu: hún er þá marinn, og løgr hennar i augu borinn, qvølld og morgna. Líka er þat til bragds tekid, at menn ſetia vín á urtina, og drecka þat ſídan, og þat ſegia menn hafi ſama krapt at lækna augu; hún má og marin yfir augu leggiaz. Hr. von Linne er ſá einn madr, ſem eignar henni minni kraft enn adrir, i þeſsu efni, ſem nú var mælt: enn her þykiz eg, med mørgum fleirum, ſem reynt hafa, vera ſannfærdr um gott gagn hennar, vid ſár, og ſtird eda døpur augu.
 
 ## PDF page 24 — printed page 9
 
-Þessa urt má i humals stad brúka, til ølgerdar; og hefir hún þá ena sømu verkan vid augna-veiki. Þat øl segia menn smacki vel, styrki høfud og minni, hreinsi heilann, lækni sundl og svíma.
+Þeſsa urt má i humals ſtad brúka, til ølgerdar; og hefir hún þá ena ſømu verkan vid augna-veiki. Þat øl ſegia menn ſmacki vel, ſtyrki høfud og minni, hreinſi heilann, lækni ſundl og ſvíma.
 
-Þat er líka rád, at þurka þessa urt vel, mala hana sídan sem kaffee, blanda þeirri mylsnu, vid gott hvítt sykr, og má þa hvert er vill, taka til sín milsnuna, eda dreifa henni í augun.
+Þat er líka rád, at þurka þeſsa urt vel, mala hana ſídan ſem kaffee, blanda þeirri mylſnu, vid gott hvítt ſykr, og má þa hvert er vill, taka til ſín milſnuna, eda dreifa henni í augun.
 
-Extract af þessari urt, ellegar vín eda brennivín, sem á henni hefir stadid, hallda menn hollt, og at þat lækni vel gulu-sótt, og eydi vessum.
+Extract af þeſsari urt, ellegar vín eda brennivín, ſem á henni hefir ſtadid, hallda menn hollt, og at þat lækni vel gulu-ſótt, og eydi veſsum.
 
-Augna-fró er gott at reykia, sem tóbak, bædi eina um sinn, og líka saman vid annad tóbak.
+Augna-fró er gott at reykia, ſem tóbak, bædi eina um ſinn, og líka ſaman vid annad tóbak.
 
-Zinche kallar þessa urt, þá allra bestu augna lækning, sem til se á medal allra jurta; þegar hún se þurkud og malin i dupt, sídan i fenikel-vatni til sín tekin, á hvøriu qvølldi, þá bæti hún þeim siónina aptr, sem ádr hafa þó mist syn sína.
+Zinche kallar þeſsa urt, þá allra beſtu augna lækning, ſem til ſe á medal allra jurta; þegar hún ſe þurkud og malin i dupt, ſídan i fenikel-vatni til ſín tekin, á hvøriu qvølldi, þá bæti hún þeim ſiónina aptr, ſem ádr hafa þó miſt ſyn ſína.
 
 ## PDF page 25 — printed page 10
 
-Þessi urt vex i votlendi og móum, hún hefir boriz her heim i hnausi og torfi, enn hefir þá ei lifad, vid þurk i veggium edr þaki, nema til jafnlengdar árs.
+Þeſsi urt vex i votlendi og móum, hún hefir boriz her heim i hnauſi og torfi, enn hefir þá ei lifad, vid þurk i veggium edr þaki, nema til jafnlengdar árs.
 
 ### V. Balldurs-brá.
 
-*Cotula fætida. Anthemis, Cotula matricaria inodora. Koenigii Syngenesia Polygynia superflua.*
+*Cotula fætida. Anthemis, Cotula matricaria inodora. Koenigii Syngeneſia Polygynia ſuperflua.*
 
-Dan. Gaase-Urt, Gaase-Dild, Camel-Blomster.
+Dan. Gaaſe-Urt, Gaaſe-Dild, Camel-Blomſter.
 
-Tydsk. Kroten-Till, Hund-Till.
+Tydſk. Kroten-Till, Hund-Till.
 
-Þessi urt er her so frióvsøm, at lángtum meira ómak þarf til þess at eyda henni, hvar hún er einu sinni innkomin, enn at planta hana hiá ser um sinn. Af því hún er ecki einasta ónytt fódr fyri bú-pening manna, helldr spillir hún líka ødru fódri, bædi at því leiti, hún þornar torvelldlega, og
+Þeſsi urt er her ſo frióvſøm, at lángtum meira ómak þarf til þeſs at eyda henni, hvar hún er einu ſinni innkomin, enn at planta hana hiá ſer um ſinn. Af því hún er ecki einaſta ónytt fódr fyri bú-pening manna, helldr ſpillir hún líka ødru fódri, bædi at því leiti, hún þornar torvelldlega, og
 
 ## PDF page 26 — printed page 11
 
-líka þótt hún þorni med ødru heyi, þá samt gefur hún því ódaun so mikinn, at þat verdr varla peningi at nytium: er þat best hun vaxi þar, sem jardvetti má missaz fyrir hana, og þar sem nátturan hefir um girt med eydi sandi, holtum eda vøtnum, annars færir hun sig út vids vegar, helst i lausri jórd.
+líka þótt hún þorni med ødru heyi, þá ſamt gefur hún því ódaun ſo mikinn, at þat verdr varla peningi at nytium: er þat beſt hun vaxi þar, ſem jardvetti má miſsaz fyrir hana, og þar ſem nátturan hefir um girt med eydi ſandi, holtum eda vøtnum, annars færir hun ſig út vids vegar, helſt i lauſri jórd.
 
-Urtin hefir þó sína gagnsemi; únga má hana til búa á vori, sem annad súpukál, enn upp frá því at blómstur-knappar eru farnir at myndaz, er hún miklu lakari (eins og flestar adrar urtir); med þessu móti til búinn, er urtin gód fyrir óhreinann maga, og líka konum, sem hafa stadid blód; hún hefir mykiandi og vermandi kraft.
+Urtin hefir þó ſína gagnſemi; únga má hana til búa á vori, ſem annad ſúpukál, enn upp frá því at blómſtur-knappar eru farnir at myndaz, er hún miklu lakari (eins og fleſtar adrar urtir); med þeſsu móti til búinn, er urtin gód fyrir óhreinann maga, og líka konum, ſem hafa ſtadid blód; hún hefir mykiandi og vermandi kraft.
 
-Køldu-siúkum mønnum kalla menn gott at taka til sín daglega, sem svarar spón-bladi, af blómstur-knoppum þessarar urtar.
+Køldu-ſiúkum mønnum kalla menn gott at taka til ſín daglega, ſem ſvarar ſpón-bladi, af blómſtur-knoppum þeſsarar urtar.
 
-Løgr hennar, med vatni salti, og nockurri fliótandi feiti, er gódr til klysturs.
+Løgr hennar, med vatni ſalti, og nockurri fliótandi feiti, er gódr til klyſturs.
 
 ## PDF page 27 — printed page 12
 
-Urtin greidir þvag-rás, eydir stein-sóttar efni, og, einkanlega drepr orm i idrum manna.
+Urtin greidir þvag-rás, eydir ſtein-ſóttar efni, og, einkanlega drepr orm i idrum manna.
 
-Hún rekr burt flær, þadan sem hún er þurkud geymd. Blómstur þessarar jurtar marid ofani miólk, brúka menn at leggia yfir kyli, bólgu og fleiri eymslur.
+Hún rekr burt flær, þadan ſem hún er þurkud geymd. Blómſtur þeſsarar jurtar marid ofani miólk, brúka menn at leggia yfir kyli, bólgu og fleiri eymſlur.
 
-Se þessi urt sódin i víni, og þat druckid, segia menn at þat leysi frá konum daudt fóstr, eptirburd, og stadid blód.
+Se þeſsi urt ſódin i víni, og þat druckid, ſegia menn at þat leyſi frá konum daudt fóſtr, eptirburd, og ſtadid blód.
 
-Þat sama vín qvølld og morgna druckid, sem svari gódum sopa, kallar Zinchen gott vid vats-syki.
+Þat ſama vín qvølld og morgna druckid, ſem ſvari gódum ſopa, kallar Zinchen gott vid vats-ſyki.
 
-Urtin úng á vori, er søxud og marin saman vid egg, þar af giøriz pønnu-kaka, sem sami madr segir, at se halldin gód fyri þá menn, sem hafa innann-tøkur og idra qveisu, samt fyri módur-syki qven-fólks.
+Urtin úng á vori, er ſøxud og marin ſaman vid egg, þar af giøriz pønnu-kaka, ſem ſami madr ſegir, at ſe halldin gód fyri þá menn, ſem hafa innann-tøkur og idra qveiſu, ſamt fyri módur-ſyki qven-fólks.
 
-Hún er gód vid brióst-veiki manna og høfud-sundli, samt gulu og uppdróttar-sótt. Þat sama verkar líka løgr hennar, og vatn af henni. Gunn.
+Hún er gód vid brióſt-veiki manna og høfud-ſundli, ſamt gulu og uppdróttar-ſótt. Þat ſama verkar líka løgr hennar, og vatn af henni. Gunn.
 
 ## PDF page 28 — printed page 13
 
-Þeir sem hafa nidurfalls-sótt, drecki edik, sem balldurs brá var i sódin, hellst med litlu hunángi, þat ver þá fyri þessari syki.
+Þeir ſem hafa nidurfalls-ſótt, drecki edik, ſem balldurs brá var i ſódin, hellſt med litlu hunángi, þat ver þá fyri þeſsari ſyki.
 
-Tídir qvenna leidir þat, at fylla lerepts-poka med marda balldurs-brá, sióda hann nockud i vatni, og leggia so vid qvidinn.
+Tídir qvenna leidir þat, at fylla lerepts-poka med marda balldurs-brá, ſióda hann nockud i vatni, og leggia ſo vid qvidinn.
 
-Þat styrkir høfud, at þvo þat i seydi af balldurs-brá; þat seydi er líka gott at þvo med því óhrein sár.
+Þat ſtyrkir høfud, at þvo þat i ſeydi af balldurs-brá; þat ſeydi er líka gott at þvo med því óhrein ſár.
 
-### VI. Barna-mosi.
+### VI. Barna-moſi.
 
-*Sphagnum palustre, molle, ramis deflexis sqvamis capillaceis. Cryptogamia.*
+*Sphagnum paluſtre, molle, ramis deflexis ſqvamis capillaceis. Cryptogamia.*
 
-Dan. Hvid-Mos. (Som voxer i Moradser.)
+Dan. Hvid-Mos. (Som voxer i Moradſer.)
 
-Þessi mosi er sá fínasti og smá-gerdasti af øllum mosa tegundum. Framar enn annarstadar vex hann vid Deildartúngu hveri, i Borgarfirdi. Reisubók Islands pag. 175.
+Þeſsi moſi er ſá fínaſti og ſmá-gerdaſti af øllum moſa tegundum. Framar enn annarſtadar vex hann vid Deildartúngu hveri, i Borgarfirdi. Reiſubók Iſlands pag. 175.
 
 ## PDF page 29 — printed page 14
 
-Hann er kalladr barna-mosi, því hann er brúkadr i vøggur undir børn, hvar til hann er vel hentugr, helst þar børn eru fóstrud i slaga húsum; þar eydir hann því óheilnæmi sem slaginn kann at verka børnum, enn gefr þeim betri og nátturlegri hægindi, enn flest annad, sem þar til brúkaz.
+Hann er kalladr barna-moſi, því hann er brúkadr i vøggur undir børn, hvar til hann er vel hentugr, helſt þar børn eru fóſtrud i ſlaga húſum; þar eydir hann því óheilnæmi ſem ſlaginn kann at verka børnum, enn gefr þeim betri og nátturlegri hægindi, enn fleſt annad, ſem þar til brúkaz.
 
-Barna-mosin má og brúkaz til yfir- og undir-hæginda, kodda og sænga.
+Barna-moſin má og brúkaz til yfir- og undir-hæginda, kodda og ſænga.
 
-Af øllu mosa kyni er þessi hinn besti, at búa um ymsa hluti i honum, sem langt eiga at sendaz, til at veria þá møl og mocku, so sem helst eru allskyns aldin, dyra felldir og fugla hamir; enn vel verdr mosinn at vera þurkadr, ádr enn hann brúkaz til þessara hluta.
+Af øllu moſa kyni er þeſsi hinn beſti, at búa um ymſa hluti i honum, ſem langt eiga at ſendaz, til at veria þá møl og mocku, ſo ſem helſt eru allskyns aldin, dyra felldir og fugla hamir; enn vel verdr moſinn at vera þurkadr, ádr enn hann brúkaz til þeſsara hluta.
 
-Ecki logar þessi mosi i elldi, og því er hann gódr, at binda þá leirveggi, sem elldi skulu mæta, so sem eru hlóda-kallar, elld-stór, reyk-háfar, ón-stofur; og i þessu er hann øllum ødrum mosa tegundum betri.
+Ecki logar þeſsi moſi i elldi, og því er hann gódr, at binda þá leirveggi, ſem elldi ſkulu mæta, ſo ſem eru hlóda-kallar, elld-ſtór, reyk-háfar, ón-ſtofur; og i þeſsu er hann øllum ødrum moſa tegundum betri.
 
-Bein-vidir, *Salix arbuscula*, siá Vidir.
+Bein-vidir, *Salix arbuſcula*, ſiá Vidir.
 
 ## PDF page 30 — printed page 15
 
@@ -184,41 +184,41 @@ Bein-vidir, *Salix arbuscula*, siá Vidir.
 
 Dan. Lyng, Liung, gemeen Lyng.
 
-Tydsk. Gemeine Heide.
+Tydſk. Gemeine Heide.
 
-Eins og nafn þessarar urtar tiáir, er hún gód smala beit, bædi á vetrum og sumrum.
+Eins og nafn þeſsarar urtar tiáir, er hún gód ſmala beit, bædi á vetrum og ſumrum.
 
-Vatn af blómstrum þessa lyngs, segia menn lækni augna-verk og raud augu, á þaug ridid; enn til sín tekid, skal þat lækna idra qveisu.
+Vatn af blómſtrum þeſsa lyngs, ſegia menn lækni augna-verk og raud augu, á þaug ridid; enn til ſín tekid, ſkal þat lækna idra qveiſu.
 
-Fóta-veikir menn, og nidurfalls-siúkir, hafa gott af at giøra ser bad af því vatni, sem beiti-lyng var i sódid.
+Fóta-veikir menn, og nidurfalls-ſiúkir, hafa gott af at giøra ſer bad af því vatni, ſem beiti-lyng var i ſódid.
 
 Þetta lyng er gott at bera i fiár-hús, bædi til at hallda fe hreinu, og líka til at áuka áburd.
 
-Enskir bændur brúka lyng þetta i humals stad, þegar þeir brugga øl; og fiall bygda Skotar brúka þat i rúm sín, snúa þeir þá øllum rótum nidr.
+Enſkir bændur brúka lyng þetta i humals ſtad, þegar þeir brugga øl; og fiall bygda Skotar brúka þat i rúm ſín, ſnúa þeir þá øllum rótum nidr.
 
 ## PDF page 31 — printed page 16
 
-Seydi af þessu lyngi er kallad gott medal vid stein-sótt, og fleirum siúkdómum, sem þar vid eiga skylldt.
+Seydi af þeſsu lyngi er kallad gott medal vid ſtein-ſótt, og fleirum ſiúkdómum, ſem þar vid eiga ſkylldt.
 
 Þetta lyng brúkaz med jafna, at lita gult.
 
-Bædi kyr og hestar geta lifad á þessu lyngi, enn allra best saud-fenadr, sem verdr þar af ullar mikill og feitr; at vitni Zinckens, trúa þydskir menn þessari beiti-lyngs verkan sem ver.
+Bædi kyr og heſtar geta lifad á þeſsu lyngi, enn allra beſt ſaud-fenadr, ſem verdr þar af ullar mikill og feitr; at vitni Zinckens, trúa þydſkir menn þeſsari beiti-lyngs verkan ſem ver.
 
-Blød og bar þessa lyngs, er riúpna fædi, og má því líka brúkaz fyrir hænsnafódr.
+Blød og bar þeſsa lyngs, er riúpna fædi, og má því líka brúkaz fyrir hænſnafódr.
 
 ### VIII. Beria-arbi.
 
-*Arenaria Peploides, Alsina marina, Decandria Trigynia.*
+*Arenaria Peploides, Alſina marina, Decandria Trigynia.*
 
 Dan. Strand-Arve, (med Portulaks Blade.)
 
-Af þessari urt má giøra graut, sem af káli; enn þa þarf at leggia til eitthvad sem tekr væmuna af, er þessari sætu urt fylgir; ei síst er gott þar til kúmens gras úngt, eda kúmenid siálft, ellegar hvann-gras.
+Af þeſsari urt má giøra graut, ſem af káli; enn þa þarf at leggia til eitthvad ſem tekr væmuna af, er þeſsari ſætu urt fylgir; ei ſíſt er gott þar til kúmens gras úngt, eda kúmenid ſiálft, ellegar hvann-gras.
 
 ## PDF page 32 — printed page 17
 
-Fyri nordan land giøra menn dryck af urtinni, þeir setia á hana nockra syru, til þess hún kemr i gáng; enn þá sá løgr er genginn, síaz hann og pressaz frá henni, og blandaz med vatni, ádr druckinn er. Reisub. pag. 677.
+Fyri nordan land giøra menn dryck af urtinni, þeir ſetia á hana nockra ſyru, til þeſs hún kemr i gáng; enn þá ſá løgr er genginn, ſíaz hann og preſsaz frá henni, og blandaz med vatni, ádr druckinn er. Reiſub. pag. 677.
 
-Bædi naut, saud-fe og hestar eta giarnan þessa søltu og søftugu urt i Norvegi, skrifar Gunnerus: her hefi eg sied naut ein eta hana, enn eigi annann pening.
+Bædi naut, ſaud-fe og heſtar eta giarnan þeſsa ſøltu og ſøftugu urt i Norvegi, ſkrifar Gunnerus: her hefi eg ſied naut ein eta hana, enn eigi annann pening.
 
 Bialla v. Marí-kiarni.
 
@@ -230,49 +230,49 @@ Bióla v. Fióla.
 
 Normenn kalla: Biørk, Bierk.
 
-Danir: Birk. Þydskir: Birken.
+Danir: Birk. Þydſkir: Birken.
 
-Þegar birki er sært i gegnum børk, og allt inn at mergi, med bor-jarni, þá fá
+Þegar birki er ſært i gegnum børk, og allt inn at mergi, med bor-jarni, þá fá
 
 ## PDF page 33 — printed page 18
 
-menn þann løg, sem kallaz birki-vatn; giøriz þetta med vaxandi túngli á vori, ádr enn birkid hefir skotid laufum. Menn setia pípu i boruna, og rennur þá út þessi vøkvi i ker nockud, sem undir er sett, er þá løgrinn líkr miød hunangs blandnum: strax sem saftin er útrunninn, skal reka birki nagla i holuna aptr, því annars er hætt vid, at tred deyi. Af því vort birki er so smátt, þá mun þat ei vera ómaks vert, at taka vatn af því, nema ef lítid eitt væri til lækninga þar af at fá. Þetta vatn er blod-hreinsandi, segia menn þat eydi holds-veiki, gulu-sótt og fóta-veiki, item øllum þeim meinsemdum, sem fylgia blødru-steini, því þat brytr hann strax og sundr leysir. Birki-vatn, nær þat hefir gengid og med sykri, er sælgætis dryckr og verkar þat sem ádr er sagt.
+menn þann løg, ſem kallaz birki-vatn; giøriz þetta med vaxandi túngli á vori, ádr enn birkid hefir ſkotid laufum. Menn ſetia pípu i boruna, og rennur þá út þeſsi vøkvi i ker nockud, ſem undir er ſett, er þá løgrinn líkr miød hunangs blandnum: ſtrax ſem ſaftin er útrunninn, ſkal reka birki nagla i holuna aptr, því annars er hætt vid, at tred deyi. Af því vort birki er ſo ſmátt, þá mun þat ei vera ómaks vert, at taka vatn af því, nema ef lítid eitt væri til lækninga þar af at fá. Þetta vatn er blod-hreinſandi, ſegia menn þat eydi holds-veiki, gulu-ſótt og fóta-veiki, item øllum þeim meinſemdum, ſem fylgia blødru-ſteini, því þat brytr hann ſtrax og ſundr leyſir. Birki-vatn, nær þat hefir gengid og med ſykri, er ſælgætis dryckr og verkar þat ſem ádr er ſagt.
 
-Taki madr birki-børk, þurki hann, mellie, og hnodi saman vid miøl, baki sídan til brauds og eti, þá stillir þat braud vel allann blód-gang.
+Taki madr birki-børk, þurki hann, mellie, og hnodi ſaman vid miøl, baki ſídan til brauds og eti, þá ſtillir þat braud vel allann blód-gang.
 
 ## PDF page 34 — printed page 19
 
-Birki-lauf um Jons-messu tekid, gefur gulann ullar lit, enn þó betri saman vid jafna. Strøm.
+Birki-lauf um Jons-meſſu tekid, gefur gulann ullar lit, enn þó betri ſaman vid jafna. Strøm.
 
-Børkurinn litar vel skinn, líka ullar verk og net-garn, hefir allt þetta sídan þann kost, at mølr sækir sídr at því, fúnar líka og rotnar lángtum seinna. Vor birki-børkr dugir ei til hús þaka, fyri tród; þó hann se gódr þar til i Norvegi, af Normanna stóru biørkum.
+Børkurinn litar vel ſkinn, líka ullar verk og net-garn, hefir allt þetta ſídan þann koſt, at mølr ſækir ſídr at því, fúnar líka og rotnar lángtum ſeinna. Vor birki-børkr dugir ei til hús þaka, fyri tród; þó hann ſe gódr þar til i Norvegi, af Normanna ſtóru biørkum.
 
-Avøxtr birkisins, sem heitir biarkan, hefir miøg samandragandi krapt, og er því seydi af biarkaninu þeim gott, þeim sem hafa laust líf, og þó betra rauda-vín, sem biarkanid hefir nockra stund i legid.
+Avøxtr birkiſins, ſem heitir biarkan, hefir miøg ſamandragandi krapt, og er því ſeydi af biarkaninu þeim gott, þeim ſem hafa lauſt líf, og þó betra rauda-vín, ſem biarkanid hefir nockra ſtund i legid.
 
-Birkilauf, snemma tekid á vori, og vel þurkad vid vind, má brúka i stadinn fyri theebou, og hefir vidlíka verkan.
+Birkilauf, ſnemma tekid á vori, og vel þurkad vid vind, má brúka i ſtadinn fyri theebou, og hefir vidlíka verkan.
 
-Birki-aska gefur góda lút til sápu og fleiri hluta.
+Birki-aſka gefur góda lút til ſápu og fleiri hluta.
 
-Birkisins Tophi crispi, sem normenn kalla recka, enn ver vidar-nyru, eru
+Birkiſins Tophi criſpi, ſem normenn kalla recka, enn ver vidar-nyru, eru
 
 ## PDF page 35 — printed page 20
 
-hiá þeim brúkadir til skó-sóla og hníf-skapta.
+hiá þeim brúkadir til ſkó-ſóla og hníf-ſkapta.
 
-Gamlann birki-børk má brenna á fløgu jarni, og kemr þá þar út af nockr olía, sem er gód at bera á øll eymsli og særindi.
+Gamlann birki-børk má brenna á fløgu jarni, og kemr þá þar út af nockr olía, ſem er gód at bera á øll eymſli og ſærindi.
 
-I Kurlandi giøriz gulr farvi af birkilaufi, sem kallaz alment skutt-geld. Menn taka nýtt og smátt birki-lauf, seyda þat i katli einn tíma, bæta þar sídan vid nockru alúni og malinni krít, sióda þat enn aptr, og láta setia sig. Þar eptir hella menn vatninu af, enn þurka hid þyckva i skugga, og brúka sídan eptir þørfum, sem annann farva.
+I Kurlandi giøriz gulr farvi af birkilaufi, ſem kallaz alment ſkutt-geld. Menn taka nýtt og ſmátt birki-lauf, ſeyda þat i katli einn tíma, bæta þar ſídan vid nockru alúni og malinni krít, ſióda þat enn aptr, og láta ſetia ſig. Þar eptir hella menn vatninu af, enn þurka hid þyckva i ſkugga, og brúka ſídan eptir þørfum, ſem annann farva.
 
-Russar giøra vid-smiør af birki-børki; þeir taka þann ellsta børk, sem þeir kunna at fá, fylla pott af honum, so allr børkurinn standi upp á endann, láta þar yfir hlemm, med gati i midiu, hvolfa þessum potti ofan yfir leir-pønnu, bera mó umkríng so ei leggi nockra gufu út, kynda sídan elld umkríng pottinn, sem nockud lítid skemmiz
+Ruſſar giøra vid-ſmiør af birki-børki; þeir taka þann ellſta børk, ſem þeir kunna at fá, fylla pott af honum, ſo allr børkurinn ſtandi upp á endann, láta þar yfir hlemm, med gati i midiu, hvolfa þeſsum potti ofan yfir leir-pønnu, bera mó umkríng ſo ei leggi nockra gufu út, kynda ſídan elld umkríng pottinn, ſem nockud lítid ſkemmiz
 
 ## PDF page 36 — printed page 21
 
-þar vid, rennr þá vid-smiørid eda olían i gegnum gatid á hlemminum ofan i leir-pønnuna. Nyr børkr er her til ónytr. Þessi olía giørir góda lygt af þeirra ledri.
+þar vid, rennr þá vid-ſmiørid eda olían i gegnum gatid á hlemminum ofan i leir-pønnuna. Nyr børkr er her til ónytr. Þeſsi olía giørir góda lygt af þeirra ledri.
 
-Nockrir menn hafa kallad birkid skilnings tre (góds og ills); því lim þessa tres er brúkad til at hirta børn med, (og stundum þegar midr fer elldra fólk), so þaug fái skilning at greina gott frá illu og illt frá gódu, at þau fylgi þessu enn fordiz hitt. Þat tre sem þetta verkar, má heita skilnings-tre.
+Nockrir menn hafa kallad birkid ſkilnings tre (góds og ills); því lim þeſsa tres er brúkad til at hirta børn med, (og ſtundum þegar midr fer elldra fólk), ſo þaug fái ſkilning at greina gott frá illu og illt frá gódu, at þau fylgi þeſsu enn fordiz hitt. Þat tre ſem þetta verkar, má heita ſkilnings-tre.
 
-Bædi birki-lauf, og birki-øsku lút ver osta fyrir ormum, og laufid giørir þá gulla at lit, ef seydi af því, er blandad i miólkina, sem ostr af giøriz.
+Bædi birki-lauf, og birki-øſku lút ver oſta fyrir ormum, og laufid giørir þá gulla at lit, ef ſeydi af því, er blandad i miólkina, ſem oſtr af giøriz.
 
-Brum og lim, birkisins, er rett talid med bestu beitar-gædum saud-fiár á vetri, og fyri því giørir vor løgbók rád.
+Brum og lim, birkiſins, er rett talid med beſtu beitar-gædum ſaud-fiár á vetri, og fyri því giørir vor løgbók rád.
 
 ## PDF page 37 — printed page 22
 
@@ -282,49 +282,49 @@ Brum og lim, birkisins, er rett talid med bestu beitar-gædum saud-fiár á vetr
 
 Dan. Blaaber.
 
-Þydsk. Heidelbeeren, Blaubeeren.
+Þydſk. Heidelbeeren, Blaubeeren.
 
-Þessi ber etaz giarnan med miólkur mati, og þá eru þaug þæg og kælandi.
+Þeſsi ber etaz giarnan med miólkur mati, og þá eru þaug þæg og kælandi.
 
-I Norvegi þurka menn þessi ber i bakstur-ofni, enn þeir sem hann ecki hafa, mættu giøra þat i potti, geyma þaug sídan, og krydda súpur med, hvar þaug eru sódin nidri i, sem sagt var um adal-bláber.
+I Norvegi þurka menn þeſsi ber i bakſtur-ofni, enn þeir ſem hann ecki hafa, mættu giøra þat i potti, geyma þaug ſídan, og krydda ſúpur med, hvar þaug eru ſódin nidri i, ſem ſagt var um adal-bláber.
 
-Gullsmidir brúka líka þessi ber, eins og adal-bláber, til at sióda i silfur; til at giøra svartann lit, eru þessi ber betri enn adal-bláber, eins tilbúin.
+Gullſmidir brúka líka þeſsi ber, eins og adal-bláber, til at ſióda i ſilfur; til at giøra ſvartann lit, eru þeſsi ber betri enn adal-bláber, eins tilbúin.
 
-Øllum bláberium er kent um þat, at þaug spilli augum og tønnum, giøri tann-kul
+Øllum bláberium er kent um þat, at þaug ſpilli augum og tønnum, giøri tann-kul
 
 ## PDF page 38 — printed page 23
 
-og hardlífe, ef at þaug eru of miøg etin, mín reynsla sannar þat líka.
+og hardlífe, ef at þaug eru of miøg etin, mín reynſla ſannar þat líka.
 
-Svíar lita blátt med þeim; sá litr er so til búinn: taka skal einn pott af bláberia legi, frekan sopa af ediki, 1 lod af alúni, og hálft lod af kopar-gialli (sqvama æris), lát þetta krauma saman, lát so verkid, sem litaz á koma þar i, og siód at nyu. Sídan tak þat upp úr aptr, þurka i audu lopti, og þegar þat er þurt, er þat blátt ordid. Vili menn hafa døck-blátt, þá má blanda gall-eplum þar vid, enn vili menn liós blátt hafa, þá brúka menn ecki kopar-giallid.
+Svíar lita blátt med þeim; ſá litr er ſo til búinn: taka ſkal einn pott af bláberia legi, frekan ſopa af ediki, 1 lod af alúni, og hálft lod af kopar-gialli (ſqvama æris), lát þetta krauma ſaman, lát ſo verkid, ſem litaz á koma þar i, og ſiód at nyu. Sídan tak þat upp úr aptr, þurka i audu lopti, og þegar þat er þurt, er þat blátt ordid. Vili menn hafa døck-blátt, þá má blanda gall-eplum þar vid, enn vili menn liós blátt hafa, þá brúka menn ecki kopar-giallid.
 
-Enn adra medferd hafa sumir svíar: þeir taka ny bláber, og meria þaug i sundr. Ullar- eda lín-verki, sem litaz á, láta þeir vøkna i alúns-vatni, og leggia þat sídan saman vid berin i pott, og sióda alltsaman, til þess menn sia þad se full-litad, þurka sídan, og seinast lita aptr i lút. Þessi litr verdr blá-lifsraudr, og er fastr litr, sem ei følnar, brúkaz i Svíaríki helst til socka og vetlinga. Tønning.
+Enn adra medferd hafa ſumir ſvíar: þeir taka ny bláber, og meria þaug i ſundr. Ullar- eda lín-verki, ſem litaz á, láta þeir vøkna i alúns-vatni, og leggia þat ſídan ſaman vid berin i pott, og ſióda alltſaman, til þeſs menn ſia þad ſe full-litad, þurka ſídan, og ſeinaſt lita aptr i lút. Þeſsi litr verdr blá-lifſraudr, og er faſtr litr, ſem ei følnar, brúkaz i Svíaríki helſt til ſocka og vetlinga. Tønning.
 
 ## PDF page 39 — printed page 24
 
-Málverks farva fá menn úr legi þessara beria bláan, þegar þar vid bætiz alún og gallepli. Gunn.
+Málverks farva fá menn úr legi þeſsara beria bláan, þegar þar vid bætiz alún og gallepli. Gunn.
 
-### XI. Blá-gresi.
+### XI. Blá-greſi.
 
 *Geranium Robertianum, montanum Gruinaria, Gratia Dei (Germanorum.) Monadelphia, Decandria.*
 
 Dan. Storke-neb.
 
-Þydsk. Storch-Schnabel.
+Þydſk. Storch-Schnabel.
 
-Þessi urt grædir sár, barkar og dregr saman; hún dreifir saman hlaupnu blódi, vid løgd at utan verdu.
+Þeſsi urt grædir ſár, barkar og dregr ſaman; hún dreifir ſaman hlaupnu blódi, vid løgd at utan verdu.
 
-Se hún sódin i víni, og þat inntekid, eydir hland-stemmu og stein-sótt, líka stillir hún klæda-føll qvenna.
+Se hún ſódin i víni, og þat inntekid, eydir hland-ſtemmu og ſtein-ſótt, líka ſtillir hún klæda-føll qvenna.
 
-Løgr hennar segia menn lækni krabbamein i konu brióstum, med því at draga út alla ólífian þar frá; og eins hreinsi hún ønnur sár. Zinche.
+Løgr hennar ſegia menn lækni krabbamein i konu brióſtum, med því at draga út alla ólífian þar frá; og eins hreinſi hún ønnur ſár. Zinche.
 
 ## PDF page 40 — printed page 25
 
-Se þessi urt sódin i smiøri, er þat gód smurning vid skurfur og ákomur barna.
+Se þeſsi urt ſódin i ſmiøri, er þat gód ſmurning vid ſkurfur og ákomur barna.
 
-Med blá-gresi lita konur svart ullar verk.
+Med blá-greſi lita konur ſvart ullar verk.
 
-Rótin malin i dupt, og þat i nasir tekid, stillir nasa-Blód. Þegar hún er steytt med ediki og sallti, og løgd vid iliar, læknar hún heita kølldu; eins tilbúin segia menn hún lækni líka eitrad bit, allra qvikinda.
+Rótin malin i dupt, og þat i naſir tekid, ſtillir naſa-Blód. Þegar hún er ſteytt med ediki og ſallti, og løgd vid iliar, læknar hún heita kølldu; eins tilbúin ſegia menn hún lækni líka eitrad bit, allra qvikinda.
 
 ### XII. Bláklucka.
 
@@ -334,9 +334,9 @@ Norm. Blaa-Klokke, Blaa-Bieller.
 
 Dan. Smaa-Klokker.
 
-Þydsk. Kleiner wilder Rapunzel.
+Þydſk. Kleiner wilder Rapunzel.
 
-Blómstur þessarar urtar, gefa bláann lit, med hendi núin; en sódin gefa þau grænann lit. Utanlands er og búinn til grænn málara litr af þessum blómstrum.
+Blómſtur þeſsarar urtar, gefa bláann lit, med hendi núin; en ſódin gefa þau grænann lit. Utanlands er og búinn til grænn málara litr af þeſsum blómſtrum.
 
 ## PDF page 41 — printed page 26
 
@@ -344,63 +344,63 @@ Blómstur þessarar urtar, gefa bláann lit, med hendi núin; en sódin gefa þa
 
 *Boletus Pallidus. Cryptogamia.*
 
-Norm. Mad-Sopp. Dan. Pilse.
+Norm. Mad-Sopp. Dan. Pilſe.
 
-Þydsk. Stein-Pilz.
+Þydſk. Stein-Pilz.
 
-Þessi sveppr er miøg líkr reydi-kúlum, optaz nockud minni, og eru halldnar bestar af øllum æti-sveppum, gefa bædi bestu lygt, og besta smeck; þessar kúlur vaxa helst i røku hallendi i móti nordri, eda norrænni átt einhvørri.
+Þeſsi ſveppr er miøg líkr reydi-kúlum, optaz nockud minni, og eru halldnar beſtar af øllum æti-ſveppum, gefa bædi beſtu lygt, og beſta ſmeck; þeſsar kúlur vaxa helſt i røku hallendi i móti nordri, eda norrænni átt einhvørri.
 
 ### XIV. Blódberg, Blódbiórg, Brádberg.
 
-*Serpillum, Erpillum, Thymus, Didynamia, Gymnospermia.*
+*Serpillum, Erpillum, Thymus, Didynamia, Gymnoſpermia.*
 
 Dan. Vild Thymian, vor Frue Senge-Halm.
 
-Þydsk. Qvendel, Qvendelken, Feld-Qvendel, Feld-Kummel.
+Þydſk. Qvendel, Qvendelken, Feld-Qvendel, Feld-Kummel.
 
-Þessi urt hefir ágætann krapt til at styrkia sinar. Hvørslags vín, sem á
+Þeſsi urt hefir ágætann krapt til at ſtyrkia ſinar. Hvørslags vín, ſem á
 
 ## PDF page 42 — printed page 27
 
-þessari urt hefir stadid nockra stund, og sídan druckid, læknar sina-drátt, þat sama læknar og qvef, hreinsar og styrkir høfud, þynnir blód, læknar uppþembing og hardlífi þeirra manna, sem etid hafa mikid af hørdum mati; þat vermir kaldann maga og styrkir hann.
+þeſsari urt hefir ſtadid nockra ſtund, og ſídan druckid, læknar ſina-drátt, þat ſama læknar og qvef, hreinſar og ſtyrkir høfud, þynnir blód, læknar uppþembing og hardlífi þeirra manna, ſem etid hafa mikid af hørdum mati; þat vermir kaldann maga og ſtyrkir hann.
 
-Dúkr i þessu víni vættr og vid lagdr høfud manns, bætir øngvit og svíma, høfudverk og hettu-sótt.
+Dúkr i þeſsu víni vættr og vid lagdr høfud manns, bætir øngvit og ſvíma, høfudverk og hettu-ſótt.
 
-Seydi af þessari urt, sem thee druckid, er gott vid hósta; læknar øl-syki þeirra manna, at morgni druckid, sem ofdruckid høfdu vín at qvelldi; þat sama ørfar svita, og er gott brióst-veikum mønnum.
+Seydi af þeſsari urt, ſem thee druckid, er gott vid hóſta; læknar øl-ſyki þeirra manna, at morgni druckid, ſem ofdruckid høfdu vín at qvelldi; þat ſama ørfar ſvita, og er gott brióſt-veikum mønnum.
 
-Blódberg má sióda i poka, og leggia þann sama heitann vid bein-verki; er reynt gott medal.
+Blódberg má ſióda i poka, og leggia þann ſama heitann vid bein-verki; er reynt gott medal.
 
-Se þessari urt strád á gólf, eda reykt med henni i húsum, ellegar hún seydd i vatni, og sama vatni dreift um húsid, flýia þadan flær.
+Se þeſsari urt ſtrád á gólf, eda reykt med henni i húſum, ellegar hún ſeydd i vatni, og ſama vatni dreift um húſid, flýia þadan flær.
 
 ## PDF page 43 — printed page 28
 
-Blódberg marid og lagt vid gagn-augu, eydir høfud-verki, og bætir svefnleysi. Zinche.
+Blódberg marid og lagt vid gagn-augu, eydir høfud-verki, og bætir ſvefnleyſi. Zinche.
 
 ### XV. Blód-rót.
 
 *Tormentilla erecta.*
 
-Norm. Teppe-Rood, Blod-Rood, Mundskoll-Rood.
+Norm. Teppe-Rood, Blod-Rood, Mundſkoll-Rood.
 
 Dan. Tormentil, Rødme.
 
-Normenn seyda þessa rót i miólk, i móti líf-syki, og blód-sótt, bædi manna og fenadar. Færeyingar brúka þessa rót til at verka skinn, og feita svín.
+Normenn ſeyda þeſsa rót i miólk, i móti líf-ſyki, og blód-ſótt, bædi manna og fenadar. Færeyingar brúka þeſsa rót til at verka ſkinn, og feita ſvín.
 
-Se rótin þurkud og malin i dupt, enn þat tekid i nasir sem tóbak, stillir nasa-blód, og læknar sár i þau látid; tiggi menn þessa rót, er sagt hún lækni munn-svida, og øll særindi i munni.
+Se rótin þurkud og malin i dupt, enn þat tekid i naſir ſem tóbak, ſtillir naſa-blód, og læknar ſár i þau látid; tiggi menn þeſsa rót, er ſagt hún lækni munn-ſvida, og øll ſærindi i munni.
 
-Nidar-óss menn fá døckleitann purpura lit á ull sína af þessum rótum. Gunn.
+Nidar-óſs menn fá døckleitann purpura lit á ull ſína af þeſsum rótum. Gunn.
 
 ## PDF page 44 — printed page 29
 
-Løgr þessarar urtar eda rótar, opnar lifur og lúngu, læknar gulu. Urtin og rótin marin med ediki, og vidløgd, læknar lidaverk, útbrot og þrota.
+Løgr þeſsarar urtar eda rótar, opnar lifur og lúngu, læknar gulu. Urtin og rótin marin med ediki, og vidløgd, læknar lidaverk, útbrot og þrota.
 
 ### XVI. Bólu-þáng.
 
-*Fucus vesiculosus, caule compresso in vesiculam dilatato. Cryptogamia.*
+*Fucus veſiculoſus, caule compreſſo in veſiculam dilatato. Cryptogamia.*
 
-Þetta þáng er hentugast af øllum siáar urtum til at safna saman i hauga, og láta fúna nidr til áburdar túna edr urtagarda; hvar til loptid i þess bólum hialpar líka mikid.
+Þetta þáng er hentugaſt af øllum ſiáar urtum til at ſafna ſaman i hauga, og láta fúna nidr til áburdar túna edr urtagarda; hvar til loptid i þeſs bólum hialpar líka mikid.
 
-Hr. Strøm helldr þetta þang Rocellas, sem gefi raudan lit ullar verki. Her hefir þat verid reynt, eptir forskrift Linnæi, og hefir þó ecki enn tekiz.
+Hr. Strøm helldr þetta þang Rocellas, ſem gefi raudan lit ullar verki. Her hefir þat verid reynt, eptir forſkrift Linnæi, og hefir þó ecki enn tekiz.
 
 ## PDF page 45 — printed page 30
 
@@ -408,83 +408,83 @@ Hr. Strøm helldr þetta þang Rocellas, sem gefi raudan lit ullar verki. Her he
 
 *Urtica urens, Monæcia Tetrandria.*
 
-Norm. Brænn-Nott, liden Brænn-Hætte v. Næsle.
+Norm. Brænn-Nott, liden Brænn-Hætte v. Næſle.
 
 Dan. Edder-Nelde.
 
-Þydsk. Nessel, Heiter-Nessel.
+Þydſk. Neſſel, Heiter-Neſſel.
 
-Netlan hefir þann kraft, at seydi af henni opnar vel hland-gang, og ny ung netla etin i víni, eydir hland-steini i manni. Vid tann-verki er og gott at tiggia netlu.
+Netlan hefir þann kraft, at ſeydi af henni opnar vel hland-gang, og ny ung netla etin i víni, eydir hland-ſteini i manni. Vid tann-verki er og gott at tiggia netlu.
 
-Fyrstu knappar netlunnar eru á vori etnir sem kál, og med því i Svíaríki; segia menn þat hreinsi blód um þær mundir. Strax sem hún vex meir, er hún óæt.
+Fyrſtu knappar netlunnar eru á vori etnir ſem kál, og med því i Svíaríki; ſegia menn þat hreinſi blód um þær mundir. Strax ſem hún vex meir, er hún óæt.
 
-Netlu løgr læknar sár, þat giørir og rugmiøls-deig af honum tilbúid. Hann stillir líka bóld úr sári.
+Netlu løgr læknar ſár, þat giørir og rugmiøls-deig af honum tilbúid. Hann ſtillir líka bóld úr ſári.
 
-Netlu-fræ er halldid gott, at reka orma frá manni, líka er netlu-rót i sykri sølltud, gód vid gømlum hósta og gulu-sótt.
+Netlu-fræ er halldid gott, at reka orma frá manni, líka er netlu-rót i ſykri ſølltud, gód vid gømlum hóſta og gulu-ſótt.
 
 ## PDF page 46 — printed page 31
 
-Umslag af netlu dreifir, þat er gott at leggia vid lida verki, fóta verki og eins vid líma-fall.
+Umſlag af netlu dreifir, þat er gott at leggia vid lida verki, fóta verki og eins vid líma-fall.
 
-Vid svefn-syki skal stríkia med netlu, til þess rodnar, þvo sídan i vørmu víni, þá kemr tilfinning aftr, ellegar smyrie med vid smiøri.
+Vid ſvefn-ſyki ſkal ſtríkia med netlu, til þeſs rodnar, þvo ſídan i vørmu víni, þá kemr tilfinning aftr, ellegar ſmyrie med vid ſmiøri.
 
-Netlu-blad med salti marid, hreinsar og grædir gømul fúl sár. Hennar seydi læknar kláda.
+Netlu-blad med ſalti marid, hreinſar og grædir gømul fúl ſár. Hennar ſeydi læknar kláda.
 
-Konur giøra ser hollt bad, at sitia yfir af sterku netlu-seydi, þat ørfar tída-blód. Þetta allt eignaz brenni-netlu.
+Konur giøra ſer hollt bad, at ſitia yfir af ſterku netlu-ſeydi, þat ørfar tída-blód. Þetta allt eignaz brenni-netlu.
 
 ### XVIII. Brønu-grøs.
 
-*Orchis bifolia, Satyrium albidum, Gynandria, Diandria; Syngenesia Koeningii.*
+*Orchis bifolia, Satyrium albidum, Gynandria, Diandria; Syngeneſia Koeningii.*
 
 Norm. Qviithublom, hviit huvendel, Nat-Fioler.
 
-Dan. Hvid-Giøgs-Urt, Refnosser.
+Dan. Hvid-Giøgs-Urt, Refnoſſer.
 
-Þydsk. Stendelurzel, Knabenkraut.
+Þydſk. Stendelurzel, Knabenkraut.
 
-Þessi urt hefir miøg kraft til at styrkia bædi karla og konur til barnlagnadar,
+Þeſsi urt hefir miøg kraft til at ſtyrkia bædi karla og konur til barnlagnadar,
 
 ## PDF page 47 — printed page 32
 
-helst rót hennar, sem eykr fiør manna, vardveitir hafnir qvenna, og styrkir til fædingar i hæfann tíma. Urtin er ilmandi, helst um nætur.
+helſt rót hennar, ſem eykr fiør manna, vardveitir hafnir qvenna, og ſtyrkir til fædingar i hæfann tíma. Urtin er ilmandi, helſt um nætur.
 
-Kólfar undan þessum urtum, þegar menn leggiá þá nya vid illsku kaun, hreinsa þau vel, og láta þaug ecki meir eta um sig. Þeir sømu kólfar i víni sódnir, stilla tídablód qvenna, ørfa hland-rás.
+Kólfar undan þeſsum urtum, þegar menn leggiá þá nya vid illſku kaun, hreinſa þau vel, og láta þaug ecki meir eta um ſig. Þeir ſømu kólfar i víni ſódnir, ſtilla tídablód qvenna, ørfa hland-rás.
 
-Rótin hefir og kólfa, hvar af annar søcki, enn hinn flýtr jafnan ofaná.
+Rótin hefir og kólfa, hvar af annar ſøcki, enn hinn flýtr jafnan ofaná.
 
-Þeir sem vilia brúka þessa urt, láta þann hardari kólfin koma i nockud gott vín, og þegar þat hefir þa á stadid nockra stund, drecka þeir þat.
+Þeir ſem vilia brúka þeſsa urt, láta þann hardari kólfin koma i nockud gott vín, og þegar þat hefir þa á ſtadid nockra ſtund, drecka þeir þat.
 
-Adrir láta matgiøra fyri sig kólfana, edr eta þá hráa i miólk, nockrir eta þá med sykri, eins og annad krydd.
+Adrir láta matgiøra fyri ſig kólfana, edr eta þá hráa i miólk, nockrir eta þá med ſykri, eins og annad krydd.
 
-Smyrsl má af urtinni giøra, sem læknar útbrot; enn innvortis er hún gód vid innantøktum og blód-sótt. Linne.
+Smyrſl má af urtinni giøra, ſem læknar útbrot; enn innvortis er hún gód vid innantøktum og blód-ſótt. Linne.
 
 ## PDF page 48 — printed page 33
 
 ### XIX. Burkni, Stóri-Burkni.
 
-*Filix foemina, ramosa, frutescens Polipodium dryopteris Est inter classes epiphyllospermatorum Cryptogamia.*
+*Filix foemina, ramoſa, fruteſcens Polipodium dryopteris Eſt inter claſſes epiphylloſpermatorum Cryptogamia.*
 
-Dan. Eege-Bregne. Þydsk. Eichfarn.
+Dan. Eege-Bregne. Þydſk. Eichfarn.
 
-Þessi urt vel þurkud ver músum, møl, og líka fiá, þar sem hún er, og því er hún gód at hafa hana i kistum og annars stadar, þar sem klædi manna, og annad þesslags geymiz, sem hætt er vid at digna.
+Þeſsi urt vel þurkud ver múſum, møl, og líka fiá, þar ſem hún er, og því er hún gód at hafa hana i kiſtum og annars ſtadar, þar ſem klædi manna, og annad þeſslags geymiz, ſem hætt er vid at digna.
 
-Se urtin þurkud, og sídan brend, má hnoda af øskunni hnetti, þurka þá, og brúka i sápu stad til lerepta, sem verda þar af velhvít. Vili þeir springa, má hnoda þá saman aptr; þessa brúkan burknans hafa enskir fyrst fundit. Fuldstændig Fruent. Farve-bog pag. 500.
+Se urtin þurkud, og ſídan brend, má hnoda af øſkunni hnetti, þurka þá, og brúka i ſápu ſtad til lerepta, ſem verda þar af velhvít. Vili þeir ſpringa, má hnoda þá ſaman aptr; þeſsa brúkan burknans hafa enſkir fyrſt fundit. Fuldſtændig Fruent. Farve-bog pag. 500.
 
 ## PDF page 49 — printed page 34
 
-Jardar alldin, sem ecki má springa ut, so sem rætur og kólfar, geymiz vel i þurkudum burkna; eins má geyma egg i honum, og þó enn betr i øsku hans.
+Jardar alldin, ſem ecki má ſpringa ut, ſo ſem rætur og kólfar, geymiz vel i þurkudum burkna; eins má geyma egg i honum, og þó enn betr i øſku hans.
 
 Saftin af rótinni er rett gód lækning vid bruna.
 
-Gód er þessi urt, at strá henni undir pening og ali-fugla, at forda þeim lús: hún er líka gód, at breida yfir sád-reiti i móti nætur frostum.
+Gód er þeſsi urt, at ſtrá henni undir pening og ali-fugla, at forda þeim lús: hún er líka gód, at breida yfir ſád-reiti i móti nætur froſtum.
 
 Grænt má lita med burkna laufi.
 
-Burkni eydir øllum urtum i grend vid sig, hann vex i fastri jørd og súrri, því er vísan um hann qvedin:
+Burkni eydir øllum urtum i grend vid ſig, hann vex i faſtri jørd og ſúrri, því er víſan um hann qvedin:
 
-*Neglectis urenda Filix innascitur agris.*
+*Neglectis urenda Filix innaſcitur agris.*
 
-A medal þeirra, sem hallda burkna eitrad grass, er biskup Gunnerus Fl. Norv. 29. eptir bumanna søgu á Háloga-landi.
+A medal þeirra, ſem hallda burkna eitrad grass, er biſkup Gunnerus Fl. Norv. 29. eptir bumanna ſøgu á Háloga-landi.
 
 ## PDF page 50 — printed page 35
 
@@ -492,53 +492,53 @@ A medal þeirra, sem hallda burkna eitrad grass, er biskup Gunnerus Fl. Norv. 29
 
 *Pteris aqvilina. Cryptogamia.*
 
-Dan. Bregne, Slat-Tørn, Keiser-Vaaben.
+Dan. Bregne, Slat-Tørn, Keiſer-Vaaben.
 
-Þydsk. Farenkraut, Jesus Christ Wurzel.
+Þydſk. Farenkraut, Jeſus Chriſt Wurzel.
 
-Þessi urt er med þeim stærstu burkna tegundum, og þeim miøg lík. Hún er hentugust at brenna til sápu hnetta og lútar: líka yfir sádreiti at dreifa øskunni, enn urtina heila og þurra skal breida yfir reitina.
+Þeſsi urt er med þeim ſtærſtu burkna tegundum, og þeim miøg lík. Hún er hentuguſt at brenna til ſápu hnetta og lútar: líka yfir ſádreiti at dreifa øſkunni, enn urtina heila og þurra ſkal breida yfir reitina.
 
-Væri nockurs stadar so mikid af Burknara, at þat væri tiltækilegt at brúka hann til tróds, myndi hann til þess velhentugr, væri hann ádr vel þurr.
+Væri nockurs ſtadar ſo mikid af Burknara, at þat væri tiltækilegt at brúka hann til tróds, myndi hann til þeſs velhentugr, væri hann ádr vel þurr.
 
-Þegar rótin er þurkud, og því dupti komid i vond sár, sem ei vilia gróa, þat læknar þaug.
+Þegar rótin er þurkud, og því dupti komid i vond ſár, ſem ei vilia gróa, þat læknar þaug.
 
 ## PDF page 51 — printed page 36
 
 ### XXI. Burn, Burni-rót.
 
-*Rhodiola rosea, rosa montana, radix rhodia. Koeningio, dioecia; aliis Hermaphrodito mascula.*
+*Rhodiola roſea, roſa montana, radix rhodia. Koeningio, dioecia; aliis Hermaphrodito maſcula.*
 
-Dan. Rosen Rod.
+Dan. Roſen Rod.
 
-Þydsk. Rosen-Wurz.
+Þydſk. Roſen-Wurz.
 
-Hver burn kemr ecki i blómstr, og þá kallaz sú ofriósfa Sára, enn sú friósfa Agar.
+Hver burn kemr ecki i blómſtr, og þá kallaz ſú ofriósfa Sára, enn ſú friósfa Agar.
 
-Seydi af burni-rót intekid, vermir, þurkar og dregr saman; læknar munn-svida; hreinsar nyru frá sandi, sem steinn af verdr; stillir líf-syki; læknar høfud-verk, og styrkir høfud, og líka hár-vøxt, ef at i því er høfud þvegid: løgurinn úr blødunum læknar vel ny sár, og stillir blód-rás úr þeim, hreinsar þaug og grædir.
+Seydi af burni-rót intekid, vermir, þurkar og dregr ſaman; læknar munn-ſvida; hreinſar nyru frá ſandi, ſem ſteinn af verdr; ſtillir líf-ſyki; læknar høfud-verk, og ſtyrkir høfud, og líka hár-vøxt, ef at i því er høfud þvegid: løgurinn úr blødunum læknar vel ny ſár, og ſtillir blód-rás úr þeim, hreinſar þaug og grædir.
 
-Rótin er gód at leggia yfir ill kaun. Søxud marin og ellt saman vid smiør, dreifir bólgu, linar bædi bak-verk, lida-verk, og fleiri særindi, hellst þá volgt er vid lagt.
+Rótin er gód at leggia yfir ill kaun. Søxud marin og ellt ſaman vid ſmiør, dreifir bólgu, linar bædi bak-verk, lida-verk, og fleiri ſærindi, hellſt þá volgt er vid lagt.
 
 ## PDF page 52 — printed page 37
 
-Rótin þurr, lætr vægia i bólgu; hún tekr freknur af hørundi manns, styrkir høfud, vid þat løgd.
+Rótin þurr, lætr vægia i bólgu; hún tekr freknur af hørundi manns, ſtyrkir høfud, vid þat løgd.
 
-I barkar stad, til skinna, má burn brúka, og verdr þá þat skinn gulleitt.
+I barkar ſtad, til ſkinna, má burn brúka, og verdr þá þat ſkinn gulleitt.
 
-Grænlendingar eta þessa rót, og fiallbændum i Norvegi hefir verid rádid til, at planta hana hiá ser, til mann-elldis: hún er halldin heilnæm hollds-veikum mønnum.
+Grænlendingar eta þeſsa rót, og fiallbændum i Norvegi hefir verid rádid til, at planta hana hiá ſer, til mann-elldis: hún er halldin heilnæm hollds-veikum mønnum.
 
-Þeir sem hafa halldid þessa rót sama og tormentillu, hafa látid hana heita blód-rót.
+Þeir ſem hafa halldid þeſsa rót ſama og tormentillu, hafa látid hana heita blód-rót.
 
 ### XXII. Bygg.
 
 *Hordeum. Triandria, digynia.*
 
-Fyrir utan mann-elldi til matar og dryckiar, er þunn bygg miøls velling gód i móti hósta.
+Fyrir utan mann-elldi til matar og dryckiar, er þunn bygg miøls velling gód i móti hóſta.
 
-Súrdeig af byggi er gott vid brióstmein qvenna; þat opnar øll kaun, og eydir lík-þornum af fótum manna; og skal þá
+Súrdeig af byggi er gott vid brióſtmein qvenna; þat opnar øll kaun, og eydir lík-þornum af fótum manna; og ſkal þá
 
 ## PDF page 53 — printed page 38
 
-salti vid auka. Þat deig er gott med smiøri at leggia vid, þar sem limr er úr lidum genginn.
+ſalti vid auka. Þat deig er gott med ſmiøri at leggia vid, þar ſem limr er úr lidum genginn.
 
 ### XXIII. Dvergs Sóleyg.
 
@@ -546,7 +546,7 @@ salti vid auka. Þat deig er gott med smiøri at leggia vid, þar sem limr er ú
 
 Norm. Sneetiting-Græs.
 
-Fræ þessarar dálitlu sóleygar er besta tytlinga fædi á vorin, sem þá tína þat, sem fallid hefir haustid ádr.
+Fræ þeſsarar dálitlu ſóleygar er beſta tytlinga fædi á vorin, ſem þá tína þat, ſem fallid hefir hauſtid ádr.
 
 Dyra-Gras, v. Augna-Fró.
 
@@ -556,131 +556,131 @@ Dyra-Gras, v. Augna-Fró.
 
 Dan. Eenebær-Træ.
 
-Þydsk. Wacholder, Wacholder-Staude. Krammets-Beeren Staude.
+Þydſk. Wacholder, Wacholder-Staude. Krammets-Beeren Staude.
 
-Broddar ofan af eini, á vori teknir, og drucknir sem vel sterkt thee, giøra hæga
+Broddar ofan af eini, á vori teknir, og drucknir ſem vel ſterkt thee, giøra hæga
 
 ## PDF page 54 — printed page 39
 
-opnan, eda laust líf. Þetta sama seydi hreinsar brióstid, bætir hósta, styrkir magann, og brytr stein; þó giøra berin allt þetta betr, til búin og druckin sem kaffee.
+opnan, eda lauſt líf. Þetta ſama ſeydi hreinſar brióſtid, bætir hóſta, ſtyrkir magann, og brytr ſtein; þó giøra berin allt þetta betr, til búin og druckin ſem kaffee.
 
-Einiber ørfa svita, og greida miøg alla afrás líkamans; eyda nyrna-steini; leysa stadid blód qvenna, og vats-sykis lopa.
+Einiber ørfa ſvita, og greida miøg alla afrás líkamans; eyda nyrna-ſteini; leyſa ſtadid blód qvenna, og vats-ſykis lopa.
 
-Reykr af eini-berium, eini-blødum, og líka trenu siálfu, er þeim hollr, sem hafa høfud-þyngsl, og verdr þá loptid hollt.
+Reykr af eini-berium, eini-blødum, og líka trenu ſiálfu, er þeim hollr, ſem hafa høfud-þyngſl, og verdr þá loptid hollt.
 
-Einiberia besta verkan er at þynna blódid, hreinsa þat, lækna gulu-sótt, og ønnur þaug siúkleika kyn, sem blódid hefir skulld i.
+Einiberia beſta verkan er at þynna blódid, hreinſa þat, lækna gulu-ſótt, og ønnur þaug ſiúkleika kyn, ſem blódid hefir ſkulld i.
 
-Brenni-vín sett á einiber, verdr at hollum brióst-dropum, þegar þat hefir á þeim stadid heillt missiri eda lengr, þó er enn betra brenni-vín af þessum berium brent.
+Brenni-vín ſett á einiber, verdr at hollum brióſt-dropum, þegar þat hefir á þeim ſtadid heillt miſsiri eda lengr, þó er enn betra brenni-vín af þeſsum berium brent.
 
-Einiberia-olía er þar gód smurning, sem sinar þurfa at styrkia, líka hvar upp hefir hlaupid hold af falli, eins vid lenda-verk. Þessi olía daglega inntekin, styrkir
+Einiberia-olía er þar gód ſmurning, ſem ſinar þurfa at ſtyrkia, líka hvar upp hefir hlaupid hold af falli, eins vid lenda-verk. Þeſsi olía daglega inntekin, ſtyrkir
 
 ## PDF page 55 — printed page 40
 
-høfud og minni; og 4 dropar af henni hafa her verid látnir driúpa i eyra unglings, sem miøg var dauf-heyrdr, og batnadi honum strax þar eptir.
+høfud og minni; og 4 dropar af henni hafa her verid látnir driúpa i eyra unglings, ſem miøg var dauf-heyrdr, og batnadi honum ſtrax þar eptir.
 
-Norskar konur sióda eini-lauf i vatni, og þvo þar med sín miólkur ílát, þat þykir þeim gefa miólkinni gódann smeck og lygt, og láta ílátin sídr súrna. Strøm.
+Norſkar konur ſióda eini-lauf i vatni, og þvo þar med ſín miólkur ílát, þat þykir þeim gefa miólkinni gódann ſmeck og lygt, og láta ílátin ſídr ſúrna. Strøm.
 
-Zinche hrósar miøg þessum berium, at þaug sé gód til þess at veria kiøt fyrir ýldu, þó þat sé lengi geymt lin-saltad, so þat skemmiz ecki: at þaug sé gód med malte til ølgerdar: at saltid úr eini-tres øsku ørfi hlandrás, bæti vats-syki og miltis-syki: at einir sé betri enn allr annar vidr, til at gefa gódann smeck reyktu kiøti, ef honum se kyndt undir því.
+Zinche hróſar miøg þeſsum berium, at þaug ſé gód til þeſs at veria kiøt fyrir ýldu, þó þat ſé lengi geymt lin-ſaltad, ſo þat ſkemmiz ecki: at þaug ſé gód med malte til ølgerdar: at ſaltid úr eini-tres øſku ørfi hlandrás, bæti vats-ſyki og miltis-ſyki: at einir ſé betri enn allr annar vidr, til at gefa gódann ſmeck reyktu kiøti, ef honum ſe kyndt undir því.
 
-Sami madr kennir at tilbua einiberia qvodu. Menn taka 12 pund af gódum fullordnum einiberium, sem safnad var i Septembri, hreinsa þaug frá øllu bari og moski, meria þaug nockud, hella þar yfir
+Sami madr kennir at tilbua einiberia qvodu. Menn taka 12 pund af gódum fullordnum einiberium, ſem ſafnad var i Septembri, hreinſa þaug frá øllu bari og moſki, meria þaug nockud, hella þar yfir
 
 ## PDF page 56 — printed page 41
 
-sexfallt meiru af gódu uppsprettu vatni, i pottinn, og sióda þar til berin losna i sundr: þar eptir pressa menn berin vel, og sía løgin i gegnum dúk, so hratid verdi eptir. Nú láta menn þat aptr i pottinn, seida þat nockud, og hræra vel i, at ecki vid brenni, þángat til þetta er ordid at þyckri qvodu: þegar þessi qvoda kólnar, geyma menn hana sídan i hreinum bauk af gleri eda gódum leiri; og med því móti helldr hún ser heil 12 ár.
+ſexfallt meiru af gódu uppſprettu vatni, i pottinn, og ſióda þar til berin loſna i ſundr: þar eptir preſsa menn berin vel, og ſía løgin i gegnum dúk, ſo hratid verdi eptir. Nú láta menn þat aptr i pottinn, ſeida þat nockud, og hræra vel i, at ecki vid brenni, þángat til þetta er ordid at þyckri qvodu: þegar þeſsi qvoda kólnar, geyma menn hana ſídan i hreinum bauk af gleri eda gódum leiri; og med því móti helldr hún ſer heil 12 ár.
 
-Þetta þykir vænt medal i móti mørgu meini, og hefir því fengid þat nafn, at heita þydskra manna líf-líkn, (theriaca Germanica) þat er gott vid andar-teppu, hósta, svíma, upp þembíngi, ver drep-sótt og ødrum næmum siúkdómum. Þat læknar visnan, útvortis á borid.
+Þetta þykir vænt medal i móti mørgu meini, og hefir því fengid þat nafn, at heita þydſkra manna líf-líkn, (theriaca Germanica) þat er gott vid andar-teppu, hóſta, ſvíma, upp þembíngi, ver drep-ſótt og ødrum næmum ſiúkdómum. Þat læknar viſnan, útvortis á borid.
 
-Zuber segir, at þessi qvoda, þynt i sundr, edr uppleyst i einiberia brenni-víni, brúkaz i móti stein-sótt, og kalliz malvaticum Juniperi.
+Zuber ſegir, at þeſsi qvoda, þynt i ſundr, edr uppleyſt i einiberia brenni-víni, brúkaz i móti ſtein-ſótt, og kalliz malvaticum Juniperi.
 
 ## PDF page 57 — printed page 42
 
 ### XXV. Eireks-Gras.
 
-*Cochlearia Danica. Tetradynamiæ siliqvosa.*
+*Cochlearia Danica. Tetradynamiæ ſiliqvoſa.*
 
 Norm. Erts-Gras, Erics-Gras.
 
 Dan. Liden Strand-Skee Urt.
 
-Þetta er ein skarfa-káls tegund, nockud minni og óvæmnari, enn þat almennilega skarfa-kál, enn sømu eda vidlíka verkanar; er her sialldfengnara, vex þó i Straumnesi, á móti nordri, hvar sól skín alldrei á þat; nema um midnætti, stundar korn, i sumar sól-hverfa vikunni: þetta Eireks-gras hefir nockud hvassara lauf, enn skarfa-kálid, þat má salta á sumri, og mat-búa sem hitt. Nafnid hefi eg tekid eptir Norrænum, því her innlendt fólk, kallar bádar þessar urtir skarfa-kál; enn á strøndum nordr vissé eg nockra menn kalla þessa urt arfa-kál, af því at blødin eru at skapnadi, ei ólík arfa blødum.
+Þetta er ein ſkarfa-káls tegund, nockud minni og óvæmnari, enn þat almennilega ſkarfa-kál, enn ſømu eda vidlíka verkanar; er her ſialldfengnara, vex þó i Straumneſi, á móti nordri, hvar ſól ſkín alldrei á þat; nema um midnætti, ſtundar korn, i ſumar ſól-hverfa vikunni: þetta Eireks-gras hefir nockud hvaſsara lauf, enn ſkarfa-kálid, þat má ſalta á ſumri, og mat-búa ſem hitt. Nafnid hefi eg tekid eptir Norrænum, því her innlendt fólk, kallar bádar þeſsar urtir ſkarfa-kál; enn á ſtrøndum nordr viſsé eg nockra menn kalla þeſsa urt arfa-kál, af því at blødin eru at ſkapnadi, ei ólík arfa blødum.
 
 ## PDF page 58 — printed page 43
 
 ### XXVI. Ellting.
 
-*Eqvisetum vulgare arvense. Hippuris Cryptogamia.*
+*Eqviſetum vulgare arvenſe. Hippuris Cryptogamia.*
 
 Nor. Kierring-Rok, Snel-Gras.
 
 Dan. Stude-Knæ.
 
-Þydsk. Kanne-Kraut, Tauben-Rok.
+Þydſk. Kanne-Kraut, Tauben-Rok.
 
-Þessi jurt er barkandi og grædandi, løgr hennar læknar líf-syki: bædi rótin, og urtin siálf, ef vel er marin i milli steina, og stungin i nef manni, eda løgd vid enni, stillir nasa-blód: hún er og so eins tilbúin, gód at leggia yfir sár, qvid slit, og annad kostad á líkama manns.
+Þeſsi jurt er barkandi og grædandi, løgr hennar læknar líf-ſyki: bædi rótin, og urtin ſiálf, ef vel er marin i milli ſteina, og ſtungin i nef manni, eda løgd vid enni, ſtillir naſa-blód: hún er og ſo eins tilbúin, gód at leggia yfir ſár, qvid ſlit, og annad koſtad á líkama manns.
 
-Ellting hallda menn her óhollt á-saudarfódr, so at lembdar ær láti þar af fángi; fyri kyr er hún skárri, best fyrir hesta, sem gefr þeim meira fiør, helldr enn varanlega krapta og þol.
+Ellting hallda menn her óhollt á-ſaudarfódr, ſo at lembdar ær láti þar af fángi; fyri kyr er hún ſkárri, beſt fyrir heſta, ſem gefr þeim meira fiør, helldr enn varanlega krapta og þol.
 
 ## PDF page 59 — printed page 44
 
-Smidir brúka þurra ellting, at fægia med og skyna, hvad þeir giørt hafa af horni, tønn eda tre; og líka smídar af þeim miúkari málmum: sama giøra þiónustu-konur, þegar þær hafa ádr hreinsad þá bús hluti manna, sem til vid hafnar og prydis eru brúkadir, og segir Blancardr at sú minni ellting se betri til þess.
+Smidir brúka þurra ellting, at fægia med og ſkyna, hvad þeir giørt hafa af horni, tønn eda tre; og líka ſmídar af þeim miúkari málmum: ſama giøra þiónuſtu-konur, þegar þær hafa ádr hreinſad þá bús hluti manna, ſem til vid hafnar og prydis eru brúkadir, og ſegir Blancardr at ſú minni ellting ſe betri til þeſs.
 
-Elltingar løgr, víni blandinn, og heitr druckinn, læknar innan kostad, líka hósta og mædi; til hins sama má og so seyda urtina i vatni, og drecka þat seydi: klútr i sama seydi vættr, er gódr at leggia yfir alla heita bólgu, þá stianar hún.
+Elltingar løgr, víni blandinn, og heitr druckinn, læknar innan koſtad, líka hóſta og mædi; til hins ſama má og ſo ſeyda urtina i vatni, og drecka þat ſeydi: klútr i ſama ſeydi vættr, er gódr at leggia yfir alla heita bólgu, þá ſtianar hún.
 
 ### XXVII. Engia-Skóf.
 
 *Lichen arcticus, Grönlandicus. Cryptogamia.*
 
-Nor. Grønlandske Mosse.
+Nor. Grønlandſke Moſſe.
 
-Þessa urt má sióda i hlaup, og þá verdr hún manna matr, nærandi vel og holl
+Þeſsa urt má ſióda i hlaup, og þá verdr hún manna matr, nærandi vel og holl
 
 ## PDF page 60 — printed page 45
 
-brióst-veikum mønnum: líka þeim sem blód-sótt hafa.
+brióſt-veikum mønnum: líka þeim ſem blód-ſótt hafa.
 
-Grænlendingar brúka hana til matar: hún er þó af øllum lichenibus, óhæfust til matar, því hún verdr traudlega nóg sódin, til gódrar næringar.
+Grænlendingar brúka hana til matar: hún er þó af øllum lichenibus, óhæfuſt til matar, því hún verdr traudlega nóg ſódin, til gódrar næringar.
 
 ### XXVIII. Ertur, villí-Ertur.
 
-*Pisum marinum, spontaneum perenne: Pisum arvense, petiolis tetraphyllis. Diadelphia, Decandria.*
+*Piſum marinum, ſpontaneum perenne: Piſum arvenſe, petiolis tetraphyllis. Diadelphia, Decandria.*
 
 Nor. Vilde Erter, Aaker-Erter.
 
-Bædi þessar villi-ertur, og líka hinar, sem hingat til vor flytiaz, eru gódar, at seyda þær i vatni, og og drecka þat seydi volgt, fyri þá sem þiást af nyrna-steini.
+Bædi þeſsar villi-ertur, og líka hinar, ſem hingat til vor flytiaz, eru gódar, at ſeyda þær i vatni, og og drecka þat ſeydi volgt, fyri þá ſem þiáſt af nyrna-ſteini.
 
-Ur því seydi þvegid hørund, verdr fagurt, líka er sama seydi sagt gott, at þvo med því geitna høfud.
+Ur því ſeydi þvegid hørund, verdr fagurt, líka er ſama ſeydi ſagt gott, at þvo med því geitna høfud.
 
 ## PDF page 61 — printed page 46
 
-Villi-ertur má eins matbúa, sem adrar ertur; menn segia þær verdi stærri, ef at eru plantadar i ræktar jørd, þó hefir mer ecki luckaz þad her á bæ; enn ske má þat hafi valldid, at eg sádi þeim ecki at haustlagi, helldr á vori, enn sídan feck eg þær ei, so so eg gæti reynt til optar.
+Villi-ertur má eins matbúa, ſem adrar ertur; menn ſegia þær verdi ſtærri, ef at eru plantadar i ræktar jørd, þó hefir mer ecki luckaz þad her á bæ; enn ſke má þat hafi valldid, at eg ſádi þeim ecki at hauſtlagi, helldr á vori, enn ſídan feck eg þær ei, ſo ſo eg gæti reynt til optar.
 
-Ertur i vatni sódnar, og af þeim deig giørt, læknar, ef vid er lagt, bólgu og eymstr, item briósta-mein qvenna.
+Ertur i vatni ſódnar, og af þeim deig giørt, læknar, ef vid er lagt, bólgu og eymſtr, item brióſta-mein qvenna.
 
 ### XXIX. Eyra-Rós.
 
-*Epilobium latifolium. Lysimachia siliqvosa, semina papposa. Octandria Monogynia.*
+*Epilobium latifolium. Lyſimachia ſiliqvoſa, ſemina pappoſa. Octandria Monogynia.*
 
-Dan. Due-Urt, med lange Frø-huse og Pile-Blade.
+Dan. Due-Urt, med lange Frø-huſe og Pile-Blade.
 
 Nor. Lu-Blind, Loe-Blind.
 
-Þydsk. Weiderich-Røslein.
+Þydſk. Weiderich-Røſlein.
 
-Þessi urt er barkandi og samandragandi, er hún því gód marin, at leggia yfir
+Þeſsi urt er barkandi og ſamandragandi, er hún því gód marin, at leggia yfir
 
 ## PDF page 62 — printed page 47
 
-opin sár, hún grædir þaug: løgr hennar, eda seydi af henni, stillir nasa-blód, og blód-gang, ef hann er i clysteri brúkadr.
+opin ſár, hún grædir þaug: løgr hennar, eda ſeydi af henni, ſtillir naſa-blód, og blód-gang, ef hann er i clyſteri brúkadr.
 
-Rótin gefr af ser, undir jørdinni marga og stóra tímganar-hnúda, (turiones) hvar af hún friógaz árlega. Þessir sømu hnúdar eda kólfar kunna at þurkaz saman vid annad miøl, allra helst til brauda; líka mega þeir siódaz og etaz sem þeir eru: þeir lækna blód-spyu.
+Rótin gefr af ſer, undir jørdinni marga og ſtóra tímganar-hnúda, (turiones) hvar af hún friógaz árlega. Þeſsir ſømu hnúdar eda kólfar kunna at þurkaz ſaman vid annad miøl, allra helſt til brauda; líka mega þeir ſiódaz og etaz ſem þeir eru: þeir lækna blód-ſpyu.
 
-Urtin er gód til fódurs fyri naut og saudi, geit-fe og hesta. Mergurinn ur stilkinum er ætr halldinn á Biarna-landi, enn Normenn brúka rótina til flat brauda.
+Urtin er gód til fódurs fyri naut og ſaudi, geit-fe og heſta. Mergurinn ur ſtilkinum er ætr halldinn á Biarna-landi, enn Normenn brúka rótina til flat brauda.
 
-Ló þessarar urtar, er miúk at stoppa med føt, sem silki; og mætti máske spinnaz eda brúkaz med ødru móti, sem bómull.
+Ló þeſsarar urtar, er miúk at ſtoppa med føt, ſem ſilki; og mætti máſke ſpinnaz eda brúkaz med ødru móti, ſem bómull.
 
 ## PDF page 63 — printed page 48
 
-Seydi af urtinni, druckid sem thee, fær nockud á høfud manns, enn læknar høfud-verk.
+Seydi af urtinni, druckid ſem thee, fær nockud á høfud manns, enn læknar høfud-verk.
 
 Fardaga-Kál, v. Himin-nióli.
 
@@ -692,69 +692,69 @@ Felix-urt, v. Velants-Jurt.
 
 Dan. Rank Bekbung.
 
-Þydsk. Groß Bachbungen.
+Þydſk. Groß Bachbungen.
 
-Þessi urt brúkaz bædi til matar og lækninga, á vorin má hún brúkaz fyri salat.
+Þeſsi urt brúkaz bædi til matar og lækninga, á vorin má hún brúkaz fyri ſalat.
 
-Løgr sem af henni pressaz, 4 lód inntekinn qvøld og morgna, i heilann mánad, hreinsar salt og seigt blód hollds-veikra manna; læknar gulu- og vats-sótt; ørfar hland-rás, og eydir lenda-steini.
+Løgr ſem af henni preſsaz, 4 lód inntekinn qvøld og morgna, i heilann mánad, hreinſar ſalt og ſeigt blód hollds-veikra manna; læknar gulu- og vats-ſótt; ørfar hland-rás, og eydir lenda-ſteini.
 
 ## PDF page 64 — printed page 49
 
-Se þessi urt sódin med ediki og smiøri, og so heit løgd vid heima-komu, og adra bólgu, mykir hana og linar.
+Se þeſsi urt ſódin med ediki og ſmiøri, og ſo heit løgd vid heima-komu, og adra bólgu, mykir hana og linar.
 
-Sióda má og hana, til plásturs i øli, og leggia hann yfir sár hollds-veikra manna, þat grædir vel: hid sama brúka þydskir vid hesta meidsl.
+Sióda má og hana, til pláſturs i øli, og leggia hann yfir ſár hollds-veikra manna, þat grædir vel: hid ſama brúka þydſkir vid heſta meidſl.
 
-Løgr hennar, segir Hr. Hübner, taki burtu freknur og sumar-flecki af hørundi manns.
+Løgr hennar, ſegir Hr. Hübner, taki burtu freknur og ſumar-flecki af hørundi manns.
 
-Her fellir hún fræ sídast i Julío, og lítlu seinna fer hún siálf at falla: hún er her næsta því óeydanleg, i veidi-vatni, og spillir miøg veidinni.
+Her fellir hún fræ ſídaſt i Julío, og lítlu ſeinna fer hún ſiálf at falla: hún er her næſta því óeydanleg, i veidi-vatni, og ſpillir miøg veidinni.
 
 ### XXXI. Fialldala eda Fialla Fífill.
 
-*Cariophyllata montana, Geum rivale. Icosandria polygynia.*
+*Cariophyllata montana, Geum rivale. Icoſandria polygynia.*
 
-Dan. Benedict-Urt, (som voxer ved Vand.)
+Dan. Benedict-Urt, (ſom voxer ved Vand.)
 
 Nor. Botmands-Græs, Botmands Burer, Tørild.
 
-Af því ad þessi urt líkiz nockud fíflinum at skapnadi, þótt hún hafi raudt og hán-
+Af því ad þeſsi urt líkiz nockud fíflinum at ſkapnadi, þótt hún hafi raudt og hán-
 
 ## PDF page 65 — printed page 50
 
-gandi blómstr, þá hefir hún fengid hiá oss fífils nafn, og er hún honum þó fiarskyld urt. Eptir dønskum og þydskum hafa nockrir menn tekid þat, at kalla hana Benedictsurt, enn flestir gefa henni eckert nafn.
+gandi blómſtr, þá hefir hún fengid hiá oſs fífils nafn, og er hún honum þó fiarſkyld urt. Eptir dønſkum og þydſkum hafa nockrir menn tekid þat, at kalla hana Benedictsurt, enn fleſtir gefa henni eckert nafn.
 
-Menn segia, at vín, sem stadid hefir á þessari urt, og dregid til sín krapt hennar, þynni blód, dreifi og styrki útvortis áborid; at þat druckid lækni qvef, og hreinsi magann, eydi hland-stemmu: menn segia og so, at þat styrki bædi høfud og hiarta.
+Menn ſegia, at vín, ſem ſtadid hefir á þeſsari urt, og dregid til ſín krapt hennar, þynni blód, dreifi og ſtyrki útvortis áborid; at þat druckid lækni qvef, og hreinſi magann, eydi hland-ſtemmu: menn ſegia og ſo, at þat ſtyrki bædi høfud og hiarta.
 
-Urtin er gód at leggia i øl, sem vill súrna, betra er þó at seyda hana, og hella því seydi saman vid ølid, þat fær þar af nyann krydd-smeck, og súrinn mínkar.
+Urtin er gód at leggia i øl, ſem vill ſúrna, betra er þó at ſeyda hana, og hella því ſeydi ſaman vid ølid, þat fær þar af nyann krydd-ſmeck, og ſúrinn mínkar.
 
-Vid kølldu-syki segir Tonning, at svíar brúki þessa jurt, og verdi þat mørgum fátækum manni at gódu gagni, þeim sem ei megna at kaupa dyrari lækningar.
+Vid kølldu-ſyki ſegir Tonning, at ſvíar brúki þeſsa jurt, og verdi þat mørgum fátækum manni at gódu gagni, þeim ſem ei megna at kaupa dyrari lækningar.
 
-Rótin urtarinnar tuggin, styrkir tannholld, og festir tennur: bædi blødin og rótin, má brúkaz i thee stad.
+Rótin urtarinnar tuggin, ſtyrkir tannholld, og feſtir tennur: bædi blødin og rótin, má brúkaz i thee ſtad.
 
 ## PDF page 66 — printed page 51
 
 ### XXXII. Fialla-Grøs.
 
-*Lichen Islandicus, Muscus catharticus sive Islandicus. Cryptogamia.*
+*Lichen Islandicus, Muſcus catharticus ſive Islandicus. Cryptogamia.*
 
-Dan. og Nor. Islandsk Mose, Heede-Græs, Heede-Mose, Field-Græs.
+Dan. og Nor. Iſlandſk Moſe, Heede-Græs, Heede-Moſe, Field-Græs.
 
-Þessi grøs, eda rettar at segia mosi, er vor besta lækning, i móti uppdráttar og rírnunar-sótt, samt øllum uppþembingi, hráa og annari veiki magans.
+Þeſsi grøs, eda rettar at ſegia moſi, er vor beſta lækning, i móti uppdráttar og rírnunar-ſótt, ſamt øllum uppþembingi, hráa og annari veiki magans.
 
-Þat er marglega reynt, at hálft fædi at vøxtom af þessum grøsum, med miólk vel tilbúid, hefir halldid vid heilsu, hreysti og hamsi manna, lengr og betr enn flestr annar matr.
+Þat er marglega reynt, at hálft fædi at vøxtom af þeſsum grøſum, med miólk vel tilbúid, hefir halldid vid heilſu, hreyſti og hamſi manna, lengr og betr enn fleſtr annar matr.
 
-Remma sú, sem er utan á blødum grasanna, mykir vall-gáng, eda laxerar nockud, og því hafa útlendskir kallad þennann mosa, Catharticum; enn remman fer frá þeim, þegar vatn stendr á þeim nockra stund, ádr enn þaug eru matbúin.
+Remma ſú, ſem er utan á blødum graſanna, mykir vall-gáng, eda laxerar nockud, og því hafa útlendſkir kallad þennann moſa, Catharticum; enn remman fer frá þeim, þegar vatn ſtendr á þeim nockra ſtund, ádr enn þaug eru matbúin.
 
 ## PDF page 67 — printed page 52
 
-At drecka seydi af þessum grøsum, eins og af thee, er ypparlegt vid uppþembíngi, og ormum i maga, eda þørmum manns.
+At drecka ſeydi af þeſsum grøſum, eins og af thee, er ypparlegt vid uppþembíngi, og ormum i maga, eda þørmum manns.
 
-Grasa-grautr, vel sódinn i hlaup, med miólk, er miøg nærandi og styrkiandi matr, og læknar þá líf-syki.
+Graſa-grautr, vel ſódinn i hlaup, med miólk, er miøg nærandi og ſtyrkiandi matr, og læknar þá líf-ſyki.
 
-Þessi mosi litar ull, so hún verdr gul, sem alkunnugt er, og margir brúka.
+Þeſsi moſi litar ull, ſo hún verdr gul, ſem alkunnugt er, og margir brúka.
 
-Til þessara grasa heyra margar tegundir, sem eru engia-skóf, geita-skóf, hreina-mosi, klóungr, kræda, mariu-grøs, munda-grøs, trølla-grøs, og enn fleiri sem flestum eru ókendari.
+Til þeſsara graſa heyra margar tegundir, ſem eru engia-ſkóf, geita-ſkóf, hreina-moſi, klóungr, kræda, mariu-grøs, munda-grøs, trølla-grøs, og enn fleiri ſem fleſtum eru ókendari.
 
-Allir Lichenes her taldir, eda fialla-grasa tegundir hafa vidlíkann krapt, og allir eru þeir gódir brióst-veikum mønnum, enn hreina-mosi, mariu-grøs og trølla-grøs þurfa miøg mikla sudu, ádr þaug verdi vel æt, einkanliga fyrir óstyrkvann maga, því þessar grasa tegundir skylldu giøraz til nærandi hlaups eda límqvodu, sem menn kalla Gelee.
+Allir Lichenes her taldir, eda fialla-graſa tegundir hafa vidlíkann krapt, og allir eru þeir gódir brióſt-veikum mønnum, enn hreina-moſi, mariu-grøs og trølla-grøs þurfa miøg mikla ſudu, ádr þaug verdi vel æt, einkanliga fyrir óſtyrkvann maga, því þeſsar graſa tegundir ſkylldu giøraz til nærandi hlaups eda límqvodu, ſem menn kalla Gelee.
 
 ## PDF page 68 — printed page 53
 
@@ -764,225 +764,225 @@ Allir Lichenes her taldir, eda fialla-grasa tegundir hafa vidlíkann krapt, og a
 
 Dan. Liden lav Birk.
 
-Nor. Kierring-Riis, Field-Riis, Fieldrap, Biørk-Vesla, Birkepors.
+Nor. Kierring-Riis, Field-Riis, Fieldrap, Biørk-Veſla, Birkepors.
 
-Fialldrapa blød hafa enn betri krapt, enn birkis, at lita gult, og kunna ei sídr at brúkaz fyri thee, enn þaug stærri birki-lauf.
+Fialldrapa blød hafa enn betri krapt, enn birkis, at lita gult, og kunna ei ſídr at brúkaz fyri thee, enn þaug ſtærri birki-lauf.
 
-Tród á hús gefur fiall-drapi betra enn annad birki, því hann er af nátturú þurrari og vessa minni; hann er og so lag betri þar til: enn vel þarf at þurka hann til þess, eins og allt annad tród.
+Tród á hús gefur fiall-drapi betra enn annad birki, því hann er af nátturú þurrari og veſsa minni; hann er og ſo lag betri þar til: enn vel þarf at þurka hann til þeſs, eins og allt annad tród.
 
-Þat er skadi, at rífa mikinn fiall-drapa, því hann er besta hrís til þess at veria hollt, so þaug blási ei upp, og gefr hann ødrum fræum skiól, sem undir honum geta tímgaz; enn hanns løngu tágar veria hann lengi siálfann, se hann ei rifinn af mønnum.
+Þat er ſkadi, at rífa mikinn fiall-drapa, því hann er beſta hrís til þeſs at veria hollt, ſo þaug bláſi ei upp, og gefr hann ødrum fræum ſkiól, ſem undir honum geta tímgaz; enn hanns løngu tágar veria hann lengi ſiálfann, ſe hann ei rifinn af mønnum.
 
 ## PDF page 69 — printed page 54
 
 Karfir giøraz af fialldrapa tágum i Norvegi, og þar brúkaz þær tágar líka til lebanda.
 
-Fialldrapi er halldinn óhollt fódr øllu saud-fe, nema þat fái sæ-vatn eda saltpækil at drecka.
+Fialldrapi er halldinn óhollt fódr øllu ſaud-fe, nema þat fái ſæ-vatn eda ſaltpækil at drecka.
 
 ### XXXIV. Fianda-fæla.
 
-*Filago impia, Cotonea. Gnaphalium dioicum. Syngenesia, Polygamia superflua.*
+*Filago impia, Cotonea. Gnaphalium dioicum. Syngeneſia, Polygamia ſuperflua.*
 
-Nor. Blodsot-Gras, Muse-Gras.
+Nor. Blodſot-Gras, Muſe-Gras.
 
-Dan. Muse-Urt.
+Dan. Muſe-Urt.
 
-Þydsk. Ruhr-Kraut, Feld-Kätzlein, Engel-Blumen.
+Þydſk. Ruhr-Kraut, Feld-Kätzlein, Engel-Blumen.
 
-Þessi urt hefir af mørgum verid køllud Helleborus, og henni eignadar þær dygdir, sem Helleboro til heyra, enn nú eru menn búnir at sleppa þeirri villu.
+Þeſsi urt hefir af mørgum verid køllud Helleborus, og henni eignadar þær dygdir, ſem Helleboro til heyra, enn nú eru menn búnir at ſleppa þeirri villu.
 
-Urtin er bindandi og barkandi, læknar buk-hlaup eda líf-syki og blódlát qvenna,
+Urtin er bindandi og barkandi, læknar buk-hlaup eda líf-ſyki og blódlát qvenna,
 
 ## PDF page 70 — printed page 55
 
-utvortis vid løgd, þegar þat er um of: løgr þessarar urtar segia menn lækni brióstmein qvenna, og líka qverka-mein.
+utvortis vid løgd, þegar þat er um of: løgr þeſsarar urtar ſegia menn lækni brióſtmein qvenna, og líka qverka-mein.
 
-G. Voyts kallar þessa urt, Hypericum, Androsæmon, Fuga dæmonum, herba perforata, og segir at hún se besta grædi-jurt til sára. Nockrir sióda hana i terpentin-olíu, og brúka so fyri sára smyrsl.
+G. Voyts kallar þeſsa urt, Hypericum, Androſæmon, Fuga dæmonum, herba perforata, og ſegir at hún ſe beſta grædi-jurt til ſára. Nockrir ſióda hana i terpentin-olíu, og brúka ſo fyri ſára ſmyrſl.
 
-Innvortis til sín tekin, leidir hún og útrekr hland-stein, stadid blód qvenna, og líka kølldu.
+Innvortis til ſín tekin, leidir hún og útrekr hland-ſtein, ſtadid blód qvenna, og líka kølldu.
 
-Sídan fianda-fælan, eda grá-jurtin, verdr ecki borin med ser i strúti, (því kaupmenn hafa lagt af at færa híngat strút-hettur, enn vorir hattar geta ei hulid hana, so lítid á beri), þá eru ryndir menn farnir at kasta óvirding á hennar yfirnátturlega krapt, at reka frá mønnum drauga, og eyda glæringum: hún er og líka her um pláz allt of audfengin, til at verda fyrir átrúnadi, eda hann festi sig á henni.
+Sídan fianda-fælan, eda grá-jurtin, verdr ecki borin med ſer i ſtrúti, (því kaupmenn hafa lagt af at færa híngat ſtrút-hettur, enn vorir hattar geta ei hulid hana, ſo lítid á beri), þá eru ryndir menn farnir at kaſta óvirding á hennar yfirnátturlega krapt, at reka frá mønnum drauga, og eyda glæringum: hún er og líka her um pláz allt of audfengin, til at verda fyrir átrúnadi, eda hann feſti ſig á henni.
 
 ## PDF page 71 — printed page 56
 
-Løgr blómstranna er sagdr ein besta lækning vid ædi og þung-lyndi, þegar hann er inntekinn.
+Løgr blómſtranna er ſagdr ein beſta lækning vid ædi og þung-lyndi, þegar hann er inntekinn.
 
-Se á blómstrin sett brennivín, fær þat purpura lit, enn ullar verki gefr urtin gulann lit.
+Se á blómſtrin ſett brennivín, fær þat purpura lit, enn ullar verki gefr urtin gulann lit.
 
-Ef peningr missir jórturs, þá segia menn hann fái þat aptr, nær hann etr þessa jurt.
+Ef peningr miſsir jórturs, þá ſegia menn hann fái þat aptr, nær hann etr þeſsa jurt.
 
 Hún læknar kláda, útbrot og hríngorma.
 
 ### XXXV. Fífa.
 
-*Eriophorum polystachium, Linagrostis. Triandria monogynia.*
+*Eriophorum polyſtachium, Linagroſtis. Triandria monogynia.*
 
 Dan. Ager-Uld.
 
 Nor. Myr-Uld, Enge-Duun.
 
-Þydsk. Wiesen-Flachs, Narren-Flachs, Flachs-Gras.
+Þydſk. Wieſen-Flachs, Narren-Flachs, Flachs-Gras.
 
 Fífa brúkaz her til at leggia vid kyli, at draga vog úr þeim, og er þat allgott, þá
 
 ## PDF page 72 — printed page 57
 
-barid er ecki tætt úr fífunni; því barid er þat sem at ser dregr, vidlíka og baunir edr ertur, enn siálf fífan (Pappus) þerrar, og gørir mykina.
+barid er ecki tætt úr fífunni; því barid er þat ſem at ſer dregr, vidlíka og baunir edr ertur, enn ſiálf fífan (Pappus) þerrar, og gørir mykina.
 
 Fyri þvara i holgrøfin mein (turundas) er og fífa brúkud, og má þat vel nytia.
 
-I hægindi og sessur hafa fátækir menn vel tána fífu, og er hún þó at lítlu gagni þar til, því hún verdr næsta því at dupti, fyrr enn at ári lidnu, hellst hvar nockr slagi er.
+I hægindi og ſeſsur hafa fátækir menn vel tána fífu, og er hún þó at lítlu gagni þar til, því hún verdr næſta því at dupti, fyrr enn at ári lidnu, hellſt hvar nockr ſlagi er.
 
-Til qveikia i kerta liós og lampa, er fífan lángtum betri; til elld qveikiu má og fífu brúka, vidlíka sem sinu, og þó enn betr.
+Til qveikia i kerta liós og lampa, er fífan lángtum betri; til elld qveikiu má og fífu brúka, vidlíka ſem ſinu, og þó enn betr.
 
-Þetta gras er fódr bú-smala á medan þat kemr ecki i ló (pappum,) þar eptir er þat ónytt gras, og spillir ødru fódri, saman vid heyid; nema hitni i því, þá þarf þar eingva varúd vid, því lóin verdr at hegóma, edr ómerkianlegu dupti, vid hitan i heyinu: enn øll grasa og urta ló er óholl bú-smala.
+Þetta gras er fódr bú-smala á medan þat kemr ecki i ló (pappum,) þar eptir er þat ónytt gras, og ſpillir ødru fódri, ſaman vid heyid; nema hitni i því, þá þarf þar eingva varúd vid, því lóin verdr at hegóma, edr ómerkianlegu dupti, vid hitan i heyinu: enn øll graſa og urta ló er óholl bú-smala.
 
 ## PDF page 73 — printed page 58
 
-Norskar meyar spinna fífu saman vid sauda ull, og giøra þar af vettlinga handa unnustum sínum. Tonning.
+Norſkar meyar ſpinna fífu ſaman vid ſauda ull, og giøra þar af vettlinga handa unnuſtum ſínum. Tonning.
 
 ### XXXVI. Fífill.
 
-*Dens Leonis Taraxacum, Leontodon. Syngenesia Polygamia æqvalis.*
+*Dens Leonis Taraxacum, Leontodon. Syngeneſia Polygamia æqvalis.*
 
-Nor. Fivel, Kirkegaards-Blomster.
+Nor. Fivel, Kirkegaards-Blomſter.
 
-Dan. Munke-Hoved, Preste-Krone, Løve-Tand.
+Dan. Munke-Hoved, Preſte-Krone, Løve-Tand.
 
-Þydsk. Löven-Zahn, Dotter-Blumen, Münchs-Kopf.
+Þydſk. Löven-Zahn, Dotter-Blumen, Münchs-Kopf.
 
-Þegar þessi urt er búin at fella blómstr, fær hún vængia fræ edr ló, sem kallaz þá bifs-kolla, því hún bifaz i hvørium blæ: nockrir kalla hana fífu-kollu, og adrir hússfreyu hrellir, því menn segia at bú-peningr grædi sig ecki á sumri eptir þat, at fífillinn er kominn i bifkøllu; og enn kalla adrir bydukøllu, af skapnadi jurtarinnar ofan til, þegar
+Þegar þeſsi urt er búin at fella blómſtr, fær hún vængia fræ edr ló, ſem kallaz þá bifs-kolla, því hún bifaz i hvørium blæ: nockrir kalla hana fífu-kollu, og adrir húſsfreyu hrellir, því menn ſegia at bú-peningr grædi ſig ecki á ſumri eptir þat, at fífillinn er kominn i bifkøllu; og enn kalla adrir bydukøllu, af ſkapnadi jurtarinnar ofan til, þegar
 
 ## PDF page 74 — printed page 59
 
-hún kemr fyrst i fræ, sem þá er uppdregid, eins og byda.
+hún kemr fyrſt i fræ, ſem þá er uppdregid, eins og byda.
 
-Se klútr vættr i legi þessarar urtar, lagdr sídan yfir heima-komu, edr adra bólgu, linar of hita i henni.
+Se klútr vættr i legi þeſsarar urtar, lagdr ſídan yfir heima-komu, edr adra bólgu, linar of hita i henni.
 
-Þessi urt etin, giørir góda tempran blóds; opnar vel lifr og milte; líka er hún gód vid kølldu og gulu, samt øllum heitum og fúlum innvortis siúkdómum, setia menn líka vín á hana, og drecka þat sídan.
+Þeſsi urt etin, giørir góda tempran blóds; opnar vel lifr og milte; líka er hún gód vid kølldu og gulu, ſamt øllum heitum og fúlum innvortis ſiúkdómum, ſetia menn líka vín á hana, og drecka þat ſídan.
 
 Seydi af urtinni giørir andlit vel litkad, þótt madr hafi ádr verid blackleitr og døckleitr.
 
-Miólkur-saft þessarar urtar, eda løgr hennar losar vørtur af holldi manns; skírir líka augu, þegar sú saft er i þaug borin.
+Miólkur-ſaft þeſsarar urtar, eda løgr hennar loſar vørtur af holldi manns; ſkírir líka augu, þegar ſú ſaft er i þaug borin.
 
-Ungu blødin, sem kallaz hrafna-bløkur, ádr enn jurtin kemr i blómstr, eru hollt salat, og ei verra þar til, enn garda salat, eins tilbúid, og því hafa þydskir kallad þessi blød engia lattuku.
+Ungu blødin, ſem kallaz hrafna-bløkur, ádr enn jurtin kemr i blómſtr, eru hollt ſalat, og ei verra þar til, enn garda ſalat, eins tilbúid, og því hafa þydſkir kallad þeſsi blød engia lattuku.
 
 ## PDF page 75 — printed page 60
 
-Fífla rætur eru gódr og hollr matr sódnar i miólk, til þess hún fer at rodna, og er þá remman burtu úr þeim: enn til at spara miólkina, seyda menn ræturnar i vatni fyrst, þángat til þær missa remmuna, hella því sídan af, sióda þær so aptr lítid i miólk.
+Fífla rætur eru gódr og hollr matr ſódnar i miólk, til þeſs hún fer at rodna, og er þá remman burtu úr þeim: enn til at ſpara miólkina, ſeyda menn ræturnar i vatni fyrſt, þángat til þær miſsa remmuna, hella því ſídan af, ſióda þær ſo aptr lítid i miólk.
 
-Þurka má þessar rætur, melia þær, og giøra braud af þeim, med ødru miøli.
+Þurka má þeſsar rætur, melia þær, og giøra braud af þeim, med ødru miøli.
 
-Þat er alhægt at giøra ser reit i sád-gardi, af þessari urt, því hún lætr sig audvelldlega planta, hvar madr vill, og þá fær hún i ræktadri jørd stærri blød, og so líka lagar fyllri.
+Þat er alhægt at giøra ſer reit i ſád-gardi, af þeſsari urt, því hún lætr ſig audvelldlega planta, hvar madr vill, og þá fær hún i ræktadri jørd ſtærri blød, og ſo líka lagar fyllri.
 
-Blødin, sem salat brúkud, sefa blódshita brád-lyndra manna, og eru gód vid svefnleysi, á qvølldi etin, mykia vall-gang. Þaug eru einkar gód úngum mønnum, sem i einlífi lifa, þau dempa losta, og endur næra þó; gefa góda melting matar, bædi hrá og sódin. Matbúin sem kál, eru þaug miúkasti matr fyri þá menn sem eru sóttlega, edr hafa soltid úr hófi, so at þeir þola ei annann almennann mat.
+Blødin, ſem ſalat brúkud, ſefa blódshita brád-lyndra manna, og eru gód vid ſvefnleyſi, á qvølldi etin, mykia vall-gang. Þaug eru einkar gód úngum mønnum, ſem i einlífi lifa, þau dempa loſta, og endur næra þó; gefa góda melting matar, bædi hrá og ſódin. Matbúin ſem kál, eru þaug miúkaſti matr fyri þá menn ſem eru ſóttlega, edr hafa ſoltid úr hófi, ſo at þeir þola ei annann almennann mat.
 
 ## PDF page 76 — printed page 61
 
-Meria má þessa urt, og leggia vid høfud-verk, líka vid bruna, og bætir hún hvort-tveggia; því hún kælir og temprar ofhita, bædi útvortis og innvortis.
+Meria má þeſsa urt, og leggia vid høfud-verk, líka vid bruna, og bætir hún hvort-tveggia; því hún kælir og temprar ofhita, bædi útvortis og innvortis.
 
-Af fegurd þessarar jurtar er komid máltækid, sem menn brúka, þegar hagr manns gengr saman, og er ei lengr i blóma: hann má muna fífil sín fegri.
+Af fegurd þeſsarar jurtar er komid máltækid, ſem menn brúka, þegar hagr manns gengr ſaman, og er ei lengr i blóma: hann má muna fífil ſín fegri.
 
 ### XXXVII. Fim-fingra-jurt.
 
-*Comarum palustre, Pentaphyllum sive Qvinqvefolium palustre. Icosandria Polygynia.*
+*Comarum paluſtre, Pentaphyllum ſive Qvinqvefolium paluſtre. Icoſandria Polygynia.*
 
 Nor. Krage-Foot, Krage-foots-gras.
 
 Dan. Fem-Fingers-Urt.
 
-Þydsk. Gänse-Kraut.
+Þydſk. Gänſe-Kraut.
 
-Seydi af urtinni er gott gulu-siúkum mønnum: þær sømu rætur, gefa raudleitann lit, sem þó er ei fagr.
+Seydi af urtinni er gott gulu-ſiúkum mønnum: þær ſømu rætur, gefa raudleitann lit, ſem þó er ei fagr.
 
 ## PDF page 77 — printed page 62
 
-Rótin, i ediki marin og vid-løgd, læknar ristil, hríng-orma og útslátt, sem etr um sig.
+Rótin, i ediki marin og vid-løgd, læknar riſtil, hríng-orma og útſlátt, ſem etr um ſig.
 
-Menn segia þat lækni ridu, at þvo opt hendur i legi urtar innar, og láta þær þorna aptr, af siálfum ser.
+Menn ſegia þat lækni ridu, at þvo opt hendur i legi urtar innar, og láta þær þorna aptr, af ſiálfum ſer.
 
 ### XXXVIII. Finnungr, Myra-Finnungr.
 
-*Juncus sqvarrosus. Trianandria. Trigynia.*
+*Juncus ſqvarroſus. Trianandria. Trigynia.*
 
-Nor. Børst-frytle.
+Nor. Børſt-frytle.
 
-Svíar kalla Børst-togh.
+Svíar kalla Børſt-togh.
 
-Þessi finnungr er hid lakasta hey, bædi óhollt, og kiarna lítid, so naumlega lifir gelld fe á því um stund.
+Þeſsi finnungr er hid lakaſta hey, bædi óhollt, og kiarna lítid, ſo naumlega lifir gelld fe á því um ſtund.
 
-Hvar sem þessi finnungr vex, er jørdin undir súr, seig og barkandi, optast leirblandin, óhæf til ræktar, nema hún se fyrst med grøftum vel þerrud. Því þessi finnungr
+Hvar ſem þeſsi finnungr vex, er jørdin undir ſúr, ſeig og barkandi, optaſt leirblandin, óhæf til ræktar, nema hún ſe fyrſt med grøftum vel þerrud. Því þeſsi finnungr
 
 ## PDF page 78 — printed page 63
 
-hittiz traudlega, nema i fúlum myrum, sem lítla edr einga afrás hafa.
+hittiz traudlega, nema i fúlum myrum, ſem lítla edr einga afrás hafa.
 
 ### XXXIX. Finnungr, Tødu-finnungr, Sinu-finnungr.
 
-*Nardus stricta. Triandria. Digynia.*
+*Nardus ſtricta. Triandria. Digynia.*
 
-Norm. Finne-Skiæg, Borst, Busting.
+Norm. Finne-Skiæg, Borſt, Buſting.
 
 Dan. Sene-Græs, Sive-Græs. Staal-Græs.
 
-Þetta gras gefr lett hey, og traudlega etr þat annar peningr, enn sá sem er vanr vid þat: þat sker af ser, og blódgar þegar þat kemr á vidqvæmt hørund. Fyri saud-fe er þat skaarst, brúkanlegt fyrir hesta, enn verst fyri naut.
+Þetta gras gefr lett hey, og traudlega etr þat annar peningr, enn ſá ſem er vanr vid þat: þat ſker af ſer, og blódgar þegar þat kemr á vidqvæmt hørund. Fyri ſaud-fe er þat ſkaarſt, brúkanlegt fyrir heſta, enn verſt fyri naut.
 
-Þat er kostr þess, at þat þarf lítinn þurk, og skemmiz traudlega i hey-gørdum.
+Þat er koſtr þeſs, at þat þarf lítinn þurk, og ſkemmiz traudlega i hey-gørdum.
 
 ## PDF page 79 — printed page 64
 
 ### XL. Fióla.
 
-*Viola biflora, sylvestris, flore luteo. Syngenesia monogamia.*
+*Viola biflora, ſylveſtris, flore luteo. Syngeneſia monogamia.*
 
 Norm. Vilde gule Fioler, Field-Fioler.
 
-Þessi fióla mykir og linar verki. Seydi af henni til sín tekid, er gott vid brióst-veiki. Blødin er gott at leggia utan á þrútin augu.
+Þeſsi fióla mykir og linar verki. Seydi af henni til ſín tekid, er gott vid brióſt-veiki. Blødin er gott at leggia utan á þrútin augu.
 
-Fióla þurkud og malin i dupt, brytr stein i manni, inntekin; er líka gód vid kølldu.
+Fióla þurkud og malin i dupt, brytr ſtein i manni, inntekin; er líka gód vid kølldu.
 
-Blómstr urtarinnar, i víni inntekin, mykia og greida vall-gang; bæta hósta, høfud-verk, og líka svefnleysi.
+Blómſtr urtarinnar, i víni inntekin, mykia og greida vall-gang; bæta hóſta, høfud-verk, og líka ſvefnleyſi.
 
 ## PDF page 80 — printed page 65
 
-### XLI. Fiógra-laufa smári.
+### XLI. Fiógra-laufa ſmári.
 
-*Paris qvadrifolia. Herba Paris. Uva inversa. Aconitum salutiferum. Octandria Trigynia.*
+*Paris qvadrifolia. Herba Paris. Uva inverſa. Aconitum ſalutiferum. Octandria Trigynia.*
 
 Dan. Ærtbær, Ulvs-Bær, Fireblad, Ugle-Blad.
 
-Nor. Luse-Bær, Ræve-Bær, Svine-Bær, Fiirblad.
+Nor. Luſe-Bær, Ræve-Bær, Svine-Bær, Fiirblad.
 
-Þydsk. Einbeer, Wolfs-Beer.
+Þydſk. Einbeer, Wolfs-Beer.
 
-Løgr eda saft, kreistr úr berium þessarar urtar, hallda menn yfrid gott fyrir augun. Sieu berin sundr marin og løgd vid gømul sár, eru þaug gód til at hreinsa og græda, þaug lækna og so nagl-ætu og aum-neglur.
+Løgr eda ſaft, kreiſtr úr berium þeſsarar urtar, hallda menn yfrid gott fyrir augun. Sieu berin ſundr marin og løgd vid gømul ſár, eru þaug gód til at hreinſa og græda, þaug lækna og ſo nagl-ætu og aum-neglur.
 
-Beríunum hrósa menn i móti drep-sótt, eitri og sídu-stíngi; enn rótinn skal vera gód, nær hún er mulin, vid innantøkum.
+Beríunum hróſa menn i móti drep-ſótt, eitri og ſídu-ſtíngi; enn rótinn ſkal vera gód, nær hún er mulin, vid innantøkum.
 
-Urtin er svæfandi, og er því varlega brúkandi; þat er søgn manna, at hæns drepiz af henni.
+Urtin er ſvæfandi, og er því varlega brúkandi; þat er ſøgn manna, at hæns drepiz af henni.
 
 ## PDF page 81 — printed page 66
 
-Joh. Linder kennir at lita háraudt, med þessari jurt, menn væta ull i alúns-vatni, og þurka hana aptr: þá taka menn urtina, ádr enn hún kemr i blómstr, seyda hana vel i vatni, og þegar kólnar, kreista hana vel i sundr med høndum ser: þá er ullin løgd þar i, og sódid at nyu; þar eptir er af elldi tekid, enn ullin liggr kyrr nidri i til þess kallt er, seinast er hún þurkud.
+Joh. Linder kennir at lita háraudt, med þeſsari jurt, menn væta ull i alúns-vatni, og þurka hana aptr: þá taka menn urtina, ádr enn hún kemr i blómſtr, ſeyda hana vel i vatni, og þegar kólnar, kreiſta hana vel i ſundr med høndum ſer: þá er ullin løgd þar i, og ſódid at nyu; þar eptir er af elldi tekid, enn ullin liggr kyrr nidri i til þeſs kallt er, ſeinaſt er hún þurkud.
 
-Urtin vex i búda-hrauni vid Jøkul. Vid. Reisub. Islands.
+Urtin vex i búda-hrauni vid Jøkul. Vid. Reiſub. Iſlands.
 
 ### XLII. Fiøru-grøs.
 
-*Fucus fastigiatus Lichenoides, coralloides. Cryptogamia.*
+*Fucus faſtigiatus Lichenoides, coralloides. Cryptogamia.*
 
 Dan. Liden horned Strand-Klever.
 
 Sv. Krækel.
 
-Þessi fiøru grøs eru afvøtnud, sídan søxud vel og sódin i miólk, verdr þar af ætr grautr, sem giørir laust líf, þeim sem eta mikid af honum.
+Þeſsi fiøru grøs eru afvøtnud, ſídan ſøxud vel og ſódin i miólk, verdr þar af ætr grautr, ſem giørir lauſt líf, þeim ſem eta mikid af honum.
 
 ## PDF page 82 — printed page 67
 
-Vid uppþembíngi og hráa i maga manns, er sá grautr gódr; því hann er siálfr aud-melltr, og styrkir mellting hardrar fædu; þeim er hann hollr, sem holds-veiki byr i, því þeir hafa flestir illa mellting, og tregann vall-gáng.
+Vid uppþembíngi og hráa i maga manns, er ſá grautr gódr; því hann er ſiálfr aud-melltr, og ſtyrkir mellting hardrar fædu; þeim er hann hollr, ſem holds-veiki byr i, því þeir hafa fleſtir illa mellting, og tregann vall-gáng.
 
-Þurka má þessi fiøru-grøs, bleyta þaug sídan aptr, saxa þá og matbúa med miøli.
+Þurka má þeſsi fiøru-grøs, bleyta þaug ſídan aptr, ſaxa þá og matbúa med miøli.
 
-Fiøru-þáng, siá Bólu-þáng.
+Fiøru-þáng, ſiá Bólu-þáng.
 
 ### XLIII. Freyu-hár.
 
@@ -990,37 +990,37 @@ Fiøru-þáng, siá Bólu-þáng.
 
 Dan. Frue-Haar, Guld-Haar, Jomfrue-Haar.
 
-Nor. Biøn-Mose.
+Nor. Biøn-Moſe.
 
-Þydsk. Güldener Wiederthon.
+Þydſk. Güldener Wiederthon.
 
-Þat er sagt um þessa alkendu urt, at hún styrki hár-vøxt, og eydi hár-madki.
+Þat er ſagt um þeſsa alkendu urt, at hún ſtyrki hár-vøxt, og eydi hár-madki.
 
 ## PDF page 83 — printed page 68
 
-Hún er søgd gód inntekin fyri brióstveika menn; líka segia menn, at hún hreinsi lifur og lúngu, lækni gulu; skal þá hennar seydi drecka nockra daga samfleytt: betra er hún se sódin til þessa i midi eda víni.
+Hún er ſøgd gód inntekin fyri brióſtveika menn; líka ſegia menn, at hún hreinſi lifur og lúngu, lækni gulu; ſkal þá hennar ſeydi drecka nockra daga ſamfleytt: betra er hún ſe ſódin til þeſsa i midi eda víni.
 
-Hún vex her allvida i hús-veggium, helst þeim gømlu, og prydir þá med sinni fegurd.
+Hún vex her allvida i hús-veggium, helſt þeim gømlu, og prydir þá med ſinni fegurd.
 
-Bædi Zinche og Hübner skrifa um þá hiátrú þydskra, at þeir meini hún verie menn galldra syki, og lækni hana; at konur leggi þetta gras i vøggur, i sømu heimskulegri meiningu. Zinche segir þessari urt skuli safna, þegar menn þurfa þess, fyrir sólar uppkomu, er bædi sól og túngl, eru i Tvíbura merki.
+Bædi Zinche og Hübner ſkrifa um þá hiátrú þydſkra, at þeir meini hún verie menn galldra ſyki, og lækni hana; at konur leggi þetta gras i vøggur, i ſømu heimſkulegri meiningu. Zinche ſegir þeſsari urt ſkuli ſafna, þegar menn þurfa þeſs, fyrir ſólar uppkomu, er bædi ſól og túngl, eru i Tvíbura merki.
 
 ## PDF page 84 — printed page 69
 
 ### XLIV. Flóar-urt.
 
-*Polygonum Persicaria. Hexandria digynia.*
+*Polygonum Perſicaria. Hexandria digynia.*
 
 Nor. Loppe-Gras.
 
-Þydsk. Dür-Wurz. Floh-Kraut, Müchen-Kraut.
+Þydſk. Dür-Wurz. Floh-Kraut, Müchen-Kraut.
 
 Dan. Loppe-Urt, Pile-Urt.
 
-Þetta gras vex i aust-fiørdum. v. Reisubók Isl. pag. 814., urtinni er sá kraptr eignadr, at høgg-ormar fordiz hana, og sá sem eti nockur blød þar af fastandi at morgni, se frí fyri þeim þann dag, er hún hellst á Alpes-fiøllum, og þadan er hún ødrum selld, til fiarlægari stada.
+Þetta gras vex i auſt-fiørdum. v. Reiſubók Iſl. pag. 814., urtinni er ſá kraptr eignadr, at høgg-ormar fordiz hana, og ſá ſem eti nockur blød þar af faſtandi at morgni, ſe frí fyri þeim þann dag, er hún hellſt á Alpes-fiøllum, og þadan er hún ødrum ſelld, til fiarlægari ſtada.
 
-Reykr af urtinni rekr burt flær og eitur qvikindi, líka má strá henni á gólf, til sømu verkanar.
+Reykr af urtinni rekr burt flær og eitur qvikindi, líka má ſtrá henni á gólf, til ſømu verkanar.
 
-Blødin hreinsa og lækna sár, lina høfud-verk, og se þaug løgd yfir korn-
+Blødin hreinſa og lækna ſár, lina høfud-verk, og ſe þaug løgd yfir korn-
 
 ## PDF page 85 — printed page 70
 
@@ -1030,31 +1030,31 @@ Urtin gefr ullar verki gulann lit.
 
 Fugla-ertur v. Ertur.
 
-Fugla-túnga v. Selgresi.
+Fugla-túnga v. Selgreſi.
 
 Fylu-rót v. Laukr.
 
-### XLV. Físi-sveppr.
+### XLV. Fíſi-ſveppr.
 
-*Lycoperdon, Crepitus lupi, Bovista Cryptogamia.*
+*Lycoperdon, Crepitus lupi, Boviſta Cryptogamia.*
 
 Nor. Fiis Sop. Dan. Ulfe-Fiis.
 
-Þydsk. Bovist.
+Þydſk. Boviſt.
 
-Þegar þessi sveppr er ordinn þurr, kallaz hann kerlingar-elldr, og græde-sveppr: þetta sídasta nafn hefr han fengid, af þvi hann grædir vel opin sár, sem ei eru
+Þegar þeſsi ſveppr er ordinn þurr, kallaz hann kerlingar-elldr, og græde-ſveppr: þetta ſídaſta nafn hefr han fengid, af þvi hann grædir vel opin ſár, ſem ei eru
 
 ## PDF page 86 — printed page 71
 
-diúp, og stillir blód-rás ur þeim, enn hvort-tveggia verkar helst rykid sem i hønum er; þat er fræ hans: þat rik er líka gott vid ill fóta-sár. Finnar gefa þetta ryk, kálfum vid líf-syki, og blanda þvi i miólk þar til.
+diúp, og ſtillir blód-rás ur þeim, enn hvort-tveggia verkar helſt rykid ſem i hønum er; þat er fræ hans: þat rik er líka gott vid ill fóta-ſár. Finnar gefa þetta ryk, kálfum vid líf-ſyki, og blanda þvi i miólk þar til.
 
-Ol. Borrichius rádleggr, at skera þennan svepp i tvent, og leggia hann yfir æd, sem skørin er i sundr, til at stilla blódrásina.
+Ol. Borrichius rádleggr, at ſkera þennan ſvepp i tvent, og leggia hann yfir æd, ſem ſkørin er i ſundr, til at ſtilla blódráſina.
 
-Þat er almenn søgn, at ryk úr þessum sveppi þurrum, blindi mann, ef þat kemr i augu hanns.
+Þat er almenn ſøgn, at ryk úr þeſsum ſveppi þurrum, blindi mann, ef þat kemr i augu hanns.
 
-At hann se eitr, ef han kemr i maga manns, kann eg ecki fyri víst segia; enn rádleggia man at fordaz hanns nautn, á medan reynslan hefr ei helgad hann til manna elldis.
+At hann ſe eitr, ef han kemr i maga manns, kann eg ecki fyri víſt ſegia; enn rádleggia man at fordaz hanns nautn, á medan reynſlan hefr ei helgad hann til manna elldis.
 
-Gambr-mosi siá Mosi.
+Gambr-moſi ſiá Moſi.
 
 ## PDF page 87 — printed page 72
 
@@ -1066,81 +1066,81 @@ Nor. Gieet-Qvann, Geede-Joll.
 
 Dan. Vand-Angelik.
 
-Þydsk. Wild-Angelik.
+Þydſk. Wild-Angelik.
 
-Þessi urt er halldin gód lækning i fóta-veiki, bædi urtin siálf, og rótin steytt eda marin og vid løgd; líka seydi af blómstrum hennar, sem thee druckid. Hun er annars sømu verkanar og almenn hvønn, enn þó krafta minne nockud.
+Þeſsi urt er halldin gód lækning i fóta-veiki, bædi urtin ſiálf, og rótin ſteytt eda marin og vid løgd; líka ſeydi af blómſtrum hennar, ſem thee druckid. Hun er annars ſømu verkanar og almenn hvønn, enn þó krafta minne nockud.
 
-Blød hennar smá, á vori, mega brúkaz sem kál, og er sagt at Svíar giøri þat; þykir þeim þat bædi hollt og so líka smeckgott.
+Blød hennar ſmá, á vori, mega brúkaz ſem kál, og er ſagt at Svíar giøri þat; þykir þeim þat bædi hollt og ſo líka ſmeckgott.
 
-Seydi af þessari urt er hallid gód lækning vid skæli og bólgu i hest-kiapti.
+Seydi af þeſsari urt er hallid gód lækning vid ſkæli og bólgu i heſt-kiapti.
 
 ## PDF page 88 — printed page 73
 
-### XLVII. Geita-skóf.
+### XLVII. Geita-ſkóf.
 
-*Lichen foliaceus imbricatus niger, gelatinosus subtus lacunosus. Cryptogamia.*
+*Lichen foliaceus imbricatus niger, gelatinoſus ſubtus lacunoſus. Cryptogamia.*
 
-Nor. Larv-Mossa.
+Nor. Larv-Moſſa.
 
-Þessi stein-mosi er á millium allra þeirra urta sem kallaz Lichenes, hin lím- og næringar-mesta; enn med þvi ecki er nema i fám stødum nockud tøluverdt af þessum mosa, þá læt eg nægia at vísa til lachanologiu Vice-løgmanns Eggerts Olafssonar. §. 131.
+Þeſsi ſtein-moſi er á millium allra þeirra urta ſem kallaz Lichenes, hin lím- og næringar-meſta; enn med þvi ecki er nema i fám ſtødum nockud tøluverdt af þeſsum moſa, þá læt eg nægia at víſa til lachanologiu Vice-løgmanns Eggerts Olafsſonar. §. 131.
 
-Bókbíndara-lím má af geita-skófinni fá, og þat líka betra enn flest lím, sem her fæst af lands eda sióar kyndum dyraríkisins.
+Bókbíndara-lím má af geita-ſkófinni fá, og þat líka betra enn fleſt lím, ſem her fæſt af lands eda ſióar kyndum dyraríkiſins.
 
-Fátt helld eg fliótar grædi litla skinn sprettu, enn kotun edr ullar-lagdr, vættr, í geita-skófar hlaupi, og vel umbundid.
+Fátt helld eg fliótar grædi litla ſkinn ſprettu, enn kotun edr ullar-lagdr, vættr, í geita-ſkófar hlaupi, og vel umbundid.
 
-Þessi mosi syniz sem hann væri brunninn, þunnr sem pappír, molnar i dupt, ef menn koma vid hann þurrann, verdr þvi
+Þeſsi moſi ſyniz ſem hann væri brunninn, þunnr ſem pappír, molnar i dupt, ef menn koma vid hann þurrann, verdr þvi
 
 ## PDF page 89 — printed page 74
 
-at taka hann i regni, þar eptir þvo menn hann, og láta hann þorna; þar eptir setia Normenn á hann feitu, og med þvi móti fá þeir úr geita-skófinni fagur-raudann fastann lit.
+at taka hann i regni, þar eptir þvo menn hann, og láta hann þorna; þar eptir ſetia Normenn á hann feitu, og med þvi móti fá þeir úr geita-ſkófinni fagur-raudann faſtann lit.
 
-Geita-skófar grautr af miólk kallaz gód lækning brióst-veikum mønnum. Secret. Olavius.
+Geita-ſkófar grautr af miólk kallaz gód lækning brióſt-veikum mønnum. Secret. Olavius.
 
 ### XLVIII. Gelldinga-hnappr.
 
 *Statice armeria. Cariophyllus marinus. Pentandria, Pentagynia.*
 
-Nor. Gaase-Blomster.
+Nor. Gaaſe-Blomſter.
 
 Dan. Liden Bierg-Nellike, med rund Knop.
 
-Þessi urt er alkend, føgur og nægur. Austur um land brúka fátækir menn, sem ecki eiga annars betra úrkosti, blómstr-knappa þessarar urtar, i sængu-ver, verdr þar af
+Þeſsi urt er alkend, føgur og nægur. Auſtur um land brúka fátækir menn, ſem ecki eiga annars betra úrkoſti, blómſtr-knappa þeſsarar urtar, i ſængu-ver, verdr þar af
 
 ## PDF page 90 — printed page 75
 
-þægilegt hægindi um stund, enn ecki var annlegt
+þægilegt hægindi um ſtund, enn ecki var annlegt
 
-Urtin er sád-garda, og urta-potta prydi, nær hún er pløntud eda sett þar i.
+Urtin er ſád-garda, og urta-potta prydi, nær hún er pløntud eda ſett þar i.
 
-Nockrir nefna rót þessarar urtar hardasægur, og kalla þær ætar; þær verda sodnar til þess þær mykiaz, og gefa þá góda næring, hraustum manni og heilbrigdum.
+Nockrir nefna rót þeſsarar urtar hardaſægur, og kalla þær ætar; þær verda ſodnar til þeſs þær mykiaz, og gefa þá góda næring, hrauſtum manni og heilbrigdum.
 
-### XLIX. Gleymdu mer ecki, edr Arbi med bláu blómstri.
+### XLIX. Gleymdu mer ecki, edr Arbi med bláu blómſtri.
 
-*Echium vulgare, Myosotis Scorpioides. Pentandria monogynia.*
+*Echium vulgare, Myoſotis Scorpioides. Pentandria monogynia.*
 
 Nor. Varg-Flab, Ulve-Gab.
 
 Dan. Vild Oxe-Tunge, Slange-Hoved.
 
-Þydsk. Wilde Ochsen-Zunge.
+Þydſk. Wilde Ochſen-Zunge.
 
-Norskir bændur meria urtina, og leggia yfir sár og skeidr til at græda þaug. Se hún løgd yfir bólgu, mykir hún; og þegar hún er tekin inn, temprar hún blód-skerpu, og
+Norſkir bændur meria urtina, og leggia yfir ſár og ſkeidr til at græda þaug. Se hún løgd yfir bólgu, mykir hún; og þegar hún er tekin inn, temprar hún blód-ſkerpu, og
 
 ## PDF page 91 — printed page 76
 
-styrkir hiartad, hreinsar blód og bætir, læknar lítileik, svima og hiart-slátt.
+ſtyrkir hiartad, hreinſar blód og bætir, læknar lítileik, ſvima og hiart-ſlátt.
 
 ### L. Gói-bítill.
 
-*Equisetum vernum hyemale, caule nudo lævi. Cryptogamia.*
+*Equiſetum vernum hyemale, caule nudo lævi. Cryptogamia.*
 
-Dan. Hesterumpe, Skau-græs.
+Dan. Heſterumpe, Skau-græs.
 
-Þydsk. Schaft-Hew. Schachter-Halm.
+Þydſk. Schaft-Hew. Schachter-Halm.
 
-Þessi urt hefir fengid nafn af þvi, at hún er þat eina sem ætt má finna ofan iardar, af vaxtar ríkinu, i Martio, her innanlands; enn þar i fám, stødum er so mikid af þessum gói-bítli, at mat-furda se i, þá er ecki mikills þar um at geta.
+Þeſsi urt hefir fengid nafn af þvi, at hún er þat eina ſem ætt má finna ofan iardar, af vaxtar ríkinu, i Martio, her innanlands; enn þar i fám, ſtødum er ſo mikid af þeſsum gói-bítli, at mat-furda ſe i, þá er ecki mikills þar um at geta.
 
-Urtin visnar aptr nálægt far-døgum, hún er nockud vid barkandi, og þó gód at eta i vel tilbúnum grauti, líka hrá, sem salat.
+Urtin viſnar aptr nálægt far-døgum, hún er nockud vid barkandi, og þó gód at eta i vel tilbúnum grauti, líka hrá, ſem ſalat.
 
 ## PDF page 92 — printed page 77
 
@@ -1150,13 +1150,13 @@ Urtin visnar aptr nálægt far-døgum, hún er nockud vid barkandi, og þó gód
 
 Nor. Frou-Sopp.
 
-Þydsk. Kröten-Schwam, Padden-Stuhl, Mist-Schwamm.
+Þydſk. Kröten-Schwam, Padden-Stuhl, Miſt-Schwamm.
 
-Þessi sveppr hefir illann róm, at hann se banvæn átu; og þat er ei ótrúlegt at hann se miøg óhollr.
+Þeſsi ſveppr hefir illann róm, at hann ſe banvæn átu; og þat er ei ótrúlegt at hann ſe miøg óhollr.
 
-Menn segia: at iárn verdi hardara, ef gorkulur liggia i herdslu stockinum.
+Menn ſegia: at iárn verdi hardara, ef gorkulur liggia i herdſlu ſtockinum.
 
-Þessar gorkulur má brúka, til at sióda kopar og messíng nidri í, at ná af þvi grænku.
+Þeſsar gorkulur má brúka, til at ſióda kopar og meſsíng nidri í, at ná af þvi grænku.
 
 Grad-rót v. Brønu-grøs.
 
@@ -1172,11 +1172,11 @@ Gras-laukr v. Laukr.
 
 Nor. Field-Mo.
 
-Þessi smá-vidir er eitt hid besta fiár-fódr, enn ecki sæka hestar her so mikid eptir hønum, sem Biskup Gunnerus skrifar um norska hesta.
+Þeſsi ſmá-vidir er eitt hid beſta fiár-fódr, enn ecki ſæka heſtar her ſo mikid eptir hønum, ſem Biſkup Gunnerus ſkrifar um norſka heſta.
 
-Her hefi eg reiknad mer 16 klyfiar, af þessum vidi á móti kyr-fódri, fyrir alslags naut-pening; og hefir mer reynst, at eg hafdi ei reiknad yfir, þvi ein hest-byrdi af þessum vidi, er betri enn hey-kapall.
+Her hefi eg reiknad mer 16 klyfiar, af þeſsum vidi á móti kyr-fódri, fyrir alſlags naut-pening; og hefir mer reynſt, at eg hafdi ei reiknad yfir, þvi ein heſt-byrdi af þeſsum vidi, er betri enn hey-kapall.
 
-Þennan vidi má hvort er vill, slá eda rífa, þó er fliótara at rífa hann, þar sem mikid er af hønum; hann er mikid fallegur, med sínu liós-bláa blómstri.
+Þennan vidi má hvort er vill, ſlá eda rífa, þó er fliótara at rífa hann, þar ſem mikid er af hønum; hann er mikid fallegur, med ſínu liós-bláa blómſtri.
 
 ## PDF page 94 — printed page 79
 
@@ -1186,15 +1186,15 @@ Her hefi eg reiknad mer 16 klyfiar, af þessum vidi á móti kyr-fódri, fyrir a
 
 Nor. Graa-Vie, Sellie-Vie.
 
-Kotún þessa vidis med fræinu, er gott at leggia vid vog-mein, sem fífu, enn þegar barid er úr þvi, er þat lángtum betra at fylla med sessur og hægindi, enn fífan. Þat má og brúka til at stoppa med á milli fódra, og til enn fleira, sem bómull.
+Kotún þeſsa vidis med fræinu, er gott at leggia vid vog-mein, ſem fífu, enn þegar barid er úr þvi, er þat lángtum betra at fylla med ſeſsur og hægindi, enn fífan. Þat má og brúka til at ſtoppa med á milli fódra, og til enn fleira, ſem bómull.
 
-Vidi þennann brúka nockrir til tróds, og þarf þá vel at þurka hann, er hann skástr af øllum vidi þar til, enn þó er eingeinn vidir rett gódr til tróds.
+Vidi þennann brúka nockrir til tróds, og þarf þá vel at þurka hann, er hann ſkáſtr af øllum vidi þar til, enn þó er eingeinn vidir rett gódr til tróds.
 
-Þessi vídir brúkaz her i hardindum fyrir nauta fódr, og hefir þat luckaz; enn þó er allr annar vidir þar til betri.
+Þeſsi vídir brúkaz her i hardindum fyrir nauta fódr, og hefir þat luckaz; enn þó er allr annar vidir þar til betri.
 
 ## PDF page 95 — printed page 80
 
-### LIV. Grædi-súra.
+### LIV. Grædi-ſúra.
 
 *Plantago maior latifolia. Tetandria monogynia.*
 
@@ -1202,19 +1202,19 @@ Nor. Groe-Blad.
 
 Dan. Veibred, med brede Blade.
 
-Þydsk. Breiter Wegerich, Wegebreit.
+Þydſk. Breiter Wegerich, Wegebreit.
 
-Þessi urt grædir vel sár; hennar løgr inntekinn, grædir, þerrar og hressir, gódr vid qvefi, blód-sótt og búk-hlaupi, drepr líka orma i manni.
+Þeſsi urt grædir vel ſár; hennar løgr inntekinn, grædir, þerrar og hreſsir, gódr vid qvefi, blód-ſótt og búk-hlaupi, drepr líka orma i manni.
 
-Rótin, i hvítu víni sódin, segia menn lækni alla bresti hland-blødrunnar, se hún þá etin.
+Rótin, i hvítu víni ſódin, ſegia menn lækni alla breſti hland-blødrunnar, ſe hún þá etin.
 
-Blødrur, sem spáns-flugur giøra, þegar þær opnaz, er gott at leggia grædi-súru yfir, þá fer sárid strax at gróa; so læknar hún líka og grædir øll ønnur sár og ákomur.
+Blødrur, ſem ſpáns-flugur giøra, þegar þær opnaz, er gott at leggia grædi-ſúru yfir, þá fer ſárid ſtrax at gróa; ſo læknar hún líka og grædir øll ønnur ſár og ákomur.
 
-Rótin er barkandi, og þurkandi, gód vid líf-syki, bædi manna og fenadar; og
+Rótin er barkandi, og þurkandi, gód vid líf-ſyki, bædi manna og fenadar; og
 
 ## PDF page 96 — printed page 81
 
-vid kolldu-syki, i dupti eda pulveri inntekin, er hún sumum mønnum holl.
+vid kolldu-ſyki, i dupti eda pulveri inntekin, er hún ſumum mønnum holl.
 
 Gullin-toppa v. Geldinga-hnappr.
 
@@ -1222,73 +1222,73 @@ Gvondar-ber v. Gói-bítill.
 
 Gvøndar-grøs v. Fiøru-grøs.
 
-Haddr-sifiar v. Freyu-hár.
+Haddr-ſifiar v. Freyu-hár.
 
 ### LV. Hafrar.
 
 *Avena. Triandria digynia*
 
-Dan. Havre. Þydsk. Haber.
+Dan. Havre. Þydſk. Haber.
 
-Hafra-velling er halldin hollt og gott fædi þeim mønnum sem veikann maga hafa, og þeim sem hætt er vid líf-syki.
+Hafra-velling er halldin hollt og gott fædi þeim mønnum ſem veikann maga hafa, og þeim ſem hætt er vid líf-ſyki.
 
-Hafra-miøls deig er gott at leggia yfir lída-mót, sem bólgin eru, og verkia.
+Hafra-miøls deig er gott at leggia yfir lída-mót, ſem bólgin eru, og verkia.
 
-Læknar nockrir segia þat einninn, at ef menn taka hafra, steikia þá i pønnu, og
+Læknar nockrir ſegia þat einninn, at ef menn taka hafra, ſteikia þá i pønnu, og
 
 ## PDF page 97 — printed page 82
 
 og leggi þá á qvidinn á manni, þá lækni þeir innantekiur og idra-verk.
 
-Hana-kambr v. Loka-siódr.
+Hana-kambr v. Loka-ſiódr.
 
-Hauga-sveppr v. Gor-kúla.
+Hauga-ſveppr v. Gor-kúla.
 
 ### LVI. Hellu-hnodri.
 
-*Sedum acre, minus vermiculare. Illecebra minor, sempervivum. Decandria, pentagynia.*
+*Sedum acre, minus vermiculare. Illecebra minor, ſempervivum. Decandria, pentagynia.*
 
 Nor. Skiørbiugs-Knapper, Bierg-Knopper.
 
 Dan. Helle-Knop, Bladeløs, liden Steen-Urt.
 
-Þydsk. Maver-Pfeffer, Kazen-Träublein.
+Þydſk. Maver-Pfeffer, Kazen-Träublein.
 
-Miólk, sem hellu hnodri var sodinn i, er gód vid skir-biúgi og munn-fylu; urtin purgerar vel, og læknar líf-syki; saftin þar af giørir hæga uppsølu, hreinsar nyru; vid hósta, qvefi og brióst-veiki er urtin alþekt lækning.
+Miólk, ſem hellu hnodri var ſodinn i, er gód vid ſkir-biúgi og munn-fylu; urtin purgerar vel, og læknar líf-ſyki; ſaftin þar af giørir hæga uppſølu, hreinſar nyru; vid hóſta, qvefi og brióſt-veiki er urtin alþekt lækning.
 
 ## PDF page 98 — printed page 83
 
-Vid holds-veiki er þat gott og reynt rád, at giøra graut af hellu-hnodra, med nockrum súrum legi, og eti þat sá veiki madr, tídum.
+Vid holds-veiki er þat gott og reynt rád, at giøra graut af hellu-hnodra, med nockrum ſúrum legi, og eti þat ſá veiki madr, tídum.
 
-Ol. Borrichius segir, at læknir nockr i Lundi, hafi læknad nockur þúsund manna, af illum skirbiúgi, med øli þvi sem hellu hnodri hafdi verid i sodinn.
+Ol. Borrichius ſegir, at læknir nockr i Lundi, hafi læknad nockur þúſund manna, af illum ſkirbiúgi, med øli þvi ſem hellu hnodri hafdi verid i ſodinn.
 
 Heida-fifill v. Lifrar-urt.
 
-Heida-blágresi v. Blágresi.
+Heida-blágreſi v. Blágreſi.
 
 ### LVIII. Hiart-arbi.
 
-*Thlaspi. Bursa pastoris. Tetradynamia siliqvosa.*
+*Thlaſpi. Burſa paſtoris. Tetradynamia ſiliqvoſa.*
 
-Nor. Hyrde-Taske.
+Nor. Hyrde-Taſke.
 
-Dan. Taske-Urt, Punge-Urt.
+Dan. Taſke-Urt, Punge-Urt.
 
-Þydsk. Taschel-Kraut, Hirten-Tasche Beutel-Schnürer-Kraut.
+Þydſk. Taſchel-Kraut, Hirten-Taſche Beutel-Schnürer-Kraut.
 
-Þessi urt hefir límandi og barkandi løg, sem er gód lækning vid allskyns blód-láti, blód-sótt og sárum.
+Þeſsi urt hefir límandi og barkandi løg, ſem er gód lækning vid allskyns blód-láti, blód-ſótt og ſárum.
 
 ## PDF page 99 — printed page 84
 
-Sim. Paulli segir, at beri madr urt þessa i hendi ser, ellegar i sock sínum undir ilinni, lækni hún blód-spyu; hún se og gód vid høfud-verki og tann-verki, marin og vidløgd sem deig.
+Sim. Paulli ſegir, at beri madr urt þeſsa i hendi ſer, ellegar i ſock ſínum undir ilinni, lækni hún blód-ſpyu; hún ſe og gód vid høfud-verki og tann-verki, marin og vidløgd ſem deig.
 
-Hiart-arbi er gott fenadar fódr, helst nauta, og hanns fræi er hægt at safna, og sá þvi i moldar-flag at hausti; þar getr madr fengid strax á næsta sumri góda slæu.
+Hiart-arbi er gott fenadar fódr, helſt nauta, og hanns fræi er hægt at ſafna, og ſá þvi i moldar-flag at hauſti; þar getr madr fengid ſtrax á næſta ſumri góda ſlæu.
 
-Urtin i regn-vatni sodin, þvi sem stál var adr i sløckt, og þat vatn druckid, stillir allt blód-lát upp og nidr, og grædir øll innvortis sár og eymstr; væta má lítinn þvara, og stínga i nasir, þat teppir nasa-blód; i sama seydi eda legi, er líka gott at þvo ny sár.
+Urtin i regn-vatni ſodin, þvi ſem ſtál var adr i ſløckt, og þat vatn druckid, ſtillir allt blód-lát upp og nidr, og grædir øll innvortis ſár og eymſtr; væta má lítinn þvara, og ſtínga i naſir, þat teppir naſa-blód; i ſama ſeydi eda legi, er líka gott at þvo ny ſár.
 
 Hiarta-gras v. Hol-urt.
 
-Himin-blómstr v. Skya-fall.
+Himin-blómſtr v. Skya-fall.
 
 ## PDF page 100 — printed page 85
 
@@ -1300,35 +1300,35 @@ Nor. Spids-Heimul, Svine-Rod.
 
 Dan. Rød-Skreppe, Rhabur.
 
-Þydsk. Grind Wurz, Mengel-Wurz, wilde Rhabarbara.
+Þydſk. Grind Wurz, Mengel-Wurz, wilde Rhabarbara.
 
-Þessi urt má til matar brúkaz, hvort madr vil til súpu-káls eda plock-káls, sem adrir kalla láng-kál: þá er urtin gód at hreinsa blód, og lækna kláda, líka gulu-sótt, og leidir vel þvag.
+Þeſsi urt má til matar brúkaz, hvort madr vil til ſúpu-káls eda plock-káls, ſem adrir kalla láng-kál: þá er urtin gód at hreinſa blód, og lækna kláda, líka gulu-ſótt, og leidir vel þvag.
 
-Se rótin þurkud, steytt, og so inntekin, giørir miúkann vall-gáng, og er gott medal vid skirbiúgi.
+Se rótin þurkud, ſteytt, og ſo inntekin, giørir miúkann vall-gáng, og er gott medal vid ſkirbiúgi.
 
-Seydid af rótinni, og líka fræid eins brúkad, er gott vid heima-komu: sá sem
+Seydid af rótinni, og líka fræid eins brúkad, er gott vid heima-komu: ſá ſem
 
 ## PDF page 101 — printed page 86
 
-hefir vond fúa-sár, drecki seydid af þessari rót, eda merie hana, og leggi þar yfir, hefir þat velreynst: fræid steytt og inntekid, segia menn at stemmi blód-gang.
+hefir vond fúa-ſár, drecki ſeydid af þeſsari rót, eda merie hana, og leggi þar yfir, hefir þat velreynſt: fræid ſteytt og inntekid, ſegia menn at ſtemmi blód-gang.
 
-I seydi þessarar urtar má þvo limi, sem hafa kláda og útbrot, hellst hendur og fætr, enn þá er best at skera rótina i smá bita, od seyda þá, þar til út af þeim má kreista seiga qvodu, og gnya sídan þessum bitum ofan i kládann og útbrotin, nockrum sinnum, enn bada limina i seydinu, a medan. Þessa bita má og so leggia vid kyli og hring-vorma.
+I ſeydi þeſsarar urtar má þvo limi, ſem hafa kláda og útbrot, hellſt hendur og fætr, enn þá er beſt at ſkera rótina i ſmá bita, od ſeyda þá, þar til út af þeim má kreiſta ſeiga qvodu, og gnya ſídan þeſsum bitum ofan i kládann og útbrotin, nockrum ſinnum, enn bada limina i ſeydinu, a medan. Þeſsa bita má og ſo leggia vid kyli og hring-vorma.
 
 Himin-nióla rætr gefa gulann lit.
 
-Allt kiøt sodid med þessari urt, þykir mønnum verda þar af mykra og liúffengara.
+Allt kiøt ſodid med þeſsari urt, þykir mønnum verda þar af mykra og liúffengara.
 
-Rætr þessarar urtar kalla Normenn svína-rót, þviat svín sækia miøg eptir þeim; líka eru þær gott nauta fódr; urtina eta her fe og hestar, enn svínum er þat gefid at
+Rætr þeſsarar urtar kalla Normenn ſvína-rót, þviat ſvín ſækia miøg eptir þeim; líka eru þær gott nauta fódr; urtina eta her fe og heſtar, enn ſvínum er þat gefid at
 
 ## PDF page 102 — printed page 87
 
-eta stilk og blød þessarar urtar, ádr saxad og sodid.
+eta ſtilk og blød þeſsarar urtar, ádr ſaxad og ſodid.
 
-Fræ hennar er riúpum og hænsum fædi.
+Fræ hennar er riúpum og hænſum fædi.
 
-Taki madr þessa urt, eda hennar rót, saxi eda merie hana, siódi hana so i nyu smiøri og svíns-feiti, blandi þar vid litlu af brenni-steins blómi; þá þetta er saman sodid, er þat síad og kreist i gegnum dúk, og þá eru þessi smyrsl, besta lækning vid øllum útbrotum. Zinche.
+Taki madr þeſsa urt, eda hennar rót, ſaxi eda merie hana, ſiódi hana ſo i nyu ſmiøri og ſvíns-feiti, blandi þar vid litlu af brenni-ſteins blómi; þá þetta er ſaman ſodid, er þat ſíad og kreiſt i gegnum dúk, og þá eru þeſsi ſmyrſl, beſta lækning vid øllum útbrotum. Zinche.
 
-Þessa urt má taka nya, láta hana inn i hlytt fiós, eda annad peninga hús, til þess hún linaz, og grópnar, þá má steyta hana i volgu mortere, og sídan einu sinni á dag, eda hvort qvøld og morgna, legia hana þanninn tilbúna yfir bruna útslátt, bólgu, átu-mein, og kyli; þat sama læknar og bit eitradra dyra.
+Þeſsa urt má taka nya, láta hana inn i hlytt fiós, eda annad peninga hús, til þeſs hún linaz, og grópnar, þá má ſteyta hana i volgu mortere, og ſídan einu ſinni á dag, eda hvort qvøld og morgna, legia hana þanninn tilbúna yfir bruna útſlátt, bólgu, átu-mein, og kyli; þat ſama læknar og bit eitradra dyra.
 
 Hióna-rót v. Brønu-grøs.
 
@@ -1336,41 +1336,41 @@ Hlad-arbi v. Veggia-arbi.
 
 ## PDF page 103 — printed page 88
 
-### LIX. Hóf-blaka, Hóf-gresi.
+### LIX. Hóf-blaka, Hóf-greſi.
 
-*Caltha palustris, Polyandria, Polygynia. Cochlearia Danica. Tetradynamia*
+*Caltha paluſtris, Polyandria, Polygynia. Cochlearia Danica. Tetradynamia*
 
-Nor. Tremelks-Blomster.
+Nor. Tremelks-Blomſter.
 
 Dan. Koe-Blomme, Enge-Blomme, Smør-Urt.
 
-Þydsk. Wiesen-Blume, Dotter-blume. Butter-Blume.
+Þydſk. Wieſen-Blume, Dotter-blume. Butter-Blume.
 
-Menn segia, at þessi urt se hiarta-styrkiande, og er hún þá etin, sem salat; líka má eta hana sem kál, vid kláda, ádr enn hún fær blómstr-knappa á vori.
+Menn ſegia, at þeſsi urt ſe hiarta-ſtyrkiande, og er hún þá etin, ſem ſalat; líka má eta hana ſem kál, vid kláda, ádr enn hún fær blómſtr-knappa á vori.
 
-Hóf-blaka er gód, at leggia yfir bólgu, bædi til at kæla og mykia, líka yfir sár og kaun, til at hallda þeim opnum og hreinum.
+Hóf-blaka er gód, at leggia yfir bólgu, bædi til at kæla og mykia, líka yfir ſár og kaun, til at hallda þeim opnum og hreinum.
 
-Naut eta hana her alldrei, helldr skilia þau hana eptir i beitar landi. Þegar hún fellr úr blómstri, kalla menn mál at byria hey-slátt; Þydskir kalla hana gott miólkur-gras.
+Naut eta hana her alldrei, helldr ſkilia þau hana eptir i beitar landi. Þegar hún fellr úr blómſtri, kalla menn mál at byria hey-ſlátt; Þydſkir kalla hana gott miólkur-gras.
 
 ## PDF page 104 — printed page 89
 
-Vili madr kreista løginn eda saftina, úr blóm-blødunum, og sióda saman vid alún, fær madr gult blek.
+Vili madr kreiſta løginn eda ſaftina, úr blóm-blødunum, og ſióda ſaman vid alún, fær madr gult blek.
 
 ### LX. Hollta-Soley.
 
-*Dryas octopetala, caryophyllata alpina. Icosandria Polygynia.*
+*Dryas octopetala, caryophyllata alpina. Icoſandria Polygynia.*
 
-Þydsk. Berg- oder Alpen gamderlein.
+Þydſk. Berg- oder Alpen gamderlein.
 
-Blómstr þessarar urtar kallaz hollta-sóley, enn þá urtin er komin i fræ, føn eda ló (pappum), kallaz hún hár-brúda, edr hár-mey, enn nedstu laufin kallaz riúpna lauf; þvi at riúpan lifir á þeim á vetrum.
+Blómſtr þeſsarar urtar kallaz hollta-ſóley, enn þá urtin er komin i fræ, føn eda ló (pappum), kallaz hún hár-brúda, edr hár-mey, enn nedſtu laufin kallaz riúpna lauf; þvi at riúpan lifir á þeim á vetrum.
 
-Þat lauf er gott at brúka sem thee, enn er þó nockud barkandi, þar fyrir hollast þeim sem hafa laust líf.
+Þat lauf er gott at brúka ſem thee, enn er þó nockud barkandi, þar fyrir hollaſt þeim ſem hafa lauſt líf.
 
-Seydi þar af er gott fyrir ali-lømb og kálfa at drecka, líka i þang-graut, fyri menn sem verda at leggia ser þat til munns, þegar annad betra fædi brestr.
+Seydi þar af er gott fyrir ali-lømb og kálfa at drecka, líka i þang-graut, fyri menn ſem verda at leggia ſer þat til munns, þegar annad betra fædi breſtr.
 
 ## PDF page 105 — printed page 90
 
-Þá þyckir riúpna-saup best, er sarpurinn med øllu laufinu, er sodinn þar nidri í, og þá styrkir þat best veikann maga, og stillir líf-syki.
+Þá þyckir riúpna-ſaup beſt, er ſarpurinn med øllu laufinu, er ſodinn þar nidri í, og þá ſtyrkir þat beſt veikann maga, og ſtillir líf-ſyki.
 
 ### LXI. Hol-urt.
 
@@ -1380,41 +1380,41 @@ Nor. Smelpunger, Akertkaal. Smelle-græs, Hermans-Kaal.
 
 Dan. Skum-Neglike.
 
-Þydsk. Wieder-Stoß.
+Þydſk. Wieder-Stoß.
 
-Bændur i Norvegi þurka blómsturin í skugga; sídan leggia þeir þaug annad hvort heil, ellegar steytt yfir ristil.
+Bændur i Norvegi þurka blómſturin í ſkugga; ſídan leggia þeir þaug annad hvort heil, ellegar ſteytt yfir riſtil.
 
-Ny blødin leggiaz yfir heima-komu, og líka yfir nya skurdi, at græda þá.
+Ny blødin leggiaz yfir heima-komu, og líka yfir nya ſkurdi, at græda þá.
 
-Blødin kunna og brúkaz sem kál, og ræturnur eta menn bædi hráar og sodnar, líka verdr tilbúid braud af þeim.
+Blødin kunna og brúkaz ſem kál, og ræturnur eta menn bædi hráar og ſodnar, líka verdr tilbúid braud af þeim.
 
 ## PDF page 106 — printed page 91
 
 ### LXII. Hor-blaka.
 
-*Menianthes trifoliata. Trifolium fibrinum, palustre, sive aqvaticum. Pentandria monogynia.*
+*Menianthes trifoliata. Trifolium fibrinum, paluſtre, ſive aqvaticum. Pentandria monogynia.*
 
-Nor. Vase-Kløver, Jet-Kløv.
+Nor. Vaſe-Kløver, Jet-Kløv.
 
-Dan. Bukke-Blade, bedste Klever.
+Dan. Bukke-Blade, bedſte Klever.
 
-Þydsk. Biber-Klee, Sumpf-Klee. Scharbocks-Klee.
+Þydſk. Biber-Klee, Sumpf-Klee. Scharbocks-Klee.
 
-Þessi urt er halldin einkar gód í móti skir-biúgi, og holds-veiki, vid vats-sótt, og lida verkium, líka fóta-veiki, og þetta sídast talda verkar hún best i miólk sodin.
+Þeſsi urt er halldin einkar gód í móti ſkir-biúgi, og holds-veiki, vid vats-ſótt, og lida verkium, líka fóta-veiki, og þetta ſídaſt talda verkar hún beſt i miólk ſodin.
 
-Hún er og so gód vid lima-falls-syki, líka qvefi, qveisu, idra-verki, og þar til vid augna-veiki.
+Hún er og ſo gód vid lima-falls-ſyki, líka qvefi, qveiſu, idra-verki, og þar til vid augna-veiki.
 
-Hún styrkir i móti þreytu, og drepr orma i mønnum, bædi løgr hennar, pressadr úr urtinni, og líka seydi hennar druckid.
+Hún ſtyrkir i móti þreytu, og drepr orma i mønnum, bædi løgr hennar, preſsadr úr urtinni, og líka ſeydi hennar druckid.
 
 ## PDF page 107 — printed page 92
 
-Øl má á hana setia, og verdr þat þá blód-hreinsandi, og hollt þung-lyndum mønnum.
+Øl má á hana ſetia, og verdr þat þá blód-hreinſandi, og hollt þung-lyndum mønnum.
 
-Fátækir menn í Svíariki brúka urtina í humals stad, sem þar af verdr hollt, enn ecki gom-sætt øl.
+Fátækir menn í Svíariki brúka urtina í humals ſtad, ſem þar af verdr hollt, enn ecki gom-ſætt øl.
 
-Beiskt, segia menn, og so verdi braud þat, sem á hallæris tímum hefir verid giørt af rótum þessarar urtar; þar til hafa þær verid herdar, maladar og elltar saman vid miøl af rúgi, edr ødru korn-meti.
+Beiſkt, ſegia menn, og ſo verdi braud þat, ſem á hallæris tímum hefir verid giørt af rótum þeſsarar urtar; þar til hafa þær verid herdar, maladar og elltar ſaman vid miøl af rúgi, edr ødru korn-meti.
 
-Þar segia menn óhætt at rída myrar, sem hor-blaka siest, þvi hún bindr rótina, so hesturinn sleppr ecki ofann úr henni; þar af kallaz hún reidinga-gras, enn hor-blaka af þvi at hún er so beisk, at peningr horaz, eda jafnvel deyr úr af, fyr enn hann eti hana.
+Þar ſegia menn óhætt at rída myrar, ſem hor-blaka ſieſt, þvi hún bindr rótina, ſo heſturinn ſleppr ecki ofann úr henni; þar af kallaz hún reidinga-gras, enn hor-blaka af þvi at hún er ſo beiſk, at peningr horaz, eda jafnvel deyr úr af, fyr enn hann eti hana.
 
 Høfud-rót v. Burn.
 
@@ -1422,127 +1422,127 @@ Høfud-rót v. Burn.
 
 ### LXIII. Hrafna-klucka.
 
-*Sisymbrium Islandicum. Nasturtium aqvaticum, Cardamine amara. Tetradynamia siliqvosa.*
+*Siſymbrium Islandicum. Naſturtium aqvaticum, Cardamine amara. Tetradynamia ſiliqvoſa.*
 
-Urtin hefir krínglótt blød; og eydir holds-veiki, þvi at hún hreinsar blódid, ørfar blódslát qvenna, drepr orma i mønnum, og er þá best ad seyda urtina i mísu, og dreka sídan; þat er og sagt gott fyri qvidslitna menn; líka þat, at meria urtina, og leggia yfir haulin; þanninn er hún brúkud vid allann þrota, til at eyda hønum og dreifa.
+Urtin hefir krínglótt blød; og eydir holds-veiki, þvi at hún hreinſar blódid, ørfar blódslát qvenna, drepr orma i mønnum, og er þá beſt ad ſeyda urtina i míſu, og dreka ſídan; þat er og ſagt gott fyri qvidſlitna menn; líka þat, at meria urtina, og leggia yfir haulin; þanninn er hún brúkud vid allann þrota, til at eyda hønum og dreifa.
 
-Hún giørir svefn-letta menn, þá sem hana eta, og til salats má hana brúka, ádr enn hún fellr ur blómstri á sumri.
+Hún giørir ſvefn-letta menn, þá ſem hana eta, og til ſalats má hana brúka, ádr enn hún fellr ur blómſtri á ſumri.
 
-Vats-syki læknar hún, se hún søxud ofan i øl; og nær ølid hefir stadid á urtinni, i vel þiettu og vel byrgdu íláti nockra
+Vats-ſyki læknar hún, ſe hún ſøxud ofan i øl; og nær ølid hefir ſtadid á urtinni, i vel þiettu og vel byrgdu íláti nockra
 
 ## PDF page 109 — printed page 94
 
-stund, drecki sá veiki þat øl, og eingvann annann dryck á medan.
+ſtund, drecki ſá veiki þat øl, og eingvann annann dryck á medan.
 
-Danir og Normenn kalla þessa urt Vand-Karse.
+Danir og Normenn kalla þeſsa urt Vand-Karſe.
 
-Þydskir kalla hana Brunnen-Kresse.
+Þydſkir kalla hana Brunnen-Kreſſe.
 
 ### LXIV. Hrafna-klucka.
 
-*Nasturtium pratense. Cardamine pratensis. Tetradynamia siliqvosa.*
+*Naſturtium pratenſe. Cardamine pratenſis. Tetradynamia ſiliqvoſa.*
 
-Dan. og Nor. Enge-Karse, Vild-Karse, Gøge-Blomster.
+Dan. og Nor. Enge-Karſe, Vild-Karſe, Gøge-Blomſter.
 
-Þydsk. Gauch-Blume.
+Þydſk. Gauch-Blume.
 
-Urt þessi hefir allan sama krapt, sem hin næst talda, og er þó halldin enn sterkari í sinni verkan, og hefir líka sterkari smeck; þessi vex miøg her i túninu, enn hin skamt þar frá nidr vid vatnid. Þessi hefir mió og afløng blød, og er þvi strax audkend frá hinni, sem hefir nærri krínglótt blød, eda nærri þvi med nyrna mynd.
+Urt þeſsi hefir allan ſama krapt, ſem hin næſt talda, og er þó halldin enn ſterkari í ſinni verkan, og hefir líka ſterkari ſmeck; þeſsi vex miøg her i túninu, enn hin ſkamt þar frá nidr vid vatnid. Þeſsi hefir mió og afløng blød, og er þvi ſtrax audkend frá hinni, ſem hefir nærri krínglótt blød, eda nærri þvi med nyrna mynd.
 
 ## PDF page 110 — printed page 95
 
-Seydi af badum þessum urtum, er gott at hella ofan i kyr, sem hafa lungna-sótt, edr ønnur innann mein.
+Seydi af badum þeſsum urtum, er gott at hella ofan i kyr, ſem hafa lungna-ſótt, edr ønnur innann mein.
 
-Þessi urt opnar lifr og millte, hreinsar lúngu, eydir sandi og blødru steini, læknar hæsi og hósta; allt þetta verkar hún best, se hún i midi sodin, og druckin.
+Þeſsi urt opnar lifr og millte, hreinſar lúngu, eydir ſandi og blødru ſteini, læknar hæſi og hóſta; allt þetta verkar hún beſt, ſe hún i midi ſodin, og druckin.
 
-Fái madr vanmegn i túnguna, þá skal leggia þessa jurt, ádr marda, vid þunn-vángana.
+Fái madr vanmegn i túnguna, þá ſkal leggia þeſsa jurt, ádr marda, vid þunn-vángana.
 
-Þúngadar konur mega anndhvert varlega, edr ølldúngis ecki brúka þessa urt, innvortis.
+Þúngadar konur mega anndhvert varlega, edr ølldúngis ecki brúka þeſsa urt, innvortis.
 
-### LXV. Hreina eda Hrein-dyra mosi.
+### LXV. Hreina eda Hrein-dyra moſi.
 
-*Lichen fruticulosus, perforatus, ramosissimus. Muscus rangiferinus. Cryptogamia.*
+*Lichen fruticuloſus, perforatus, ramoſiſſimus. Muſcus rangiferinus. Cryptogamia.*
 
-Nor. Reens-Mose, Rensdyrs-mose, Hvid Mose.
+Nor. Reens-Moſe, Rensdyrs-moſe, Hvid Moſe.
 
 D. Greenagtig Mus, med røde Knoppe.
 
-Þydsk. Wild Corallen-Moß.
+Þydſk. Wild Corallen-Moß.
 
-Þessi mosi er hvítr og finn, vex á þúfum upp til fialla, at mynd sem hiartar horn,
+Þeſsi moſi er hvítr og finn, vex á þúfum upp til fialla, at mynd ſem hiartar horn,
 
 ## PDF page 111 — printed page 96
 
-eda flókin birki-kiefla, afqvistud; han er holr innan, sømu tegundar og mariu-grøs eda trølla, og er þessum minni, enn hinum stærri.
+eda flókin birki-kiefla, afqviſtud; han er holr innan, ſømu tegundar og mariu-grøs eda trølla, og er þeſsum minni, enn hinum ſtærri.
 
-Þegar hann er sodinn i lím eda qvodu, er hann gód lækning brióst-veikum mønnum, og þeim sem kenna uppdráttar-sykis; þá er hann líka gott fædi hvørium manni, se hann vel saxadr, og eitt hvad lett korn-meti med honum brúkad.
+Þegar hann er ſodinn i lím eda qvodu, er hann gód lækning brióſt-veikum mønnum, og þeim ſem kenna uppdráttar-ſykis; þá er hann líka gott fædi hvørium manni, ſe hann vel ſaxadr, og eitt hvad lett korn-meti med honum brúkad.
 
-### LXVI. Hrínga-stør, Hrínga-brok.
+### LXVI. Hrínga-ſtør, Hrínga-brok.
 
-*Carex pallescens, spicis pendulis. Monæcia Triandria.*
+*Carex palleſcens, ſpicis pendulis. Monæcia Triandria.*
 
 Nor. Blech-Star.
 
-Þessi stør er úrkyniad star-gresi, sem vex i súrri og barkandi myrar iørd, optaz raud-bleik at lit, safnaz þar med tídum mikil sína, og verdr mikill brúsr allt saman.
+Þeſsi ſtør er úrkyniad ſtar-greſi, ſem vex i ſúrri og barkandi myrar iørd, optaz raud-bleik at lit, ſafnaz þar med tídum mikil ſína, og verdr mikill brúſr allt ſaman.
 
-Þetta er hid lakasta hey, og óhollt øllum smala, gamla gellda saudi hefi eg vitad lifa á þvi, og þó ecki vel.
+Þetta er hid lakaſta hey, og óhollt øllum ſmala, gamla gellda ſaudi hefi eg vitad lifa á þvi, og þó ecki vel.
 
 ## PDF page 112 — printed page 97
 
-Þegar sínan er mikil med hrínga-brokinu, þá er best at brúka forn-manna rád, og brenna hana úr land-eigninni; vissi eg einu sinni þat verda manni at óvørum, at elldr hlióp ur kola-grøf í sínu flóa, so hann brann allr upp á minna tíma enn hálfu dags-marki; á þridia ári þar eptir var þar vaxin upprett og sínulaus stør, enn þó raud-breiskingr, þvi ecki var flóinn framstúnginn, og var þvi eins súr og barkandi sem ádr, nema hvad askan hafdi batad rótina.
+Þegar ſínan er mikil med hrínga-brokinu, þá er beſt at brúka forn-manna rád, og brenna hana úr land-eigninni; viſsi eg einu ſinni þat verda manni at óvørum, at elldr hlióp ur kola-grøf í ſínu flóa, ſo hann brann allr upp á minna tíma enn hálfu dags-marki; á þridia ári þar eptir var þar vaxin upprett og ſínulaus ſtør, enn þó raud-breiſkingr, þvi ecki var flóinn framſtúnginn, og var þvi eins ſúr og barkandi ſem ádr, nema hvad aſkan hafdi batad rótina.
 
 ### LXVI. Hríng-orma græs.
 
-*Drosera rotundifolia. Ros solis, Rorella. Pentandria Pentagynia.*
+*Droſera rotundifolia. Ros ſolis, Rorella. Pentandria Pentagynia.*
 
-Nor. Luse græs, Dug græs, Tørre-græs,
+Nor. Luſe græs, Dug græs, Tørre-græs,
 
 Dan. Soel-Dug, Himmel-Dug.
 
-Þydsk. Sonnen Thau.
+Þydſk. Sonnen Thau.
 
-Sú qvoda, sem um mid-degid finst á blødum þessarar urtar, þegar sól-skin er,
+Sú qvoda, ſem um mid-degid finſt á blødum þeſsarar urtar, þegar ſól-ſkin er,
 
 ## PDF page 113 — printed page 98
 
-brúkaz til þess, at ríða henni á hríng-orma, vørtur og lík-þorn; og þvi kalla Norskir þessa urt hríng-orma gras, eins og ver.
+brúkaz til þeſs, at ríða henni á hríng-orma, vørtur og lík-þorn; og þvi kalla Norſkir þeſsa urt hríng-orma gras, eins og ver.
 
-Hún giørir húdlaust hørund, þar sem hún er yfir løgd; og þvi er hún skadleg augum manna, líka óheilnæm innvortis brúkud, og óholl øllu saud-fe.
+Hún giørir húdlauſt hørund, þar ſem hún er yfir løgd; og þvi er hún ſkadleg augum manna, líka óheilnæm innvortis brúkud, og óholl øllu ſaud-fe.
 
-Eptir Látínskum, Dønskum og Þydskum, kalla sumir þessa urt, sól-døgg.
+Eptir Látínſkum, Dønſkum og Þydſkum, kalla ſumir þeſsa urt, ſól-døgg.
 
-Bædi Zinche, Hübner og fleiri Þydskir, hrósa mikid þessari urt, at hún hreinsi blód, lækni megruna-sótt, og fleiri innan mein, inntekin; en Gunnerus Biskup rædr mønnum frá þvi, at voga hennar innvortis brúkan.
+Bædi Zinche, Hübner og fleiri Þydſkir, hróſa mikid þeſsari urt, at hún hreinſi blód, lækni megruna-ſótt, og fleiri innan mein, inntekin; en Gunnerus Biſkup rædr mønnum frá þvi, at voga hennar innvortis brúkan.
 
-Hrís-arbi, siá Hiart-arbi.
+Hrís-arbi, ſiá Hiart-arbi.
 
 ## PDF page 114 — printed page 99
 
-### LXVIII. Hrossa-puntr.
+### LXVIII. Hroſsa-puntr.
 
-*Gramen scirpoides. Barbatum culmotereti, lignescente cavo. Triandria Digynia.*
+*Gramen ſcirpoides. Barbatum culmotereti, ligneſcente cavo. Triandria Digynia.*
 
-Þetta gras, sem flestallr peningr fordaz á sumri, og skilr þat eptir óskert i beitar landi, er líka illt og hart fódr á vetrum; þó eta bædi hestar þat og fleiri peningr.
+Þetta gras, ſem fleſtallr peningr fordaz á ſumri, og ſkilr þat eptir óſkert i beitar landi, er líka illt og hart fódr á vetrum; þó eta bædi heſtar þat og fleiri peningr.
 
-Þat má vel brúka fyri tród á hús, ef þat er ádr vel þurkad, og varir þá leingi, án þess at fúna undir torfi; þegar þat er, sem ádr er sagt, vel þurkad, má geyma i þvi þá hluti, sem ei má mygla ne mølr atkomaz.
+Þat má vel brúka fyri tród á hús, ef þat er ádr vel þurkad, og varir þá leingi, án þeſs at fúna undir torfi; þegar þat er, ſem ádr er ſagt, vel þurkad, má geyma i þvi þá hluti, ſem ei má mygla ne mølr atkomaz.
 
-Seydi af hrossa-punti, segia menn tempri vel ofhita blóds, og lostasemi; og at þat se þeim líka þarfr dryckr, sem med lángvaranlegri ofdryckiu, hafa skemt gódann blód-gáng (circulationem sanguinis) i líkama sínum, þegar þeir vilia snúa frá þvi órádi.
+Seydi af hroſsa-punti, ſegia menn tempri vel ofhita blóds, og loſtaſemi; og at þat ſe þeim líka þarfr dryckr, ſem med lángvaranlegri ofdryckiu, hafa ſkemt gódann blód-gáng (circulationem ſanguinis) i líkama ſínum, þegar þeir vilia ſnúa frá þvi órádi.
 
 ## PDF page 115 — printed page 100
 
-### LXIX. Hrossa-þáng.
+### LXIX. Hroſsa-þáng.
 
-*Fucus nodosus, caule compresso dichotomo. Cryptogamia.*
+*Fucus nodoſus, caule compreſſo dichotomo. Cryptogamia.*
 
-Nor. Heste-Tang, Knop-Tang.
+Nor. Heſte-Tang, Knop-Tang.
 
-Dan. Strand-Klever, med smaae og store Knuder.
+Dan. Strand-Klever, med ſmaae og ſtore Knuder.
 
 Þetta þang er miøg líkt bólu-þangi, enn er liós-bleikra at liti, lengra og hæra.
 
-Bædi hestar og kyr eta þat i húngri, helldr enn bólu-þángid, sem vex grynnra i fiørum, er hardara og deckra ásyndum; enn hvort-tveggia hefir bólur, þó hrossa-þangid minni.
+Bædi heſtar og kyr eta þat i húngri, helldr enn bólu-þángid, ſem vex grynnra i fiørum, er hardara og deckra áſyndum; enn hvort-tveggia hefir bólur, þó hrossa-þangid minni.
 
-Hrossa-þangid er at þvi leiti betra, til at bera upp á land, til áburdar á iørd, enn bólu-þangid, at þat er saftugra, og leysiz þvi fyrr eda fúnar i sundr.
+Hroſsa-þangid er at þvi leiti betra, til at bera upp á land, til áburdar á iørd, enn bólu-þangid, at þat er ſaftugra, og leyſiz þvi fyrr eda fúnar i ſundr.
 
-Þat þáng er og skárra enn bólu-þang, at giøra graut af, fyrir svín, kálfa, og i
+Þat þáng er og ſkárra enn bólu-þang, at giøra graut af, fyrir ſvín, kálfa, og i
 
 ## PDF page 116 — printed page 101
 
@@ -1550,326 +1550,326 @@ hall-æri fyri menn, þá bólu-þangid er grofara og hardgerdara.
 
 ### LXX. Hrúta-beria lyng.
 
-*Rubus saxatilis, flagellis herbaceis. Icosandria, Polygynia.*
+*Rubus ſaxatilis, flagellis herbaceis. Icoſandria, Polygynia.*
 
 Nor. Teje-Bær, Tæge Bær, Steen-Bær.
 
-Dan. Frue-Bær. Þydsk. Backs-Bær.
+Dan. Frue-Bær. Þydſk. Backs-Bær.
 
-Hrúta-berianna mióu leggir, kallaz skolla-reip; og af þeim rída norskir bændur karfir, þegar þeir hafa ádr hreinsad og reitt af þeim alla ánga.
+Hrúta-berianna mióu leggir, kallaz ſkolla-reip; og af þeim rída norſkir bændur karfir, þegar þeir hafa ádr hreinſad og reitt af þeim alla ánga.
 
-Þessi ber hafa góda lykt, styrkia hiartad og magann, gefa nyann krapt veikum sóttlega manni, og eru líka gód i móti skir-biúgi.
+Þeſsi ber hafa góda lykt, ſtyrkia hiartad og magann, gefa nyann krapt veikum ſóttlega manni, og eru líka gód i móti ſkir-biúgi.
 
-Þaug eru einkar gód, i móti heitri køldu, stilla líf-syki, lækna sár, munn-fylu og útslátt varanna, eins kláda útbrot øll, þegar þaug eru kramin vid-løgd.
+Þaug eru einkar gód, i móti heitri køldu, ſtilla líf-ſyki, lækna ſár, munn-fylu og útſlátt varanna, eins kláda útbrot øll, þegar þaug eru kramin vid-løgd.
 
 ## PDF page 117 — printed page 102
 
-Seu þaug løgd yfir hár-svørd, segia menn þaug giøri hárid svart, sem þar vex út af sídan.
+Seu þaug løgd yfir hár-ſvørd, ſegia menn þaug giøri hárid ſvart, ſem þar vex út af ſídan.
 
-Vín sem á þeim stendr, er hiarta-styrkiandi, líka brenni-vín; og fær hvort-tveggia þar af þægann smeck.
+Vín ſem á þeim ſtendr, er hiarta-ſtyrkiandi, líka brenni-vín; og fær hvort-tveggia þar af þægann ſmeck.
 
-Þessi ber eru gód holds-veikum mønnum, og þeim sem hafa skir-biúg; af þeim giøriz sykrad juck eda muss, sem halldid er mikid sælgæti.
+Þeſsi ber eru gód holds-veikum mønnum, og þeim ſem hafa ſkir-biúg; af þeim giøriz ſykrad juck eda muſſ, ſem halldid er mikid ſælgæti.
 
-Hvitt þursa-skegg, siá mar-mennils-hari.
+Hvitt þurſa-ſkegg, ſiá mar-mennils-hari.
 
 ### LXXI. Hunda-fióla.
 
-*Viola canina. Viola martis inodora. Syngenesia Monogamia.*
+*Viola canina. Viola martis inodora. Syngeneſia Monogamia.*
 
 Dan Vilde Marz Fioler.
 
-Þydsk. Hunds-Violen.
+Þydſk. Hunds-Violen.
 
 Svíar kalla: Skogs-Fioler, Læns-mans Støflar.
 
-Þessi fióla hefir alla sømu dyggd og verkan, sem hin almennasta fióla, med
+Þeſsi fióla hefir alla ſømu dyggd og verkan, ſem hin almennaſta fióla, med
 
 ## PDF page 118 — printed page 103
 
-gulu blómstri; enn þessi hefir blá blómstur, og vex hellst i forsælu.
+gulu blómſtri; enn þeſsi hefir blá blómſtur, og vex hellſt i forſælu.
 
-Hennar blómstr og fræ inntekid, greida fæding qvenna, og leysa eptir-burd, líka stadid blód med konum.
+Hennar blómſtr og fræ inntekid, greida fæding qvenna, og leyſa eptir-burd, líka ſtadid blód med konum.
 
-Vatn af henni dropid, skerpir syn, ef þat kemr i augu manns; kælir og linar alla bólgu.
+Vatn af henni dropid, ſkerpir ſyn, ef þat kemr i augu manns; kælir og linar alla bólgu.
 
-Løgr hennar inntekinn, styrkir høfud; kælir ofhita lifrar og lúngna; temprar blód-skerpu.
+Løgr hennar inntekinn, ſtyrkir høfud; kælir ofhita lifrar og lúngna; temprar blód-ſkerpu.
 
 
 ### LXXII. Hvønn, Hvann-gras.
 
 *Angelica. Archangelica. Pentandria Digynia.*
 
-Nor. Qvanne, Qvan-Rot (og sú sem ber blóm) Sløjke.
+Nor. Qvanne, Qvan-Rot (og ſú ſem ber blóm) Sløjke.
 
 Dan. Angelica, Engel-Urt.
 
-Þydsk. Engel-Wurz, Heilige Geists-Wurz.
+Þydſk. Engel-Wurz, Heilige Geiſts-Wurz.
 
-Bædi urtin og rótin er æt; já hvannanióli flysiadr, er og hefir verid halldinn hollt sælgæti, bædi her á landi, og Norvegi. Strøm.
+Bædi urtin og rótin er æt; já hvannanióli flyſiadr, er og hefir verid halldinn hollt ſælgæti, bædi her á landi, og Norvegi. Strøm.
 
-Vín sem stadid hefir á þessari urt ellegar løgr hennar, þynnir blód, opnar þess gáng:
+Vín ſem ſtadid hefir á þeſsari urt ellegar løgr hennar, þynnir blód, opnar þeſs gáng:
 
 ## PDF page 119 — printed page 104
 
-ørfar svita og tída-føll qvenna, flytir fædingu og eptir-burdi, læknar hiart-slátt.
+ørfar ſvita og tída-føll qvenna, flytir fædingu og eptir-burdi, læknar hiart-ſlátt.
 
-Rótina má i edik leggia, þurka hana sídan aptr, og bera hana opt at vitum ser, edr hafa bita af henni undir túngu-rótum; þat segia menn gott i móti óhøllu og vondu lopti; eins at drecka edik af henni.
+Rótina má i edik leggia, þurka hana ſídan aptr, og bera hana opt at vitum ſer, edr hafa bita af henni undir túngu-rótum; þat ſegia menn gott i móti óhøllu og vondu lopti; eins at drecka edik af henni.
 
-Rótin styrkir maga, eydir vindi, drepr orma i þørmum, gód vid sídu-sting og gømlum hósta, brióst-veiki og tann-verki, þegar hún er opt tugginn.
+Rótin ſtyrkir maga, eydir vindi, drepr orma i þørmum, gód vid ſídu-ſting og gømlum hóſta, brióſt-veiki og tann-verki, þegar hún er opt tugginn.
 
-Hvanna fræ inntekid med hunángi ellegar med brenni-víni, sem lengi hefir á því stadid, læknar gulu-syki; þat eydir líka vind-gángi i inniflum.
+Hvanna fræ inntekid med hunángi ellegar med brenni-víni, ſem lengi hefir á því ſtadid, læknar gulu-ſyki; þat eydir líka vind-gángi i inniflum.
 
-Urtin er køllud besta medal i móti drep-sótt og eitri; dreifir stødnudu vondu blódi; læknar innvortis meinsemdir, og eydir øllum vondum vessum.
+Urtin er køllud beſta medal i móti drep-ſótt og eitri; dreifir ſtødnudu vondu blódi; læknar innvortis meinſemdir, og eydir øllum vondum veſsum.
 
-Rótina má geyma i þydri molld á vetrum, inni edr úti, hvert madr vill, og þó en betr i sykri salltada.
+Rótina má geyma i þydri molld á vetrum, inni edr úti, hvert madr vill, og þó en betr i ſykri ſalltada.
 
 ## PDF page 120 — printed page 105
 
-Sá sem vill planta ser hvann-stód, hann fái ser úngar rætr, á milli vetur-nátta og Jólaføstu, planti þær þá strax i rak-lendi og i móti nordri, láta vera þumlúngs þyckva jørd yfir efri enda rótarinnar, er þó enn betra at tyrfa yfir þar at auki hinn fyrsta vetr, og taka þat torf aptr burt ei fyrr enn hlytt er ordid á vori.
+Sá ſem vill planta ſer hvann-ſtód, hann fái ſer úngar rætr, á milli vetur-nátta og Jólaføſtu, planti þær þá ſtrax i rak-lendi og i móti nordri, láta vera þumlúngs þyckva jørd yfir efri enda rótarinnar, er þó enn betra at tyrfa yfir þar at auki hinn fyrſta vetr, og taka þat torf aptr burt ei fyrr enn hlytt er ordid á vori.
 
-Hvannir þær, sem lengi hafa, af fræi varid, i hvann-gørdum vid bæi, verda ósmecklegri, samt minni at vøxtum og krøptum, enn fialla hvannir, er því best at planta hiá ser villi-hvannir frá fiøllum siøtta hvørt edr áttunda ár.
+Hvannir þær, ſem lengi hafa, af fræi varid, i hvann-gørdum vid bæi, verda óſmecklegri, ſamt minni at vøxtum og krøptum, enn fialla hvannir, er því beſt at planta hiá ſer villi-hvannir frá fiøllum ſiøtta hvørt edr áttunda ár.
 
-Sama hvønn kann at standa 4 ár, án þess at koma i nióla; enn vili madr hallda sømu rót vid, med því at skera hvønnina nidr vid rót, um Jóns-messu, þá hefir eg reynt, at sama rót lifir átta ár; sídan kemr hún i nióla, og ber fræ, og þá fúnar sú rót haustid eptir.
+Sama hvønn kann at ſtanda 4 ár, án þeſs at koma i nióla; enn vili madr hallda ſømu rót vid, med því at ſkera hvønnina nidr vid rót, um Jóns-meſſu, þá hefir eg reynt, at ſama rót lifir átta ár; ſídan kemr hún i nióla, og ber fræ, og þá fúnar ſú rót hauſtid eptir.
 
 ## PDF page 121 — printed page 106
 
-Arid 1740. þegar hall-æri var i Noregi, þurkudu bændur þessa urt, med blødum og rótum, mølldu og sudu saman vid annad miøl, og átu so. Niólinn fræid og rótin er þat sem hellst má giøra braud af, saman vid annad miøl.
+Arid 1740. þegar hall-æri var i Noregi, þurkudu bændur þeſsa urt, med blødum og rótum, mølldu og ſudu ſaman vid annad miøl, og átu ſo. Niólinn fræid og rótin er þat ſem hellſt má giøra braud af, ſaman vid annad miøl.
 
-Þær eru rætr bestar, bædi til áts, og líka lækninga, sem á vori eru snemma grafnar; enn á øndverdum vetri skal þær uppgrafa, sem til pløntunar eru ætladar.
+Þær eru rætr beſtar, bædi til áts, og líka lækninga, ſem á vori eru ſnemma grafnar; enn á øndverdum vetri ſkal þær uppgrafa, ſem til pløntunar eru ætladar.
 
-Lappir giøra graut af søxudum hvønnum og þorsk-lifur, og eta so; enn Normenn brúka flat-braud þar til, og kalla þann rett, mølje. Gunnerus.
+Lappir giøra graut af ſøxudum hvønnum og þorſk-lifur, og eta ſo; enn Normenn brúka flat-braud þar til, og kalla þann rett, mølje. Gunnerus.
 
-### LXXIII. Hús-laukr.
+### LXXIII. Húſs-laukr.
 
 *Sempervivum Tectorum. Sedum majus vulgare. Decandria Pentagynia.*
 
 Nor. Tak-Løv, Tag-Løg, St. Hans Løg, Huus-Løk.
 
-Løgr úr húss-lauki, mykir allann ofhita líkamans, ef dúkr er þar i vættr og vidlagdr.
+Løgr úr húſs-lauki, mykir allann ofhita líkamans, ef dúkr er þar i vættr og vidlagdr.
 
 ## PDF page 122 — printed page 107
 
-Slíkann dúk má binda vid høfud á ódum mønnum, líka vid lida verk og nyrna verk; vid síduna lagdr, lætr hann svía, og sefar allann hita verk.
+Slíkann dúk má binda vid høfud á ódum mønnum, líka vid lida verk og nyrna verk; vid ſíduna lagdr, lætr hann ſvía, og ſefar allann hita verk.
 
-I augu edr eyru látinn, læknar augna og hlustar verk, sem af hita kemr.
+I augu edr eyru látinn, læknar augna og hluſtar verk, ſem af hita kemr.
 
-Hyrdis-skeppa siá hiart-arbi.
+Hyrdis-ſkeppa ſiá hiart-arbi.
 
 ### LXXIV. Jafna-bródir.
 
-*Lycopodium, caule erecto, dichotomo. Muscus clavatus. Pes ursinus. Cryptogamia.*
+*Lycopodium, caule erecto, dichotomo. Muſcus clavatus. Pes urſinus. Cryptogamia.*
 
 Nor. Kraake-Fod, Ræve-Rever.
 
 Dan. Jord-Mus, Ulve-Fod.
 
-Þydsk. Wolfs-Klaven, Gürtel-Kraut, Bær-Lap.
+Þydſk. Wolfs-Klaven, Gürtel-Kraut, Bær-Lap.
 
-Þessi mosi hefir ofan i knappinum sædi sitt, sem er fullt af vaxtar-ríkis brenne-steini, (Sulphure vegetabili) er strax qviknar vid elld, og má giøra med þvi glætingar.
+Þeſsi moſi hefir ofan i knappinum ſædi ſitt, ſem er fullt af vaxtar-ríkis brenne-ſteini, (Sulphure vegetabili) er ſtrax qviknar vid elld, og má giøra med þvi glætingar.
 
-Þat sama sædi eda fræ er gott at lækna blód-sótt, líf syki og hvad sem nyrun þiáir. Hübner.
+Þat ſama ſædi eda fræ er gott at lækna blód-ſótt, líf ſyki og hvad ſem nyrun þiáir. Hübner.
 
 ## PDF page 123 — printed page 108
 
-Seydi af þessari urt er gott vid idra-verki og vindi, hósta og brióst-veiki, giørir miúkt líf, dreifir og eydir heima-komu og slími. Zinche.
+Seydi af þeſsari urt er gott vid idra-verki og vindi, hóſta og brióſt-veiki, giørir miúkt líf, dreifir og eydir heima-komu og ſlími. Zinche.
 
-I þessu sama seydi er gott at þvo eda lauga pening, sem lús hefir fengid.
+I þeſsu ſama ſeydi er gott at þvo eda lauga pening, ſem lús hefir fengid.
 
-Urtin er gód, og betri enn flestir adrir mosar, at stappa med i milli þilia, edr annara vida i húsum, þvi hún helldr ser so vel þurri.
+Urtin er gód, og betri enn fleſtir adrir moſar, at ſtappa med i milli þilia, edr annara vida i húſum, þvi hún helldr ſer ſo vel þurri.
 
-Taka má þessa urt, þurka hana og mala, þvæta hana so sundr i raudu-víni, þat læknar blód-gáng.
+Taka má þeſsa urt, þurka hana og mala, þvæta hana ſo ſundr i raudu-víni, þat læknar blód-gáng.
 
-Utvortis vidløgd, linar hún verki, enn sæd-miøl, hennar i braudi etid, læknar stein-sótt og innantekiur. Gunnerus.
+Utvortis vidløgd, linar hún verki, enn ſæd-miøl, hennar i braudi etid, læknar ſtein-ſótt og innantekiur. Gunnerus.
 
 ### LXXV. Jafni.
 
-*Lycopodium complanatum. Sabina sylvestris, repens. Cryptogamia.*
+*Lycopodium complanatum. Sabina ſylveſtris, repens. Cryptogamia.*
 
 Nor. Jamne, Jævne.
 
-Jafni giørir gódann gulann lit, og líka fastann, med þvi móti; menn vella fyrst
+Jafni giørir gódann gulann lit, og líka faſtann, med þvi móti; menn vella fyrſt
 
 ## PDF page 124 — printed page 109
 
-birki-lauf i potti, þá skal taka jafna, og láta i løginn, sem laufid var i sodid, og sióda þá þar med ullar verkid, sem lita skal; verdr fagr gullt ef ádr var hvítt, enn grænt ef blátt var ádr; þennann lit má líka á skinn brúka.
+birki-lauf i potti, þá ſkal taka jafna, og láta i løginn, ſem laufid var i ſodid, og ſióda þá þar med ullar verkid, ſem lita ſkal; verdr fagr gullt ef ádr var hvítt, enn grænt ef blátt var ádr; þennann lit má líka á ſkinn brúka.
 
-Jafni hefir næsta þvi sama krapt, sem um jafna-bródur er sagt.
+Jafni hefir næſta þvi ſama krapt, ſem um jafna-bródur er ſagt.
 
 ### LXXVI. Jacobs-fifill.
 
-*Senecio Jacobæa. Syngenesia Polyandria superflua.*
+*Senecio Jacobæa. Syngeneſia Polyandria ſuperflua.*
 
-Nor. Jacobs-Gras, Jacobs-Korsa, vild Jacobs-Stav.
+Nor. Jacobs-Gras, Jacobs-Korſa, vild Jacobs-Stav.
 
 Dan. Ste. Jacobs-Urt.
 
-Tydsk. Ste. Jacobs-Kraut, Kröten-Kraut.
+Tydſk. Ste. Jacobs-Kraut, Kröten-Kraut.
 
-Þessi urt er útvortis grædandi, dreifandi, og styrkiandi; se hún marin á milli steina, og sodin so i miólk, er hún gód at leggia
+Þeſsi urt er útvortis grædandi, dreifandi, og ſtyrkiandi; ſe hún marin á milli ſteina, og ſodin ſo i miólk, er hún gód at leggia
 
 ## PDF page 125 — printed page 110
 
-vid qvidinn, vid køldu, idra-verki, og líka nidrfalls-sótt.
+vid qvidinn, vid køldu, idra-verki, og líka nidrfalls-ſótt.
 
-Seydi hennar druckid, styrkir magann, flytir þvag-rás, og eydir ormum, þat er gott vid gulu, lida-verkium og uppsølu, líka blód-uppgaungu; ørfar tídir qvenna.
+Seydi hennar druckid, ſtyrkir magann, flytir þvag-rás, og eydir ormum, þat er gott vid gulu, lida-verkium og uppſølu, líka blód-uppgaungu; ørfar tídir qvenna.
 
-Miólkur bakstr af henni, slíkr sem nylega var áminst læknar brióst-bólgu qvenna, geitur i høfdi, lida-verk og øll eymstr.
+Miólkur bakſtr af henni, ſlíkr ſem nylega var áminſt læknar brióſt-bólgu qvenna, geitur i høfdi, lida-verk og øll eymſtr.
 
-Urt þessi løgd vid qvidinn segia menn giøri upp sølu. Gunnerus.
+Urt þeſsi løgd vid qvidinn ſegia menn giøri upp ſølu. Gunnerus.
 
 ### LXXVII. Jard-beria gras.
 
-*Fragraria vesca. Icosandria Polygynia.*
+*Fragraria veſca. Icoſandria Polygynia.*
 
 Dan. og Nor. Jordbær.
 
-Þydsk. Erdbeeren.
+Þydſk. Erdbeeren.
 
-Bædi berin og rótin, eru nockud samandragandi, bæta hland-stemmu, flyta fæding qvenna, tempra blóds hita.
+Bædi berin og rótin, eru nockud ſamandragandi, bæta hland-ſtemmu, flyta fæding qvenna, tempra blóds hita.
 
-Urtin grædir og hreinsar sár, þegar hún er vid þaug løgd; rótin stemmir nasa blód,
+Urtin grædir og hreinſar ſár, þegar hún er vid þaug løgd; rótin ſtemmir naſa blód,
 
 ## PDF page 126 — printed page 111
 
-urtin i munni tuggin, og berin segia menn hreinsi og verie vid eitrudu lopti.
+urtin i munni tuggin, og berin ſegia menn hreinſi og verie vid eitrudu lopti.
 
-Hrá berin, med sykri, miólk eda víni, þykia sælgæti, og þó hallda menn þaug hollari, med sykri og víni enn med miøg feitri miólk.
+Hrá berin, med ſykri, miólk eda víni, þykia ſælgæti, og þó hallda menn þaug hollari, med ſykri og víni enn med miøg feitri miólk.
 
-Þessi ber hreinsa hradberg af tønnum, og skada þær þó ecki, þaug eru gód lækning vid lida-veiki og fóta-veiki, og skal þá eta mikid af þeim. Hr. von Linne segiz hafa etid af þeim fullt skerbord um sinn, og vid þat batnadi hønum sín fóta veiki; líka eru þessi ber þeim gód, sem illa eru halldnir af lúngna-sótt.
+Þeſsi ber hreinſa hradberg af tønnum, og ſkada þær þó ecki, þaug eru gód lækning vid lida-veiki og fóta-veiki, og ſkal þá eta mikid af þeim. Hr. von Linne ſegiz hafa etid af þeim fullt ſkerbord um ſinn, og vid þat batnadi hønum ſín fóta veiki; líka eru þeſsi ber þeim gód, ſem illa eru halldnir af lúngna-ſótt.
 
 ### LXXVIII. Jard-eple.
 
-*Solanum tuberosum esculentum americanum. Sisarum Peruvianum.*
+*Solanum tuberoſum eſculentum americanum. Siſarum Peruvianum.*
 
 Dan. Jord-Æbler.
 
-Um ræktan og gagnsemi jard-eplanna, hafa Vice-Løgmadr Eggert Olafsson,
+Um ræktan og gagnſemi jard-eplanna, hafa Vice-Løgmadr Eggert Olafsſon,
 
 ## PDF page 127 — printed page 112
 
-Hr. Trøjel, og nu at nyu Syslumadr Magnús Ketilsson, greinilega skrifad, og er þat allt á Islendsku þrykt og útkomid.
+Hr. Trøjel, og nu at nyu Syſlumadr Magnús Ketilsſon, greinilega ſkrifad, og er þat allt á Iſlendſku þrykt og útkomid.
 
-Von Aphelen segir, at þaug stóru jard-epli, þoli betr kulda, enn þaug smáu, sem kallaz tartufflur; þessi stóru jard-epli ræktaz miøg i Irlandi. Von Linne helldr þaug hollari; þaug vaxa vel i Norvegi, og er sagt þaug megi standa 4 eda 5 ár i sama stad, og takaz þaug ein upp á haustin, sem stærst eru, til vetrar forda.
+Von Aphelen ſegir, at þaug ſtóru jard-epli, þoli betr kulda, enn þaug ſmáu, ſem kallaz tartufflur; þeſsi ſtóru jard-epli ræktaz miøg i Irlandi. Von Linne helldr þaug hollari; þaug vaxa vel i Norvegi, og er ſagt þaug megi ſtanda 4 eda 5 ár i ſama ſtad, og takaz þaug ein upp á hauſtin, ſem ſtærſt eru, til vetrar forda.
 
-Þaug jard-epli, sem vid Irland eru kend, eda Solana Americana, vuxu her i fyrra betr enn nockrar adrar tegundir þeirra fyrr, enn þær sem eg let eptir, álnar diúpt i iørdu, dóu allar ur af vetrar frostum.
+Þaug jard-epli, ſem vid Irland eru kend, eda Solana Americana, vuxu her i fyrra betr enn nockrar adrar tegundir þeirra fyrr, enn þær ſem eg let eptir, álnar diúpt i iørdu, dóu allar ur af vetrar froſtum.
 
-Allslags jard-epla blød mega brúkaz sem reyk-tóbak, blødin plockaz á haustin, þegar þaug eru ordin gul; enn se þá nockur af þeim græn, pressa menn þaug saman, so þaug hitni og gulni. Menn saxa blødin, og tóbak saman vid, so þaug fá tóbaks-lykt;
+Allſlags jard-epla blød mega brúkaz ſem reyk-tóbak, blødin plockaz á hauſtin, þegar þaug eru ordin gul; enn ſe þá nockur af þeim græn, preſsa menn þaug ſaman, ſo þaug hitni og gulni. Menn ſaxa blødin, og tóbak ſaman vid, ſo þaug fá tóbaks-lykt;
 
 ## PDF page 128 — printed page 113
 
-verdr þetta samsax sæmilega gott og þægilegt i tóbaks stad: betra er at deigia þetta tóbak med vatni þvi, sem tóbak var i sodid, ellegar sveskiur, eini-ber, eda birki-børkr.
+verdr þetta ſamſax ſæmilega gott og þægilegt i tóbaks ſtad: betra er at deigia þetta tóbak med vatni þvi, ſem tóbak var i ſodid, ellegar ſveſkiur, eini-ber, eda birki-børkr.
 
-Þessi atferd er komin fyrst upp hiá Svíum, og þeir hrósa þessu jard-epla tóbaki miøg, enn þeir brúka nær helming af almennu tóbaki þar saman vid; þeir hrósa ei síst þeim hagnadi, at eckert af þessari ágætu jurt verdi gagnlaust, og at einungis ónyttu.
+Þeſsi atferd er komin fyrſt upp hiá Svíum, og þeir hróſa þeſsu jard-epla tóbaki miøg, enn þeir brúka nær helming af almennu tóbaki þar ſaman vid; þeir hróſa ei ſíſt þeim hagnadi, at eckert af þeſsari ágætu jurt verdi gagnlauſt, og at einungis ónyttu.
 
-### LXXIX. Kallda-vesslis mosi.
+### LXXIX. Kallda-veſſlis moſi.
 
 *Conferva canalicularis. Cryptogamia.*
 
 Nor. Kanal-Slínta.
 
-Þessi mosi þurkadr vel má i dynur brúkaz, þvi hann verdr ló-miúkr, þegar hann er hægt og jafnt barinn.
+Þeſsi moſi þurkadr vel má i dynur brúkaz, þvi hann verdr ló-miúkr, þegar hann er hægt og jafnt barinn.
 
 ## PDF page 129 — printed page 114
 
 ### LXXX. Kál.
 
-*Brassica, crambe, olus. Tetradynamia siliqvosa.*
+*Braſſica, crambe, olus. Tetradynamia ſiliqvoſa.*
 
-Dan. Kaal. Þydsk. Kohl.
+Dan. Kaal. Þydſk. Kohl.
 
-Kál er farid at verda her innlendsk urt, og flestum alþeckt, þar fyri tel eg þat her med innlendum urtum.
+Kál er farid at verda her innlendſk urt, og fleſtum alþeckt, þar fyri tel eg þat her med innlendum urtum.
 
-Almennasta gagn káls, er mann-elldi. Løgr úr hráu káli pressadr, helst grænu eda raudu, med ediki eda syru til sín tekinn, er margreynt eitt hid besta medal, til at giøra miúkann og hægann vall-gáng þeim mønnum sem ádr þiást af hørdu lífi.
+Almennaſta gagn káls, er mann-elldi. Løgr úr hráu káli preſsadr, helſt grænu eda raudu, med ediki eda ſyru til ſín tekinn, er margreynt eitt hid beſta medal, til at giøra miúkann og hægann vall-gáng þeim mønnum ſem ádr þiáſt af hørdu lífi.
 
-Kál-fræ steytt og til sín tekid i brenni-víni, rekr orma burt frá manni.
+Kál-fræ ſteytt og til ſín tekid i brenni-víni, rekr orma burt frá manni.
 
-Kál-blad er gott at leggia yfir skeidr og ønnur grunn sár, þad þat hreinsar og grædir þaug.
+Kál-blad er gott at leggia yfir ſkeidr og ønnur grunn ſár, þad þat hreinſar og grædir þaug.
 
-Þat er máltæki: ecki er sopid kálid, þó i ausuna se komid, þat er: annad er at siá
+Þat er máltæki: ecki er ſopid kálid, þó i auſuna ſe komid, þat er: annad er at ſiá
 
 ## PDF page 130 — printed page 115
 
-gagn sitt, annad er at ná þvi og fá þat. Þá er enn annad máltæki: Crambe bis cocta mors est; þat er: allir hlutir verda leidir sem ofmiøg er trodid uppá menn.
+gagn ſitt, annad er at ná þvi og fá þat. Þá er enn annad máltæki: Crambe bis cocta mors eſt; þat er: allir hlutir verda leidir ſem ofmiøg er trodid uppá menn.
 
-Kattar-balsám, siá Hrafna-klucka.
+Kattar-balſám, ſiá Hrafna-klucka.
 
-Kattar-túnga, siá Lamba-túnga.
+Kattar-túnga, ſiá Lamba-túnga.
 
 ### LXXXI. Kerlingar-eyra.
 
-*Fucus, folio latissimo, crassissimo. Cryptogamia.*
+*Fucus, folio latiſſimo, craſſiſſimo. Cryptogamia.*
 
-Þessi sióar ávøxtr, sem opt rekr á land, er talin med æti-þara tegundum, og tilbúin eins og þær.
+Þeſsi ſióar ávøxtr, ſem opt rekr á land, er talin med æti-þara tegundum, og tilbúin eins og þær.
 
-Kisu-gras, siá gleymdu mer ecki.
+Kiſu-gras, ſiá gleymdu mer ecki.
 
 ### LXXXII. Klóungr.
 
 *Lichen lichenoides, foliis eringii. Cryptogamia.*
 
-Af þessari urt, sem er ein tegund fialla-grasa, giøriz matr, eins og af þeim, med
+Af þeſsari urt, ſem er ein tegund fialla-graſa, giøriz matr, eins og af þeim, med
 
 ## PDF page 131 — printed page 116
 
-sama hætti, og þykir þó lakari; þessi klóungr er og smærri enn fialla-grøs.
+ſama hætti, og þykir þó lakari; þeſsi klóungr er og ſmærri enn fialla-grøs.
 
-### LXXXIII. Korn-súra.
+### LXXXIII. Korn-ſúra.
 
-*Polygonum viviparum. Bistorta, foliis lanceolatis alternis. Octandria Trigynia.*
+*Polygonum viviparum. Biſtorta, foliis lanceolatis alternis. Octandria Trigynia.*
 
-Nor. Field-Rug, stort Vei-Græs, Perles Græs, Hare-Rug, Fugle-Mad.
+Nor. Field-Rug, ſtort Vei-Græs, Perles Græs, Hare-Rug, Fugle-Mad.
 
 Dan. Slange-Urt.
 
-Þydsk. Kleine Natter-Wurz.
+Þydſk. Kleine Natter-Wurz.
 
-Þessi urt er miøg barkandi og samandragandi, þerrar vel, og læknar sár, helst rótin, se hún ádr malin i dupt, og þat látid koma i sárid.
+Þeſsi urt er miøg barkandi og ſamandragandi, þerrar vel, og læknar ſár, helſt rótin, ſe hún ádr malin i dupt, og þat látid koma i ſárid.
 
-Þat sama dupt stillir blódrás af sárum; og i einhverium daufum legi druckid, ellegar og so seydid af urtinni, stillir allt blód-lát innan frá, bædi karla og qvenna.
+Þat ſama dupt ſtillir blódrás af ſárum; og i einhverium daufum legi druckid, ellegar og ſo ſeydid af urtinni, ſtillir allt blód-lát innan frá, bædi karla og qvenna.
 
-Þessi urt tuggin, og þó helst rót hennar, styrkir lausar tennur, og veikt tann-holld,
+Þeſsi urt tuggin, og þó helſt rót hennar, ſtyrkir lauſar tennur, og veikt tann-holld,
 
 ## PDF page 132 — printed page 117
 
-hellst tuggin saman vid skarfa-kál, og adrar þær urtir, sem veria skir-biúgi; hún ver þvi líka, at konu leysiz høfn.
+hellſt tuggin ſaman vid ſkarfa-kál, og adrar þær urtir, ſem veria ſkir-biúgi; hún ver þvi líka, at konu leyſiz høfn.
 
-Af Korni þessarar urtar má giøra mat, hellst graut, og er þá betra at i grautinn komi nockud þat sem bætir hanns barkandi krapt, so sem kunna at vera miólk, syra, edr einhver feiti, sem þar á vid, og fyrir hendi er. Urtin er ret gott kálfa og lamba fódr, enn lakari fyrir hesta.
+Af Korni þeſsarar urtar má giøra mat, hellſt graut, og er þá betra at i grautinn komi nockud þat ſem bætir hanns barkandi krapt, ſo ſem kunna at vera miólk, ſyra, edr einhver feiti, ſem þar á vid, og fyrir hendi er. Urtin er ret gott kálfa og lamba fódr, enn lakari fyrir heſta.
 
-Þegar i seydi þessarar urtar kemr vitriil eda kopar-vatn, verdr þar af nærri so gódr svartr litr, sem af gall-eplum; skal hana þá at vori, sem allra fyrst verdr, uppgrafa.
+Þegar i ſeydi þeſsarar urtar kemr vitriil eda kopar-vatn, verdr þar af nærri ſo gódr ſvartr litr, ſem af gall-eplum; ſkal hana þá at vori, ſem allra fyrſt verdr, uppgrafa.
 
-Urtin læknar líf-syki, og greidir hland-rás.
+Urtin læknar líf-ſyki, og greidir hland-rás.
 
-Seydi af henni verdr raudr eda raudleitt, og er þat gott til at skola munninn med, vid and-fylu og bólgnu Tan-holldi, eda munn-svida.
+Seydi af henni verdr raudr eda raudleitt, og er þat gott til at ſkola munninn med, vid and-fylu og bólgnu Tan-holldi, eda munn-ſvida.
 
 ## PDF page 133 — printed page 118
 
-Urtin brúkaz i Norvegi, og hellst i Siberia, þurkud og malin i miøl stad, bædi til grauta og brauda. Gunnerus.
+Urtin brúkaz i Norvegi, og hellſt i Siberia, þurkud og malin i miøl ſtad, bædi til grauta og brauda. Gunnerus.
 
-Kotúns-vidir siá Grá-vidir.
+Kotúns-vidir ſiá Grá-vidir.
 
 ### LXXXIV. Króka-mari.
 
 *Sertularia abietina. Cryptogamia lithophyta.*
 
-Þessi steinkenda sióar urt, má brúkaz eins og mar-mennils þari; menn hafa líka steytt urtina i fínt dupt, og tekid þat sama inn i víni i móti stein-sótt.
+Þeſsi ſteinkenda ſióar urt, má brúkaz eins og mar-mennils þari; menn hafa líka ſteytt urtina i fínt dupt, og tekid þat ſama inn i víni i móti ſtein-ſótt.
 
-### LXXXV. Kross-madra.
+### LXXXV. Kroſs-madra.
 
 *Galium Trifidium, Foliis qvaternis, flore albo. Tetrandria monogynia.*
 
 Nor. Fiell Mour.
 
-Þessi madra hefir alla sømu verkan, og eins má hana brúka, sem Galium boreale.
+Þeſsi madra hefir alla ſømu verkan, og eins má hana brúka, ſem Galium boreale.
 
-Kross-urt siá Velants-urt.
+Kroſs-urt ſiá Velants-urt.
 
 ## PDF page 134 — printed page 119
 
 ### LXXXVI. Kræda.
 
-*Lichen, Coralloides, tenuissimus nigricans. Cryptogamia.*
+*Lichen, Coralloides, tenuiſſimus nigricans. Cryptogamia.*
 
-Þessi mosi er smæstr og lakastr af øllum fialla-grøsum; selst hálfu minna, enn er þó matbúin og etinn sem ønnur grøs; helst nordr i Eyafirdi. Siá Islands Reisubóg, pag. 677.
+Þeſsi moſi er ſmæſtr og lakaſtr af øllum fialla-grøſum; ſelſt hálfu minna, enn er þó matbúin og etinn ſem ønnur grøs; helſt nordr i Eyafirdi. Siá Iſlands Reiſubóg, pag. 677.
 
 ### LXXXVII. Kræki- eda Kræku-beria lyng.
 
@@ -1877,55 +1877,55 @@ Kross-urt siá Velants-urt.
 
 Nor. Kræke-Krycke, Kreike-Bær, Kræke-Lyng.
 
-Dan. Kraage-Bær. Þydsk. Kräen-Beeren.
+Dan. Kraage-Bær. Þydſk. Kräen-Beeren.
 
-Løgr þessara beria er svalandi, og nockud barkandi; se hann seyddr, þá læknar hann blód-gáng.
+Løgr þeſsara beria er ſvalandi, og nockud barkandi; ſe hann ſeyddr, þá læknar hann blód-gáng.
 
 ## PDF page 135 — printed page 120
 
-Þennann løg má brúka i vín stad, at giøra blek af, eptir útlendskum máta.
+Þennann løg má brúka i vín ſtad, at giøra blek af, eptir útlendſkum máta.
 
-A fyrstu árum þrettándu alldar, let Páll biskup, búa til af þessum legi dryck þann, sem menn kølludu beria vín.
+A fyrſtu árum þrettándu alldar, let Páll biſkup, búa til af þeſsum legi dryck þann, ſem menn kølludu beria vín.
 
-Hr. Syslumadrinn Magnús Ketilsson hefir nú i hitt hid fyrra kent mønnum, at brúka blød þessa lyngs, til hænsa-fódurs, i sínum ágæta bæklingi, um sád-tegunda tilraunir þrycktum i Hrapps-ey 1779.
+Hr. Syſlumadrinn Magnús Ketilsſon hefir nú i hitt hid fyrra kent mønnum, at brúka blød þeſsa lyngs, til hænſa-fódurs, i ſínum ágæta bæklingi, um ſád-tegunda tilraunir þrycktum i Hrapps-ey 1779.
 
-Lyngid siálft brúkaz til ellds-neytis, helst hiá sió-mønnum her vestra, i ver-stødum þeirra: til tróds á hús, og undir sængur i rúm (hvar til þat er þó helst óhentugt): i hardindum er þat geld-neytum og geld-saudum gefid.
+Lyngid ſiálft brúkaz til ellds-neytis, helſt hiá ſió-mønnum her veſtra, i ver-ſtødum þeirra: til tróds á hús, og undir ſængur i rúm (hvar til þat er þó helſt óhentugt): i hardindum er þat geld-neytum og geld-ſaudum gefid.
 
-Alsamt med þángi er þat gott at brúka, bædi undir verme-bed i gørdum, og líka saman vid hrossa-tad i bedid siálft, so þat verdi alldrei of þett.
+Alſamt med þángi er þat gott at brúka, bædi undir verme-bed i gørdum, og líka ſaman vid hroſsa-tad i bedid ſiálft, ſo þat verdi alldrei of þett.
 
-Blár litr giøriz af þessum berium, enn verdr varla fastr; norskir bændur lita døck-raudann lit, med legi þessara beria, þegar
+Blár litr giøriz af þeſsum berium, enn verdr varla faſtr; norſkir bændur lita døck-raudann lit, med legi þeſsara beria, þegar
 
 ## PDF page 136 — printed page 121
 
-þeir hafa ádr gangn vætt þat sem litaz á, i aluni, og þurkad aptr, ádr enn þeir seyda þat i beria leginum.
+þeir hafa ádr gangn vætt þat ſem litaz á, i aluni, og þurkad aptr, ádr enn þeir ſeyda þat i beria leginum.
 
-Þessi ber brúkaz almennilega, til at giøra af þeim beria-skyr, sem geymiz allann vetr, og kalla menn þat hollann mat, enn ecki berin siálf fyri sig, ef at þaug eru miøg etin eingøngu, þvi þá eru þaug hvørki gód fyri brióst ne høfud.
+Þeſsi ber brúkaz almennilega, til at giøra af þeim beria-ſkyr, ſem geymiz allann vetr, og kalla menn þat hollann mat, enn ecki berin ſiálf fyri ſig, ef at þaug eru miøg etin eingøngu, þvi þá eru þaug hvørki gód fyri brióſt ne høfud.
 
-Finnar geyma þessi ber i syru allann vetr, og brúka þaug so bædi fyri mat og dryck. Gunnerus.
+Finnar geyma þeſsi ber i ſyru allann vetr, og brúka þaug ſo bædi fyri mat og dryck. Gunnerus.
 
-Finnar láta einninn hrein-dyra miólk i hrein-dyra maga, og láta kræki-ber koma þar ofan í, geyma so i frosti, framm á vetr, høggva þá med øxum i stycki, og brydia fredid. Idem.
+Finnar láta einninn hrein-dyra miólk i hrein-dyra maga, og láta kræki-ber koma þar ofan í, geyma ſo i froſti, framm á vetr, høggva þá med øxum i ſtycki, og brydia fredid. Idem.
 
-Þá er enn nyr vidhafnar-meiri máti, at tilbúa kræki-ber, og líka fleiri ber til sælgætis. Menn taka berin hrein, meria og sprengia þaug i nockru íláti, vinda þá eda kreista løginn, i gegnum lín-dúk; þenn-
+Þá er enn nyr vidhafnar-meiri máti, at tilbúa kræki-ber, og líka fleiri ber til ſælgætis. Menn taka berin hrein, meria og ſprengia þaug i nockru íláti, vinda þá eda kreiſta løginn, i gegnum lín-dúk; þenn-
 
 ## PDF page 137 — printed page 122
 
-ann løg tekr madr, og leggr til so mørg sykur pund, sem pottar eru lagarinns: þetta lætr madr koma i ketil, og sudu þar uppá, so mikla at þyckni til qvodu, þar eptir geymiz þessi qvoda eptir þørfum.
+ann løg tekr madr, og leggr til ſo mørg ſykur pund, ſem pottar eru lagarinns: þetta lætr madr koma i ketil, og ſudu þar uppá, ſo mikla at þyckni til qvodu, þar eptir geymiz þeſsi qvoda eptir þørfum.
 
-Vínlegann dryk giøra Normenn af þessum berium med þvi móti: Menn fylla áttúng af beria legi, opna sponsid, taka þá bræd heita braud-sneid, brióta hana, og láta koma ofan um spons-holid; þá kemr ger i løginn, sem øl, og verdr dreckandi.
+Vínlegann dryk giøra Normenn af þeſsum berium med þvi móti: Menn fylla áttúng af beria legi, opna ſponsid, taka þá bræd heita braud-ſneid, brióta hana, og láta koma ofan um ſpons-holid; þá kemr ger i løginn, ſem øl, og verdr dreckandi.
 
 ### LXXXVIII. Kúa-lubbi.
 
-*Boletus bovinus, pileo hemisphærico brunneo.*
+*Boletus bovinus, pileo hemiſphærico brunneo.*
 
-Nor. Ku-Sop, Bu-Sop. Dan. Pølse.
+Nor. Ku-Sop, Bu-Sop. Dan. Pølſe.
 
-Þydsk. Sommer-Bülts, Brat-Bülts, Stein-Bülts.
+Þydſk. Sommer-Bülts, Brat-Bülts, Stein-Bülts.
 
-Þetta er einn æti-sveppr, og er talinn einn hinn besti á medal þeirra; hann hefir
+Þetta er einn æti-ſveppr, og er talinn einn hinn beſti á medal þeirra; hann hefir
 
 ## PDF page 138 — printed page 123
 
-fengid nafn af þvi, at kyr sækia miøg at hønum, og gelldaz þó af miklu áti hanns. Gunnerus.
+fengid nafn af þvi, at kyr ſækia miøg at hønum, og gelldaz þó af miklu áti hanns. Gunnerus.
 
 ### LXXXIX. Kumen.
 
@@ -1935,117 +1935,117 @@ Nor. Karve, Karve-Kaal.
 
 Dan. Kumen.
 
-Þydsk. Weisen oder Feldt-Kümmel.
+Þydſk. Weiſen oder Feldt-Kümmel.
 
-Kumen er vída ordid innlendsk her med oss, og hvar þat einu sinni umgaz, vidhelldr þat ser siálft, þvi alldrei er so grand-varlega safnad fræi þess, at ei falli nockud nidr, hvar af þat kemr upp ár eptir ár. Samt ber þat lángtum meira fræ, ef at þess rætr eru á hvøriu hausti plantadar i sundr; so þat verdi hvørki of þiett, ne annad gras fylli landid um þat: þegar nybúid er at safna fræinu, er tími at planta allar þær rætr,
+Kumen er vída ordid innlendſk her med oſs, og hvar þat einu ſinni umgaz, vidhelldr þat ſer ſiálft, þvi alldrei er ſo grand-varlega ſafnad fræi þeſs, at ei falli nockud nidr, hvar af þat kemr upp ár eptir ár. Samt ber þat lángtum meira fræ, ef at þeſs rætr eru á hvøriu hauſti plantadar i ſundr; ſo þat verdi hvørki of þiett, ne annad gras fylli landid um þat: þegar nybúid er at ſafna fræinu, er tími at planta allar þær rætr,
 
 ## PDF page 139 — printed page 124
 
-sem ei hafa borid fræ: sídan má ef vill sá kúmen-fræi ofan yfir, þat kemr upp næsta ár, enn þó ecki i blómstr; sú rót sem fræ bar, deyr á sama hausti.
+ſem ei hafa borid fræ: ſídan má ef vill ſá kúmen-fræi ofan yfir, þat kemr upp næſta ár, enn þó ecki i blómſtr; ſú rót ſem fræ bar, deyr á ſama hauſti.
 
-Fræ þessarar urtar styrkir maga, dreifir og leysir upp hvad slím þar er saman laupid, læknar innantekiur, þynnir og hreinsar blódid.
+Fræ þeſsarar urtar ſtyrkir maga, dreifir og leyſir upp hvad ſlím þar er ſaman laupid, læknar innantekiur, þynnir og hreinſar blódid.
 
-Blød þessarar urtar eru gód til salats, bædi þaug og rótin eru gód til súpu, hvort helldr hún er af kiøti eda fiski tilbúinn; enn þegar urtin fellir blómstr, er hún ecki lengr æt.
+Blød þeſsarar urtar eru gód til ſalats, bædi þaug og rótin eru gód til ſúpu, hvort helldr hún er af kiøti eda fiſki tilbúinn; enn þegar urtin fellir blómſtr, er hún ecki lengr æt.
 
-Kumen gefr gódann smeck margslags mat-vælum, so sem súpu, káli, ostum, allslags pilsum, og einkum braudi.
+Kumen gefr gódann ſmeck margſlags mat-vælum, ſo ſem ſúpu, káli, oſtum, allſlags pilſum, og einkum braudi.
 
-Brenni-vín, sem á kumeni stendr eina nótt eda lengr, er reynd gód lækning vid gulu-sótt, taki madr lítinn sopa at morgni.
+Brenni-vín, ſem á kumeni ſtendr eina nótt eda lengr, er reynd gód lækning vid gulu-ſótt, taki madr lítinn ſopa at morgni.
 
-Lítid kumen at morgni etid, er gott vid sídu-stíngi, vind-gángi, og líka and-fylu. Menn segia þat auki miólk i konu brióstum,
+Lítid kumen at morgni etid, er gott vid ſídu-ſtíngi, vind-gángi, og líka and-fylu. Menn ſegia þat auki miólk i konu brióſtum,
 
 ## PDF page 140 — printed page 125
 
-item lækni køldu-syki, steytt og so druckid i heitu øli.
+item lækni køldu-ſyki, ſteytt og ſo druckid i heitu øli.
 
-Vid heyrnar deyfu skal baka súr-braud, blandad med miklu kumeni, og leggia þat heitt vid eyrad, ellegar láta gufuna leggia i gegnum trekt uppi eyrad.
+Vid heyrnar deyfu ſkal baka ſúr-braud, blandad med miklu kumeni, og leggia þat heitt vid eyrad, ellegar láta gufuna leggia i gegnum trekt uppi eyrad.
 
-Normenn giøra saup-kál af úngu kumeni, á vorin med úngum netlu blødum saman vid, sem þeir kalla hollann mat og þægilegann. Kúmens rætur má saxa, og giøra af miólkur graut gódann og hollann.
+Normenn giøra ſaup-kál af úngu kumeni, á vorin med úngum netlu blødum ſaman vid, ſem þeir kalla hollann mat og þægilegann. Kúmens rætur má ſaxa, og giøra af miólkur graut gódann og hollann.
 
-Zinche segir ræturnar bæti øl, ef þær eru med malte til øl-gerdar brúkadar: brenni-vín af kumeni bruggad, bæti vel uppþembing, og hreinsi magann.
+Zinche ſegir ræturnar bæti øl, ef þær eru med malte til øl-gerdar brúkadar: brenni-vín af kumeni bruggad, bæti vel uppþembing, og hreinſi magann.
 
 ### XC. Kuriel.
 
 *Corallium. Cryptogamia lithophyta.*
 
-Þat er søgn manna, at kuriel eda mar-mennils smídi, á halsi borid, so at þad liggi vid bera bringu, stilli blód-slát qvenna.
+Þat er ſøgn manna, at kuriel eda mar-mennils ſmídi, á halſi borid, ſo at þad liggi vid bera bringu, ſtilli blód-ſlát qvenna.
 
 ## PDF page 141 — printed page 126
 
-Þegar þetta kuriel er malid i dupt, og inntekid, bætir þat hiart-verk, líka alla þá óreglu magans, sem kemr af súr.
+Þegar þetta kuriel er malid i dupt, og inntekid, bætir þat hiart-verk, líka alla þá óreglu magans, ſem kemr af ſúr.
 
-Med sama hætti inntekid þetta dupt, drepr og útrekr orma frá manni, stillir líf-syki, greidir hland-rás.
+Med ſama hætti inntekid þetta dupt, drepr og útrekr orma frá manni, ſtillir líf-ſyki, greidir hland-rás.
 
 ### XCI. Lamba-blómi.
 
 *Cucubalus (minor) acaulis, Silene acaulis. Decandria digynia.*
 
-Brenni-vín sett á lamba-blóma, fær bædi góda lykt og smeck, og hallda menn þat styrki hiartad, bæti brióst-veiki og hósta.
+Brenni-vín ſett á lamba-blóma, fær bædi góda lykt og ſmeck, og hallda menn þat ſtyrki hiartad, bæti brióſt-veiki og hóſta.
 
-Rót þessarar urtar kallaz hollta-rót, hún er sodin vel og lengi, fyrst i vatni sídan i miólk; verdr hún þá ætr matr, enn annars ecki, at hanns meiningu, sem hefir þetta sultarlega máltæki: flest er þat matr sem i smagann kemst, nema hollta-rótin óseydd.
+Rót þeſsarar urtar kallaz hollta-rót, hún er ſodin vel og lengi, fyrſt i vatni ſídan i miólk; verdr hún þá ætr matr, enn annars ecki, at hanns meiningu, ſem hefir þetta ſultarlega máltæki: fleſt er þat matr ſem i ſmagann kemſt, nema hollta-rótin óſeydd.
 
 ## PDF page 142 — printed page 127
 
 ### CXII. Laukr, Villi-laukr.
 
-*Allium oleraceum, Scorodoprasum. Hexandria monogynia.*
+*Allium oleraceum, Scorodopraſum. Hexandria monogynia.*
 
 Nor. Eng-Løk, vild Løk, Roalds-Løk.
 
 Sv. Eng-Løk, Hund-Løk.
 
-Þydsk. Feld-Knoblauch.
+Þydſk. Feld-Knoblauch.
 
-Þessi laukr, sem fyrst er innlendr ordinn i Bæ i Borgarfirdi, enn sídan kominn híngat vestr, og ordinn her nockud stærri i ræktadri jørd enn ádr, hefur líka náttúru ødrum laukum, enn er þó nockud daufari, og krapta minni; hann lifir úti allan vetr i klaka, enn þat giøra líka framandi laukar, med gódum atbúnadi.
+Þeſsi laukr, ſem fyrſt er innlendr ordinn i Bæ i Borgarfirdi, enn ſídan kominn híngat veſtr, og ordinn her nockud ſtærri i ræktadri jørd enn ádr, hefur líka náttúru ødrum laukum, enn er þó nockud daufari, og krapta minni; hann lifir úti allan vetr i klaka, enn þat giøra líka framandi laukar, med gódum atbúnadi.
 
-Laukr þessi læknar idra-verk og garna gaul, drepr orma i ídrum manns, ef hønum er gnyd um nafla stad; sió-mønnum er hann hollr; øllum dofnum, slen-fullum mønnum, er hann lækning og hollr i mati; mys fordaz lykt hanns.
+Laukr þeſsi læknar idra-verk og garna gaul, drepr orma i ídrum manns, ef hønum er gnyd um nafla ſtad; ſió-mønnum er hann hollr; øllum dofnum, ſlen-fullum mønnum, er hann lækning og hollr i mati; mys fordaz lykt hanns.
 
 ## PDF page 143 — printed page 128
 
-Vid bólgu, þrota, og líka vørtur, er marinn laukr gódr, og se látid salt þar med, enn þarf at endurnya, ef at vørtum skal i burtu ná.
+Vid bólgu, þrota, og líka vørtur, er marinn laukr gódr, og ſe látid ſalt þar med, enn þarf at endurnya, ef at vørtum ſkal i burtu ná.
 
-Miólk, sem þessi laukr var i sodinn, þykir gód vid uppdráttar sótt; saft hanns er látin driúpa i eyru i móti deyfu, og hliódi fyrir eyrum. Gunnerus.
+Miólk, ſem þeſsi laukr var i ſodinn, þykir gód vid uppdráttar ſótt; ſaft hanns er látin driúpa i eyru i móti deyfu, og hliódi fyrir eyrum. Gunnerus.
 
-### XCIII. Leysíngar-sly.
+### XCIII. Leyſíngar-ſly.
 
-*Byssus velutina. Cryptogamia.*
+*Byſſus velutina. Cryptogamia.*
 
 Nor. Tuft-Dæcke.
 
-Þetta græna eda bleika sly, sem siest á jørdinni, eptir nyleystann snió á vori, segia menn gott at leggia yfir heima-komu.
+Þetta græna eda bleika ſly, ſem ſieſt á jørdinni, eptir nyleyſtann ſnió á vori, ſegia menn gott at leggia yfir heima-komu.
 
-I þessu slyi er ágæt jardar friógan, þegar þat rignir ofan i rótina.
+I þeſsu ſlyi er ágæt jardar friógan, þegar þat rignir ofan i rótina.
 
-Sá fagri gul-græni litr, sem þetta sly hefur, á medan þat er vott og friótt, er efni
+Sá fagri gul-græni litr, ſem þetta ſly hefur, á medan þat er vott og friótt, er efni
 
 ## PDF page 144 — printed page 129
 
-þeirra munn-mæla, at menn kalla allt þat sem er fagur grænt, ýfia-grænt. Siá Yfiar.
+þeirra munn-mæla, at menn kalla allt þat ſem er fagur grænt, ýfia-grænt. Siá Yfiar.
 
-Lída-gras siá Ellting.
+Lída-gras ſiá Ellting.
 
-### XCIV. Lysia-gras.
+### XCIV. Lyſia-gras.
 
 *Pingvicula vulgaris. Diandria monogynia.*
 
-Nor. Tætte-Græss.
+Nor. Tætte-Græſs.
 
 Dan. Vibe-Fit, Haar-Vext.
 
-Þessi urt er grædandi, gód at legia vid sárindi barna, þeirra útbrot og óværu; þegar jurtin er i vatni sodin, og høfud barna þar med þvegid, drepr þat lys, hreinsar svørdinn, og lætr hár-vaxa.
+Þeſsi urt er grædandi, gód at legia vid ſárindi barna, þeirra útbrot og óværu; þegar jurtin er i vatni ſodin, og høfud barna þar med þvegid, drepr þat lys, hreinſar ſvørdinn, og lætr hár-vaxa.
 
-Urtin hleypir miólk, og gefr henni gulann lit; løgr sem úr þessari urt pressaz, grædir vel bólgu og sprúngur i kúa júfri.
+Urtin hleypir miólk, og gefr henni gulann lit; løgr ſem úr þeſsari urt preſsaz, grædir vel bólgu og ſprúngur i kúa júfri.
 
 ## PDF page 145 — printed page 130
 
-Seydi af urtinni drepr allslags lys, og ver líka føt fyri þeim, se þaug vætt i þvi og sídan þurkud.
+Seydi af urtinni drepr allſlags lys, og ver líka føt fyri þeim, ſe þaug vætt i þvi og ſídan þurkud.
 
-Blød urtarinnar i kiøt-súpu etin, giøra laust líf; se hún marin, sodin og i posa vidløgd er, og gott at leggia hana vid lenda-verk.
+Blød urtarinnar i kiøt-ſúpu etin, giøra lauſt líf; ſe hún marin, ſodin og i poſa vidløgd er, og gott at leggia hana vid lenda-verk.
 
-I Norvegi, Svíariki og Finn-mørk, leggia menn lysia-gras blød i miólkur syu: þegar miólkin er þar i gegnum síud, setia menn hana á afvikinn stad, tvo eda þriá daga, og lengr ef at kallt er, þá verdr miólkin þyck, enn skilr sig þó ecki i mýsu, og smackar þá vel; þetta kallaz þietta, (og lac hyperboreum); i þá miólk, sem dreckaz skal á málum, er látid nockud lítid af þessari þiettu, so at hún verdi betri og þyckri; þat er sumar-matr norskra og sænskra bænda, og þykir þeim drygindi mikil i þessari mat-skapan; þat feitasta ofan af þiettunni eta þeir vid braudi.
+I Norvegi, Svíariki og Finn-mørk, leggia menn lyſia-gras blød i miólkur ſyu: þegar miólkin er þar i gegnum ſíud, ſetia menn hana á afvikinn ſtad, tvo eda þriá daga, og lengr ef at kallt er, þá verdr miólkin þyck, enn ſkilr ſig þó ecki i mýſu, og ſmackar þá vel; þetta kallaz þietta, (og lac hyperboreum); i þá miólk, ſem dreckaz ſkal á málum, er látid nockud lítid af þeſsari þiettu, ſo at hún verdi betri og þyckri; þat er ſumar-matr norſkra og ſænſkra bænda, og þykir þeim drygindi mikil i þeſsari mat-ſkapan; þat feitaſta ofan af þiettunni eta þeir vid braudi.
 
 ## PDF page 146 — printed page 131
 
-### XCV. Lifrar-urt, med gulu blómstri.
+### XCV. Lifrar-urt, med gulu blómſtri.
 
 *Anemone hepatica. Poliandria Polygynia.*
 
@@ -2053,33 +2053,33 @@ Nor. Blaa-Simmer.
 
 Dan. Edel Lever-Urt.
 
-Þydsk. Leber-Kraut, Gülden-Klee.
+Þydſk. Leber-Kraut, Gülden-Klee.
 
-Þegar blød þessarar urtar eru sodin i þunnu øli, og þat sídan druckid, segia menn at lækni þung-lyndi, og se þetta seydi druckid qvelld og morgna, og þar at auki taki madr inn terpentin-oliu, fyrst 1 dropa, annann dag 2, og so jafnan einum fleiri, dag eptir dag, allt til þess siøunda dags, og sídan dragi jafnt af þvi adra siø daga, til þess þá er ecki tekinn nema einn droppi, þá segiz Riddarinn von Linne læknad hafa einn mann, sem lengi hafdi þiádst af milltis-syki.
+Þegar blød þeſsarar urtar eru ſodin i þunnu øli, og þat ſídan druckid, ſegia menn at lækni þung-lyndi, og ſe þetta ſeydi druckid qvelld og morgna, og þar at auki taki madr inn terpentin-oliu, fyrſt 1 dropa, annann dag 2, og ſo jafnan einum fleiri, dag eptir dag, allt til þeſs ſiøunda dags, og ſídan dragi jafnt af þvi adra ſiø daga, til þeſs þá er ecki tekinn nema einn droppi, þá ſegiz Riddarinn von Linne læknad hafa einn mann, ſem lengi hafdi þiádſt af milltis-ſyki.
 
 ## PDF page 147 — printed page 132
 
-Þessi urt finst ymist med hvítu eda gulu blómstri, enn her vestra hefi eg alldrei sied hana, nema med hvítu.
+Þeſsi urt finſt ymiſt med hvítu eda gulu blómſtri, enn her veſtra hefi eg alldrei ſied hana, nema med hvítu.
 
-### XCVI. Lifrar urt med hvítu blómstri.
+### XCVI. Lifrar urt med hvítu blómſtri.
 
-*Parnassia palustris, Hepatica alba. Polyandria Polygynia.*
+*Parnaſſia paluſtris, Hepatica alba. Polyandria Polygynia.*
 
-Nor. Høst Simmer, Mariæ Senge-baand.
+Nor. Høſt Simmer, Mariæ Senge-baand.
 
-Dan. Hvid Lever-Urt, Lever-Blomster.
+Dan. Hvid Lever-Urt, Lever-Blomſter.
 
-Þydsk. Leber-Blumlein, Studenten-Røßlein.
+Þydſk. Leber-Blumlein, Studenten-Røßlein.
 
-Þessi urt grædir útvortis, marin og vidløgd med feiti, þúng-lyndi læknar hún, nærri so vel sem hin gulla lifrar-urt; øl seydi af henni, læknar lifrar veiki, líka hiart-verk og qvef.
+Þeſsi urt grædir útvortis, marin og vidløgd med feiti, þúng-lyndi læknar hún, nærri ſo vel ſem hin gulla lifrar-urt; øl ſeydi af henni, læknar lifrar veiki, líka hiart-verk og qvef.
 
-Løgr hennar er augum skadlegr; fávís madr her vestra bar i augu ser þennann løg, vid sión-depru, eptir rádum einhvers síns líka, og var þar af nærri blindr nockra
+Løgr hennar er augum ſkadlegr; fávís madr her veſtra bar i augu ſer þennann løg, vid ſión-depru, eptir rádum einhvers ſíns líka, og var þar af nærri blindr nockra
 
 ## PDF page 148 — printed page 133
 
-stund þar eptir, enn hønum batnadi þegar hann hætti þar vid aptr, og brúkadi eckert vid augum.
+ſtund þar eptir, enn hønum batnadi þegar hann hætti þar vid aptr, og brúkadi eckert vid augum.
 
-Lín-arbi siá Arbi.
+Lín-arbi ſiá Arbi.
 
 ### XCVII. Lións-lappi, Lións-lumma.
 
@@ -2087,77 +2087,77 @@ Lín-arbi siá Arbi.
 
 Nor. Field-Kaape.
 
-Þydsk. Berg-Sinau, Steen-Sinau, Löwen-Fuß.
+Þydſk. Berg-Sinau, Steen-Sinau, Löwen-Fuß.
 
-Þessi urt hefur sømu verkan, sem Máriu-stackr; þegar hún er druckin, sem thee, dregr hún saman, og læknar líf-syki.
+Þeſsi urt hefur ſømu verkan, ſem Máriu-ſtackr; þegar hún er druckin, ſem thee, dregr hún ſaman, og læknar líf-ſyki.
 
-Hún hefur fimm lauf silfur-lit nedan, þar sem hún hefur leir-jørd; annars er hún jafn-lit ofan og nedan; þetta skrifa norskir menn: enn her vestra hefi og gætt at jard-veg þar sem hún vex, og hefur hún her silfr-lit nedan, þar sem eg get ei fundid annad enn eitt saman malar griót.
+Hún hefur fimm lauf ſilfur-lit nedan, þar ſem hún hefur leir-jørd; annars er hún jafn-lit ofan og nedan; þetta ſkrifa norſkir menn: enn her veſtra hefi og gætt at jard-veg þar ſem hún vex, og hefur hún her ſilfr-lit nedan, þar ſem eg get ei fundid annad enn eitt ſaman malar griót.
 
 ## PDF page 149 — printed page 134
 
-Urtin þurkud og smá steytt i dupt, læknar líf syki barna, se þeim þat dupt inngefid.
+Urtin þurkud og ſmá ſteytt i dupt, læknar líf ſyki barna, ſe þeim þat dupt inngefid.
 
-Løgr hennar eda vatn af henni brent, er gott at þvo med opin sár og skeidur; sídan væta dúk i sama legi og leggia hann utan-yfir, hreinsar bædi og grædir.
+Løgr hennar eda vatn af henni brent, er gott at þvo med opin ſár og ſkeidur; ſídan væta dúk i ſama legi og leggia hann utan-yfir, hreinſar bædi og grædir.
 
-Sárindi i qverkum med bólgu læknar þessi løgr, þegar hann er skoladr þar um, edr urtin etin. Secret. Olavius segir þat og.
+Sárindi i qverkum med bólgu læknar þeſsi løgr, þegar hann er ſkoladr þar um, edr urtin etin. Secret. Olavius ſegir þat og.
 
-Lións-tenn siá Fífíll.
+Lións-tenn ſiá Fífíll.
 
-### XCVIII. Litunar-mosi.
+### XCVIII. Litunar-moſi.
 
 *Lichen, Saxatilis imbricatus. Cryptogamia.*
 
-Nor. Steen-Mose, Farve Mose, Kork-Mose, Graa-Kork.
+Nor. Steen-Moſe, Farve Moſe, Kork-Moſe, Graa-Kork.
 
-Þessi mosi brúkaz i Norvegi, líka sem her á landi, at lita raud-brúnt, Norskir brúka þar med birke-børk, ellegar og so vidar mosa, verdr þat fastr litr.
+Þeſsi moſi brúkaz i Norvegi, líka ſem her á landi, at lita raud-brúnt, Norſkir brúka þar med birke-børk, ellegar og ſo vidar moſa, verdr þat faſtr litr.
 
 ## PDF page 150 — printed page 135
 
-### XCIX. Annar Litunar-mosi.
+### XCIX. Annar Litunar-moſi.
 
-*Lichen leprosus, flavescens mappam referens.*
+*Lichen leproſus, flaveſcens mappam referens.*
 
-Þessi mosi er gult, kallaz Lichen Geographicus; hann finst á klettum, med svørtum línum og strikum, og þvi hefur von Linne gefid hønum áminst nafn; i Norvegi brúkaz hann til at lita gult.
+Þeſsi moſi er gult, kallaz Lichen Geographicus; hann finſt á klettum, med ſvørtum línum og ſtrikum, og þvi hefur von Linne gefid hønum áminſt nafn; i Norvegi brúkaz hann til at lita gult.
 
-### C. Þridie Litunar-mosi.
+### C. Þridie Litunar-moſi.
 
-*Lichen crustaceus, ex albido virescens, scutellis flavescentibus.*
+*Lichen cruſtaceus, ex albido vireſcens, ſcutellis flaveſcentibus.*
 
 Nor. Hvid-Blik, Hvid-Kork.
 
-Þetta er hvítr mosi, og litar þó raudr; menn skafa hann af steinum med knífi, þegar rignt hefur, sídan skola menn hann i vatni, þar eptir leggia menn hann i keitu, so hann gángi, og so stendr hann i 14 daga: sídan
+Þetta er hvítr moſi, og litar þó raudr; menn ſkafa hann af ſteinum med knífi, þegar rignt hefur, ſídan ſkola menn hann i vatni, þar eptir leggia menn hann i keitu, ſo hann gángi, og ſo ſtendr hann i 14 daga: ſídan
 
 ## PDF page 151 — printed page 136
 
-taka menn hann og sióda med tøyinu, sem lita skal; liturinn verdr sæmilega fagr, enn lysiz vid sól-skin. Von Aphelen.
+taka menn hann og ſióda med tøyinu, ſem lita ſkal; liturinn verdr ſæmilega fagr, enn lyſiz vid ſól-ſkin. Von Aphelen.
 
-### CI. Loka-siódr.
+### CI. Loka-ſiódr.
 
-*Rhinanthus, Crista galli, Alectorolophus. Didynamia Angiospermia.*
+*Rhinanthus, Criſta galli, Alectorolophus. Didynamia Angioſpermia.*
 
 Nor. Strangle-Græs, Kangle-Græs, Slotre-Kall, Soud-Svelte.
 
-Dan. Hane-Kam, Rassel.
+Dan. Hane-Kam, Raſſel.
 
-Þydsk. Taschen-Kraut, Hanen-Kam, Klaffer.
+Þydſk. Taſchen-Kraut, Hanen-Kam, Klaffer.
 
-Seydi af þessari urt má drecka vid hósta; líka segia menn gott, at þvo i þvi døpur augu.
+Seydi af þeſsari urt má drecka vid hóſta; líka ſegia menn gott, at þvo i þvi døpur augu.
 
-Þá kalla menn tíma at byria slátt, þegar fræin taka til at strangla i loka-siódnum.
+Þá kalla menn tíma at byria ſlátt, þegar fræin taka til at ſtrangla i loka-ſiódnum.
 
-Þydskir eta þessa urt únga á vori, saman vid kál, edr annad urta muss; fræ hennar
+Þydſkir eta þeſsa urt únga á vori, ſaman vid kál, edr annad urta muſſ; fræ hennar
 
 ## PDF page 152 — printed page 137
 
-brúka þeir og so til matar; þat sama hallda þeir einninn gott vid blód-sótt og gulu.
+brúka þeir og ſo til matar; þat ſama hallda þeir einninn gott vid blód-ſótt og gulu.
 
-### CII. Loka-sióds brodir.
+### CII. Loka-ſióds brodir.
 
-*Bartsia alpina. Didynamia. Angiospermia.*
+*Bartſia alpina. Didynamia. Angioſpermia.*
 
-Þessi urt et grædandi og barkandi, bædi útvortis og innvortis; hefur þar at auki vidlíka verkan og loka-siódurinn.
+Þeſsi urt et grædandi og barkandi, bædi útvortis og innvortis; hefur þar at auki vidlíka verkan og loka-ſiódurinn.
 
-### CIII. Lúnga-mosi.
+### CIII. Lúnga-moſi.
 
 *Lichen pulmonarius foliaceus. Cryptogamia.*
 
@@ -2165,53 +2165,53 @@ Nor. Lunge-Never.
 
 Dan. Lunge-Urt, grøn Lunge-Urt.
 
-Þydsk. Baum-Lungen-Kraut.
+Þydſk. Baum-Lungen-Kraut.
 
-Þessi græni mosi vex utan á birki-berki, liós og nockud lodinn nedan undir. Mýsa, sem hann er sodinn i, er halldin gód, vid
+Þeſsi græni moſi vex utan á birki-berki, liós og nockud lodinn nedan undir. Mýſa, ſem hann er ſodinn i, er halldin gód, vid
 
 ## PDF page 153 — printed page 138
 
-kaunum og kláda, líka verkar hann sama, þegar hann er þurkadr og malinn i dupt; hann er opt reyndr at vera gódr vid gulu-sótt; og þegar qvik-fenadr fær mikinn hósta, hella sænskir bændur seydi af hønum ofan i penninginn.
+kaunum og kláda, líka verkar hann ſama, þegar hann er þurkadr og malinn i dupt; hann er opt reyndr at vera gódr vid gulu-ſótt; og þegar qvik-fenadr fær mikinn hóſta, hella ſænſkir bændur ſeydi af hønum ofan i penninginn.
 
-### CIV. Lúsa-jurt.
+### CIV. Lúſa-jurt.
 
-*Pedicularis palustris, Caule ramoso. Flammea. Didynamia. Angiospermia.*
+*Pedicularis paluſtris, Caule ramoſo. Flammea. Didynamia. Angioſpermia.*
 
-Nor. Myrklæg, Frier-Græs, Luse Græs.
+Nor. Myrklæg, Frier-Græs, Luſe Græs.
 
-Dan. Enge-Trold, stor Luse-Urt, Trold-Urt.
+Dan. Enge-Trold, ſtor Luſe-Urt, Trold-Urt.
 
-Þydsk. Rödel, Laus-Kraut.
+Þydſk. Rödel, Laus-Kraut.
 
-Þessi Urt hallda menn giøri kúm líf-syki eda blód-sótt, enn ám vats-sótt, rádleggr Gunnerus Biskup þar í móti, at gefa peningnum inn barkandi urtir eda rætr, so sem Tormentillu rót og þessháttar.
+Þeſsi Urt hallda menn giøri kúm líf-ſyki eda blód-ſótt, enn ám vats-ſótt, rádleggr Gunnerus Biſkup þar í móti, at gefa peningnum inn barkandi urtir eda rætr, ſo ſem Tormentillu rót og þessháttar.
 
-Lúsa-lyng siá Kræki-beria lyng.
+Lúſa-lyng ſiá Kræki-beria lyng.
 
 ## PDF page 154 — printed page 139
 
 ### CV. Lykills-urt.
 
-*Bellis, Flore rubro cæruleo perennis. Syngenesia Polygamia.*
+*Bellis, Flore rubro cæruleo perennis. Syngeneſia Polygamia.*
 
-Nor. Tusind Fryd.
+Nor. Tuſind Fryd.
 
-Þydsk Tausendschön, Zeitlosen.
+Þydſk Tauſendſchön, Zeitloſen.
 
 Sv. Pyrter, Fule-Lius.
 
-Þessi urt er grædandi og barkandi, gód vid kølldu-syki, og líka hýr tída-føll, er þá druckid seydi hennar.
+Þeſsi urt er grædandi og barkandi, gód vid kølldu-ſyki, og líka hýr tída-føll, er þá druckid ſeydi hennar.
 
-Nafnid hefur þessi jurt fengid, i fyrri tíd, af þvi at þiófar meintu hana duga i lykills-stad, at opna hyrdslur manna, enn þeir mega nú ølldúngis ørvænta ser þeirra nytia, af þessari sem ødrum urtum, og láta ser nægia þacklætid sem þeir fá, fyri þat þeir hafa gefid urtinni kenningar nafn.
+Nafnid hefur þeſsi jurt fengid, i fyrri tíd, af þvi at þiófar meintu hana duga i lykills-ſtad, at opna hyrdſlur manna, enn þeir mega nú ølldúngis ørvænta ſer þeirra nytia, af þeſsari ſem ødrum urtum, og láta ſer nægia þacklætid ſem þeir fá, fyri þat þeir hafa gefid urtinni kenningar nafn.
 
-Þessi urt er søgd gód, at hreinsa og lækna lifur, lúngu, millte, brióst og innan kostad; med henni lækna menn hard-lífi barna,
+Þeſsi urt er ſøgd gód, at hreinſa og lækna lifur, lúngu, millte, brióſt og innan koſtad; med henni lækna menn hard-lífi barna,
 
 ## PDF page 155 — printed page 140
 
 þvi þau laxera af henni; útvortis vidløgd, kælir hún, bleytir mykir og grædir.
 
-Lækia-sóley siá Hóf-blaka.
+Lækia-ſóley ſiá Hóf-blaka.
 
-### CVI. Madra, med gulu blómstri.
+### CVI. Madra, med gulu blómſtri.
 
 *Galium vel Gallium verum, flore luteo. Tetandria Monogynia.*
 
@@ -2219,25 +2219,25 @@ Nor. Mour, guul Mour, Jomfru Mariæ Seng-Foor.
 
 Dan. Klammer-Urt.
 
-Þydsk. Meyer-Kraut, Unser Frauen Bett-Stroh.
+Þydſk. Meyer-Kraut, Unſer Frauen Bett-Stroh.
 
-Þessi jurt stillir blód-rás, se hún þurkud og malinn, enn duptid látid koma i undina; hún er og so gód at leggia vid bruna sár.
+Þeſsi jurt ſtillir blód-rás, ſe hún þurkud og malinn, enn duptid látid koma i undina; hún er og ſo gód at leggia vid bruna ſár.
 
-Bædi løgr og seydi af þessari urt, er gott at bera á lúna limi og veikar sinar; líka má sióda urtina i smiøri, og smyria med þvi sama.
+Bædi løgr og ſeydi af þeſsari urt, er gott at bera á lúna limi og veikar ſinar; líka má ſióda urtina i ſmiøri, og ſmyria med þvi ſama.
 
 ## PDF page 156 — printed page 141
 
-Sie mødru blómstr sodid i miólk þeirri, sem ostr skal af giøraz, þá verdr hann þar af meyrr og fagr gulr, menn segia og so at miólkin hlaupi þá betr, og osturinn verdi stærri. Gunnerus.
+Sie mødru blómſtr ſodid i miólk þeirri, ſem oſtr ſkal af giøraz, þá verdr hann þar af meyrr og fagr gulr, menn ſegia og ſo at miólkin hlaupi þá betr, og oſturinn verdi ſtærri. Gunnerus.
 
-Hófleg lykt af mødru er þægileg, enn óþægileg se ofmikid er af henni, hún gefr mesta lykt i þyck-vidri eda regni.
+Hófleg lykt af mødru er þægileg, enn óþægileg ſe ofmikid er af henni, hún gefr meſta lykt i þyck-vidri eda regni.
 
-Mødru-blómstr litar gult, enn mødru rætr raudt; Kalm kennir atferdina; hann segir so: mødru rætr takaz á hausti eda vori, þær hreinsaz, þurkaz og malaz til miøls, þar vid bætiz malad malt edr øl, þá leggia menn nockud af þessu miøli á pott-botninn, þá lag af ullinni sem litaz á, sídan aptr miølid og annad ullar lag, og þetta so lengi, sem efni eru til, og potturinn helldr; þetta allt er sodid saman einn tíma, eda mest hálft dags mark, þar eptir er ullar verkid tekid upp, þvedid og þurkad; þat sem ádr var hvítt, verdr liós-raudt, hitt sem gult var, verdr fagur raudr; jafn-vegi skal vera róta miølid og ullin.
+Mødru-blómſtr litar gult, enn mødru rætr raudt; Kalm kennir atferdina; hann ſegir ſo: mødru rætr takaz á hauſti eda vori, þær hreinſaz, þurkaz og malaz til miøls, þar vid bætiz malad malt edr øl, þá leggia menn nockud af þeſsu miøli á pott-botninn, þá lag af ullinni ſem litaz á, ſídan aptr miølid og annad ullar lag, og þetta ſo lengi, ſem efni eru til, og potturinn helldr; þetta allt er ſodid ſaman einn tíma, eda meſt hálft dags mark, þar eptir er ullar verkid tekid upp, þvedid og þurkad; þat ſem ádr var hvítt, verdr liós-raudt, hitt ſem gult var, verdr fagur raudr; jafn-vegi ſkal vera róta miølid og ullin.
 
 ## PDF page 157 — printed page 142
 
-Hvar madran er mikil i beitar landi, qvarta konur at miólk vili strax hlaupa, og er þat nátturleg verkann mødrunnar.
+Hvar madran er mikil i beitar landi, qvarta konur at miólk vili ſtrax hlaupa, og er þat nátturleg verkann mødrunnar.
 
-### CVII. Madra, med hvítu blómstri.
+### CVII. Madra, med hvítu blómſtri.
 
 *Galium boreale. Tetrandria Monogynia.*
 
@@ -2245,55 +2245,55 @@ Nor. Hvid Mour, Taag Nilde, Fægri.
 
 Dan. Glat Enge-Røde.
 
-Þydsk. Woll-Stroh.
+Þydſk. Woll-Stroh.
 
-Þessi madra brúkaz til litunar, eins og hin; þat sem ádr var litad gult med jafna, eda birki-laufi, lita Svíar og Normenn raudt, úr rótum þessarar mødru, med sømu atferd og ádr er sagt um gulu mødru ræturnar, fá þeir þá fastann og gódann lit.
+Þeſsi madra brúkaz til litunar, eins og hin; þat ſem ádr var litad gult med jafna, eda birki-laufi, lita Svíar og Normenn raudt, úr rótum þeſsarar mødru, med ſømu atferd og ádr er ſagt um gulu mødru ræturnar, fá þeir þá faſtann og gódann lit.
 
-Til at fægia og skygna med, má þessa mødru brúka, nær hún er vel þurr, allt eins og ellting.
+Til at fægia og ſkygna med, má þeſsa mødru brúka, nær hún er vel þurr, allt eins og ellting.
 
-Her vex hvít madra í magri jørd; hin vill gøda feitari, og er sú nær þvi búinn ad
+Her vex hvít madra í magri jørd; hin vill gøda feitari, og er ſú nær þvi búinn ad
 
 ## PDF page 158 — printed page 143
 
-fylla alla urta-gards veggi mínna innan til, enn sú hvíta helldr ser vid hinn þurra og magra skelia sand, lítid jard-blandinn.
+fylla alla urta-gards veggi mínna innan til, enn ſú hvíta helldr ſer vid hinn þurra og magra ſkelia ſand, lítid jard-blandinn.
 
 ### CVIII. Mar-hálmr.
 
-*Zostera marina, Alga vitriariorum, Ruppia alga graminea. Gynandria, Polyandria.*
+*Zoſtera marina, Alga vitriariorum, Ruppia alga graminea. Gynandria, Polyandria.*
 
 Nor. Marhælm, Aale-Græs,
 
 Dan. Strand-Græs, gemeen Tang-Bendel.
 
-Þydsk. Meer-Graß.
+Þydſk. Meer-Graß.
 
-Þessi urt finnst i fiarda botnum, hvar leir er, og líka ber þat vid, hún finst i støduvøtnum.
+Þeſsi urt finnſt i fiarda botnum, hvar leir er, og líka ber þat vid, hún finſt i ſtøduvøtnum.
 
-Mar-hálmr et gott nauta fódr, og líka sækia þaug miøg at hønum; þegar hann er þurr má hann brúka sem sly, at stappa rifur med.
+Mar-hálmr et gott nauta fódr, og líka ſækia þaug miøg at hønum; þegar hann er þurr má hann brúka ſem ſly, at ſtappa rifur med.
 
 ## PDF page 159 — printed page 144
 
-Bædi hestar og saud-fe eta giarnann mar-hálm. Gunnerus biskup segiz hafa þeckt bónda nockurn i Norvegi, sem i fódur-ecklu, þegar fe hanns brádhúngradi, og var ordid so dregid, at þat lá á hniánum, hafi reynt allt þara kyn at gefa þvi, þángat til hann gaf þvi seinast mar-hálm; sídan hellt hann þvi øllu, so þat dróst framm.
+Bædi heſtar og ſaud-fe eta giarnann mar-hálm. Gunnerus biſkup ſegiz hafa þeckt bónda nockurn i Norvegi, ſem i fódur-ecklu, þegar fe hanns brádhúngradi, og var ordid ſo dregid, at þat lá á hniánum, hafi reynt allt þara kyn at gefa þvi, þángat til hann gaf þvi ſeinaſt mar-hálm; ſídan hellt hann þvi øllu, ſo þat dróſt framm.
 
 ### CIX. Mari-Kiarni.
 
-*Fucus penniformis, Costa intermedia cauleqve eduli. Cryptogamia.*
+*Fucus penniformis, Coſta intermedia cauleqve eduli. Cryptogamia.*
 
-Þessi sióar ávøxtr, er halldinn bestr, af øllum æti-þara tegundum, þvi hann er bædi þeirra meyrastr, og smek beztr: hann er matbúinn, sem æti-þáng, er sídar mun sagt verda; nedri partr mari-kiarnans er kalladr bialla, og er hún etin tilbúin sem hann: og einstaka menn eta þennann sió-
+Þeſsi ſióar ávøxtr, er halldinn beſtr, af øllum æti-þara tegundum, þvi hann er bædi þeirra meyraſtr, og ſmek beztr: hann er matbúinn, ſem æti-þáng, er ſídar mun ſagt verda; nedri partr mari-kiarnans er kalladr bialla, og er hún etin tilbúin ſem hann: og einſtaka menn eta þennann ſió-
 
 ## PDF page 160 — printed page 145
 
-vøxt hráann strax i fiørunni, og kalla þeir þat at nógu gott.
+vøxt hráann ſtrax i fiørunni, og kalla þeir þat at nógu gott.
 
 ### CX. Mariu-grøs.
 
-*Lichen nivalis, sinubus dædaleis Cryptogamia.*
+*Lichen nivalis, ſinubus dædaleis Cryptogamia.*
 
-Þessi grøs eru smærri enn fialla-grøs, og líka smærri enn hrein-dyra mosi, enn eru at øllu hønum lík, þaug þurfa mikla sudu, og nær þaug fá hana, eru þaug vel æt, og þá eru þaug halldin holl brióst-veikum mønnum; þaug eru fagr-liós-gul, og fallegust allra þess háttar grasa-kynia; mariu-grøs og trølla grøs, eru hellst audþeckt frá hreina mosa af þvi, at þaug vaxa i bløku formi opin, enn hann vex upp holr innann, og sívalr i greinum, enn á lit þessara tegunda er ei mikill munr.
+Þeſsi grøs eru ſmærri enn fialla-grøs, og líka ſmærri enn hrein-dyra moſi, enn eru at øllu hønum lík, þaug þurfa mikla ſudu, og nær þaug fá hana, eru þaug vel æt, og þá eru þaug halldin holl brióſt-veikum mønnum; þaug eru fagr-liós-gul, og falleguſt allra þeſs háttar graſa-kynia; mariu-grøs og trølla grøs, eru hellſt audþeckt frá hreina moſa af þvi, at þaug vaxa i bløku formi opin, enn hann vex upp holr innann, og ſívalr i greinum, enn á lit þeſsara tegunda er ei mikill munr.
 
 ## PDF page 161 — printed page 146
 
-### CXI. Mariu-stackr.
+### CXI. Mariu-ſtackr.
 
 *Alchemilla vulgaris. Tetrandria Monogynia.*
 
@@ -2301,49 +2301,49 @@ Nor. Kaape-Græs, Mari-Kaape.
 
 Dan. Løve-Fod, Sinov.
 
-Þydsk. Marien-Mantel, Löwen-Fuß, Unser lieben Frauen Nacht-Mantel.
+Þydſk. Marien-Mantel, Löwen-Fuß, Unſer lieben Frauen Nacht-Mantel.
 
-Þessi jurt er gód at græda og hreinsa sár, bædi marinn vidløgd, og líka seydi af henni til sín tekid; þat stillir blód-lát allt, bædi ofan og nedan frá, styrkir friósemi.
+Þeſsi jurt er gód at græda og hreinſa ſár, bædi marinn vidløgd, og líka ſeydi af henni til ſín tekid; þat ſtillir blód-lát allt, bædi ofan og nedan frá, ſtyrkir frióſemi.
 
-Brióst qvenna þar i þvegin, verda føst og þrístin, se lagdr vøtur klútr i þessu seydi þar yfir.
+Brióſt qvenna þar i þvegin, verda føſt og þríſtin, ſe lagdr vøtur klútr i þeſsu ſeydi þar yfir.
 
-Urtin er barkandi, og þó alment halldin besta miólkur urt fyri kyr, eins og lións-lappinn.
+Urtin er barkandi, og þó alment halldin beſta miólkur urt fyri kyr, eins og lións-lappinn.
 
-Se þessi urt sodin i miólk, og sú miólk druckin, segia menn þat hollt qvidslitnum mønnum, til at græda þá. Gunnerus.
+Se þeſsi urt ſodin i miólk, og ſú miólk druckin, ſegia menn þat hollt qvidſlitnum mønnum, til at græda þá. Gunnerus.
 
 ## PDF page 162 — printed page 147
 
-Bædi yfir opin kaun og meinsemdir, líka bólgu, og þar sem verkurinn er undir, er gott at leggia marinn mariu-stack, þat grædir, mykir og stillir verkinn.
+Bædi yfir opin kaun og meinſemdir, líka bólgu, og þar ſem verkurinn er undir, er gott at leggia marinn mariu-ſtack, þat grædir, mykir og ſtillir verkinn.
 
-Menn hafa sagt mer, at þessa urt megi i barkar stad brúka, til at rækta skinn; undir þófa, á meiddum hesti hefi eg vitad hana til gagns brúkada.
+Menn hafa ſagt mer, at þeſsa urt megi i barkar ſtad brúka, til at rækta ſkinn; undir þófa, á meiddum heſti hefi eg vitad hana til gagns brúkada.
 
 ### CXII. Mariu-vøndr.
 
-*Gentiana autumnalis, nivalis, campestris. Corolla hypocrateriforma. Pentandria Digynia.*
+*Gentiana autumnalis, nivalis, campeſtris. Corolla hypocrateriforma. Pentandria Digynia.*
 
 Nor. Sting-Græs, Hol-Græs.
 
 Dan. Liden Entian.
 
-Þessi urt hefur lángt og mikid blátt blómstr, þat er og til, at hún finniz med hvítu blómstri.
+Þeſsi urt hefur lángt og mikid blátt blómſtr, þat er og til, at hún finniz med hvítu blómſtri.
 
-Henni er eignadr kraptr i móti rotnan og eitri. Normenn sióda urtina i øli, og
+Henni er eignadr kraptr i móti rotnan og eitri. Normenn ſióda urtina i øli, og
 
 ## PDF page 163 — printed page 148
 
-drecka seydid vid taki og sídu-stíng: Svíar giøra hid sama, nema þeir brúka vín fyrir øl.
+drecka ſeydid vid taki og ſídu-ſtíng: Svíar giøra hid ſama, nema þeir brúka vín fyrir øl.
 
-Urtin vex her i sendnu þurr-lendi, med myrk-bláu blómstri.
+Urtin vex her i ſendnu þurr-lendi, med myrk-bláu blómſtri.
 
-Marmennills-smídi siá Kuriel.
+Marmennills-ſmídi ſiá Kuriel.
 
-### CXIII. Marmennills-þari. (Hvitt þursa skegg.)
+### CXIII. Marmennills-þari. (Hvitt þurſa ſkegg.)
 
 *Corallina officinarum. Cryptogamia Lithophyta.*
 
-Þydsk. Corallen-Moos.
+Þydſk. Corallen-Moos.
 
-Þessi þari má brúkaz, eins og kuriel; hann er og so malinn i smátt dupt, til at húda málma med, enn þó hellst silfur.
+Þeſsi þari má brúkaz, eins og kuriel; hann er og ſo malinn i ſmátt dupt, til at húda málma med, enn þó hellſt ſilfur.
 
 ### CXIV. Mar-þrádr.
 
@@ -2351,97 +2351,97 @@ Marmennills-smídi siá Kuriel.
 
 Nor. Slínta Sól.
 
-Af þvi at þetta ormióa þáng fúnar so fliótt i sundr i moldinni, er þat flestu ødru
+Af þvi at þetta ormióa þáng fúnar ſo fliótt i ſundr i moldinni, er þat fleſtu ødru
 
 ## PDF page 164 — printed page 149
 
-hentugra at jafna þvi i sádreiti, sem kyrrir eiga at standa til annars árs; þó er mar-þrádurinn enn betri, til at vefia um urtir og tre á vetrum, at veria þaug frosti.
+hentugra at jafna þvi i ſádreiti, ſem kyrrir eiga at ſtanda til annars árs; þó er mar-þrádurinn enn betri, til at vefia um urtir og tre á vetrum, at veria þaug froſti.
 
-Meistara-urt, siá Sæ-hvønn.
+Meiſtara-urt, ſiá Sæ-hvønn.
 
-### CXV. Mela-sól.
+### CXV. Mela-ſól.
 
 *Papaver alpinum. Polyandria Monogynia.*
 
 Nor. Fiell-Valmue.
 
-Þessi urt segia menn hafi svæfandi krapt; blómstur hennar, sem legid hafa nockra stund i sterku víni, eru halldin gód vid brióst-veiki, hreinsa þyckt blód og gruggugt, stilla tak og ofmikil blód-lát.
+Þeſsi urt ſegia menn hafi ſvæfandi krapt; blómſtur hennar, ſem legid hafa nockra ſtund i ſterku víni, eru halldin gód vid brióſt-veiki, hreinſa þyckt blód og gruggugt, ſtilla tak og ofmikil blód-lát.
 
-Vid høfud-verk leggia menn ny blómstur þessarar urtar á ennid og gagn-augun.
+Vid høfud-verk leggia menn ny blómſtur þeſsarar urtar á ennid og gagn-augun.
 
 ## PDF page 165 — printed page 150
 
 ### CXVI. Melr.
 
-*Grundo arenaria, Elymus arenarius. Gramen spicatum secalinum Triandria. Digynia.*
+*Grundo arenaria, Elymus arenarius. Gramen ſpicatum ſecalinum Triandria. Digynia.*
 
 Nor. Strand-Rug, Søe-Rug, Sand-Havre.
 
 Dan. Blaalig Hvede-Græs.
 
-Mel-kornid er til matar brúkad, hellst austr á landi; enn her fær þat ei árlega full ordinn og hardann kiarna, og alldrei fyrr enn i October mánadi, optast nálægt vetr-nóttum.
+Mel-kornid er til matar brúkad, hellſt auſtr á landi; enn her fær þat ei árlega full ordinn og hardann kiarna, og alldrei fyrr enn i October mánadi, optaſt nálægt vetr-nóttum.
 
-Hann er besta gras at festa fok sandinn, vegna hanns laungu róta og þeirra mørgu smá hnúda, sem þar eru á, (Testiculos granulosos) þeir hafa allir friósemi i ser, og þar af vex hann árlega, þó hann se sleginn.
+Hann er beſta gras at feſta fok ſandinn, vegna hanns laungu róta og þeirra mørgu ſmá hnúda, ſem þar eru á, (Teſticulos granuloſos) þeir hafa allir frióſemi i ſer, og þar af vex hann árlega, þó hann ſe ſleginn.
 
-Melr er her af øllum halldinn besta nauta fódr, og þá allra hellst, þegar hann
+Melr er her af øllum halldinn beſta nauta fódr, og þá allra hellſt, þegar hann
 
 ## PDF page 166 — printed page 151
 
-er sleginn i grænu axí, og þá er hann líka gott miólkur hey.
+er ſleginn i grænu axí, og þá er hann líka gott miólkur hey.
 
-Vili madr sá mel-fræi, i fok-sand, þá safna menn þvi um vetur nætr, þegar þat er komid undir at falla siálft; enn þat hardnar máske fyrr enn her, þar sem er betri afstada og sól-far. Strax sem þaug fræ eru tekin, sá menn þeim þar sem hentar; enn med einhveriu móti verdr so um at búa, at vindurinn beri ecki allt i burtu med ser aftr á vetri.
+Vili madr ſá mel-fræi, i fok-ſand, þá ſafna menn þvi um vetur nætr, þegar þat er komid undir at falla ſiálft; enn þat hardnar máſke fyrr enn her, þar ſem er betri afſtada og ſól-far. Strax ſem þaug fræ eru tekin, ſá menn þeim þar ſem hentar; enn med einhveriu móti verdr ſo um at búa, at vindurinn beri ecki allt i burtu med ſer aftr á vetri.
 
-Her á bæ hefur eg þanninn sád mel-fræi, i øndverdum November, kom þat upp næsta ár lítid og lágt; enn á þridia ári kom þat fyrst i ax, þvi þá hafdi þat fengid i jørdinni sína frió-hnúda, og sídan er þat betr komid i betra stad, þvi nú hefur þat ríflega tólfstúng gódrar jardar saman vid sandinn, og vex stærra og kiarna meira, enn i berum sandinum
+Her á bæ hefur eg þanninn ſád mel-fræi, i øndverdum November, kom þat upp næſta ár lítid og lágt; enn á þridia ári kom þat fyrſt i ax, þvi þá hafdi þat fengid i jørdinni ſína frió-hnúda, og ſídan er þat betr komid i betra ſtad, þvi nú hefur þat ríflega tólfſtúng gódrar jardar ſaman vid ſandinn, og vex ſtærra og kiarna meira, enn i berum ſandinum
 
-Dynur á hesta, og þvøgur fyri mat-selur, at hreinsa ilát, giøraz hentuglega af mel-
+Dynur á heſta, og þvøgur fyri mat-ſelur, at hreinſa ilát, giøraz hentuglega af mel-
 
 ## PDF page 167 — printed page 152
 
 mel-rótum. Taugir má líka af þeim giøra.
 
-Her vestra fylla menn gættir á utihúsum med mel-tágir, sem menn vilia veria snió, enn ecki súg-vindi, at komaz inn i geymslu hús; dugir sami melr mørg ár til þess, þegar hann er tekinn úr gættum hvort vor, og geimdr so þurr til næsta hausts.
+Her veſtra fylla menn gættir á utihúſum med mel-tágir, ſem menn vilia veria ſnió, enn ecki ſúg-vindi, at komaz inn i geymſlu hús; dugir ſami melr mørg ár til þeſs, þegar hann er tekinn úr gættum hvort vor, og geimdr ſo þurr til næſta hauſts.
 
 ### CXVII. Miad-urt.
 
-*Spirea ulmaria, Regina prati, Filipendula. Icosandria Pentagynia.*
+*Spirea ulmaria, Regina prati, Filipendula. Icoſandria Pentagynia.*
 
 Nor. Mijøurt, Kors-Græs, St. Hans Græs.
 
 Dan. Mød-Urt, Gede-Skiæg.
 
-Þydsk. Geiß-Barth.
+Þydſk. Geiß-Barth.
 
-Þessi urt opnar svita-holur, hún er nockud samandragandi, gód vid land-far-syki, búk-hlaupi, megruna sótt, blód-láti upp eda nidr, af manni eda konu.
+Þeſsi urt opnar ſvita-holur, hún er nockud ſamandragandi, gód vid land-far-ſyki, búk-hlaupi, megruna ſótt, blód-láti upp eda nidr, af manni eda konu.
 
 ## PDF page 168 — printed page 153
 
-Hún er gód lækning vid bein-broti vidløgd, og eins vid ønnur sár, þá er urtin øll med blødum og rótinni vidløgd.
+Hún er gód lækning vid bein-broti vidløgd, og eins vid ønnur ſár, þá er urtin øll med blødum og rótinni vidløgd.
 
-Miad-urtar blød gefa bædi øli og víni hollann og þægann smeck; hún brúkaz einninn til at barka skinn, og lita svarta ull.
+Miad-urtar blød gefa bædi øli og víni hollann og þægann ſmeck; hún brúkaz einninn til at barka ſkinn, og lita ſvarta ull.
 
-At breida hana á gólf i húsum, giørir góda lykt og hollt loft. Seydi af urtinni er gott vid kølldu, þat hreinsar líka vond sár; þessi urt vex hellst i kølldu myr-lendi.
+At breida hana á gólf i húſum, giørir góda lykt og hollt loft. Seydi af urtinni er gott vid kølldu, þat hreinſar líka vond ſár; þeſsi urt vex hellſt i kølldu myr-lendi.
 
-Millefolium siá Vall-humall.
+Millefolium ſiá Vall-humall.
 
-### CXVIII. Mosi. Er Margslags.
+### CXVIII. Moſi. Er Margſlags.
 
-*Muscus. Cryptogamia.*
+*Muſcus. Cryptogamia.*
 
-Allar hinar stærri mosa tegundir, eru gódar, nær þær eru hreinar, og vel þurrar, at geyma i, þat sem eingin mocka eda sllagi má at koma.
+Allar hinar ſtærri moſa tegundir, eru gódar, nær þær eru hreinar, og vel þurrar, at geyma i, þat ſem eingin mocka eda ſllagi má at koma.
 
-Stóri engia mosinn má brúkaz fyri tród, og líka má stappa med hønum á milli
+Stóri engia moſinn má brúkaz fyri tród, og líka má ſtappa med hønum á milli
 
 ## PDF page 169 — printed page 154
 
-þils og veggia i húsum, so at fylliz allar gættir, þat giørir hita, og ver slaga.
+þils og veggia i húſum, ſo at fylliz allar gættir, þat giørir hita, og ver ſlaga.
 
-Vidar pløntur geymaz i hønum á reisum, og líka þat sem upp úr jørd stendr, af þeim á vetrum.
+Vidar pløntur geymaz i hønum á reiſum, og líka þat ſem upp úr jørd ſtendr, af þeim á vetrum.
 
-Seydi af flestum mosa tegundum, druckid, hreinsar idurin, rekr orma frá þeim, og ørfar svita.
+Seydi af fleſtum moſa tegundum, druckid, hreinſar idurin, rekr orma frá þeim, og ørfar ſvita.
 
-Mosi steyttr og marinn vid sár lagdr, stemmir blód-rás, þetta hafa Biarn-dyr kent mønnum, þaug velta ser i mosa nær þaug fá sár.
+Moſi ſteyttr og marinn vid ſár lagdr, ſtemmir blód-rás, þetta hafa Biarn-dyr kent mønnum, þaug velta ſer i moſa nær þaug fá ſár.
 
-Øllum mosa eydir þat úr engium, (segir J. Bauhin) at bera á þaug þáng-øsku, sem ádr var útseydd; mun þat ei fierri sanni, þvi sú aska eydir allri lód jardar, og mun þessi madr ætla til, at engid se eptir á útsæd med græs-fræi, eptir áburd og adra rækt.
+Øllum moſa eydir þat úr engium, (ſegir J. Bauhin) at bera á þaug þáng-øſku, ſem ádr var útſeydd; mun þat ei fierri ſanni, þvi ſú aſka eydir allri lód jardar, og mun þeſsi madr ætla til, at engid ſe eptir á útſæd med græs-fræi, eptir áburd og adra rækt.
 
 ## PDF page 170 — printed page 155
 
@@ -2449,63 +2449,63 @@ Mosi steyttr og marinn vid sár lagdr, stemmir blód-rás, þetta hafa Biarn-dyr
 
 *Lichen coacervatus, edulis.*
 
-Þaug eru minni enn fialla-grøs, eru miøg krullud, vaxa út af fyri sig, matbúaz sem ønnur grøs, og þykia þá betri.
+Þaug eru minni enn fialla-grøs, eru miøg krullud, vaxa út af fyri ſig, matbúaz ſem ønnur grøs, og þykia þá betri.
 
 ### CXX. Mura. Muru-gras.
 
-*Argentina, Anserina, Potentilla reptans. Pentaphyllum. Icosandria Polygynia.*
+*Argentina, Anſerina, Potentilla reptans. Pentaphyllum. Icoſandria Polygynia.*
 
 Nor. Kryp-Mure.
 
 Dan. Stor Fem Fingers-Urt, Katte-Tarme, Sølv-Urt.
 
-Þydsk. Kriechend Fünf Finger-Kraut.
+Þydſk. Kriechend Fünf Finger-Kraut.
 
-Þessi urt er barkandi, kælandi og grædandi, hún stillir blód-lát qvenna, hvort þær bera hana i høndum ser, edr undir il i sockum, og þetta sídasta vard her nylega einni konu at fullu gagni. Urtin er og so
+Þeſsi urt er barkandi, kælandi og grædandi, hún ſtillir blód-lát qvenna, hvort þær bera hana i høndum ſer, edr undir il i ſockum, og þetta ſídaſta vard her nylega einni konu at fullu gagni. Urtin er og ſo
 
 ## PDF page 171 — printed page 156
 
-løgd vid mein, marinn og sídan velgd i potti, og er hún þá brúkud sem bakstr.
+løgd vid mein, marinn og ſídan velgd i potti, og er hún þá brúkud ſem bakſtr.
 
-Muru-rætur eru gódr matr seyddar i vatni og sídan i miólk; þær sømu rætur eru etnar bædi i Norvegi og Englandi; þessar þiódir sióda þær i vatni, þurka aptr, mala sídan, og brúka med miøli til brauds, sem þeim þykir vel ætt.
+Muru-rætur eru gódr matr ſeyddar i vatni og ſídan i miólk; þær ſømu rætur eru etnar bædi i Norvegi og Englandi; þeſsar þiódir ſióda þær i vatni, þurka aptr, mala ſídan, og brúka med miøli til brauds, ſem þeim þykir vel ætt.
 
-At murur hafi fordum verid til mann-elldis brúkadar, kennir máltækid gamla, sem opt er sagt um þá menn er óvenlega reistu bú, enn urdu þó at þrífum: hann átti þar børn og buru, gróf ser rætur og murur.
+At murur hafi fordum verid til mann-elldis brúkadar, kennir máltækid gamla, ſem opt er ſagt um þá menn er óvenlega reiſtu bú, enn urdu þó at þrífum: hann átti þar børn og buru, gróf ſer rætur og murur.
 
-Mura med ediki segia menn at styrki tennur, seydid af henni druckid, dreifir saman hlaupnu blódi, læknar innvortis sár og blód-spyu, nærri so vel sem vall-humall, þat stillir blód-lát qvenna, læknar hvít klæda føll, líf-syki, og líka bak-verk.
+Mura med ediki ſegia menn at ſtyrki tennur, ſeydid af henni druckid, dreifir ſaman hlaupnu blódi, læknar innvortis ſár og blód-ſpyu, nærri ſo vel ſem vall-humall, þat ſtillir blód-lát qvenna, læknar hvít klæda føll, líf-ſyki, og líka bak-verk.
 
 ## PDF page 172 — printed page 157
 
-Sama seydi má sá draga upp i nasir, sem hefur mikid nasa-blód, og leggia votann dúk i þvi seydi um ennid á ser, þat stillir blód-rásina.
+Sama ſeydi má ſá draga upp i naſir, ſem hefur mikid naſa-blód, og leggia votann dúk i þvi ſeydi um ennid á ſer, þat ſtillir blód-ráſina.
 
-Mura gefr grænann lit; menn taka þá af muru blødum so mikid hvor vill, saxa þaug vel, meria og kreista løginn úr urtinni, i gegnum sterkt lereft, sióda løginn lítid, og láta koma nockud alun i hann; i þeim legi lita menn sídan.
+Mura gefr grænann lit; menn taka þá af muru blødum ſo mikid hvor vill, ſaxa þaug vel, meria og kreiſta løginn úr urtinni, i gegnum ſterkt lereft, ſióda løginn lítid, og láta koma nockud alun i hann; i þeim legi lita menn ſídan.
 
-Mura vex ecki nema i leir-jørd, sú sem hefur silfur litud blød nedan undir; enn hin sem græn er beggia megin, vex vídar og i fleira slags jørd. Hr. von Linne.
+Mura vex ecki nema i leir-jørd, ſú ſem hefur ſilfur litud blød nedan undir; enn hin ſem græn er beggia megin, vex vídar og i fleira ſlags jørd. Hr. von Linne.
 
-Mura marin saman vid salt og edik og løgd vid iliar, læknar blód-sótt og búk-laup. Hr. Gunnerus.
+Mura marin ſaman vid ſalt og edik og løgd vid iliar, læknar blód-ſótt og búk-laup. Hr. Gunnerus.
 
 Urtin er gott fódr alls bú-penings.
 
 ## PDF page 173 — printed page 158
 
-### CXXI. Músar-eyra.
+### CXXI. Múſar-eyra.
 
-*Hieracium, Pilosella, caule repente Auricula muris officinarum. Syngenesia Polygamia.*
+*Hieracium, Piloſella, caule repente Auricula muris officinarum. Syngeneſia Polygamia.*
 
 Nor. og Dan. Muus Øre.
 
-Tydsk. Maus Oehrlein.
+Tydſk. Maus Oehrlein.
 
-Þessi urt, sem vex sudr á landi, er halldin gód vid qvid-sliti og blód-sótt; enn saud-fenadi er hún køllud óholl.
+Þeſsi urt, ſem vex ſudr á landi, er halldin gód vid qvid-ſliti og blód-ſótt; enn ſaud-fenadi er hún køllud óholl.
 
 ### CXXII. Mygla.
 
 *Mucor, Mucedo. Cryptogamia.*
 
-Þessi ávøxtr i rotnun og slími þeirra hluta sem hann ásetz, umgaz jafn-ødum sem þeir eydaz af fúa; hann giørir øll matvæli óholl, þó er myglan verst børnum og brióst-veikum mønnum; hún giørir øllum qvik-fenadi lúngna sótt og hrygglu, þegar hann
+Þeſsi ávøxtr i rotnun og ſlími þeirra hluta ſem hann áſetz, umgaz jafn-ødum ſem þeir eydaz af fúa; hann giørir øll matvæli óholl, þó er myglan verſt børnum og brióſt-veikum mønnum; hún giørir øllum qvik-fenadi lúngna ſótt og hrygglu, þegar hann
 
 ## PDF page 174 — printed page 159
 
-etr myglad hey, og lømb drepaz opt af þvi; þeir sem hrysta myglad hey fyri pening á vetrum, þurfa vel at gæta sín, at ei færi myglú rykid ofan i þá, þat skadar miøg brióstid, hellst lúngun.
+etr myglad hey, og lømb drepaz opt af þvi; þeir ſem hryſta myglad hey fyri pening á vetrum, þurfa vel at gæta ſín, at ei færi myglú rykid ofan i þá, þat ſkadar miøg brióſtid, hellſt lúngun.
 
 ### CXXIII. Myra-bláber.
 
@@ -2513,41 +2513,41 @@ etr myglad hey, og lømb drepaz opt af þvi; þeir sem hrysta myglad hey fyri pe
 
 Dan. og Nor. Trane-Bær, Myre-Bær.
 
-Þydsk. Mooß-Beeren, Sumpf-Beeren.
+Þydſk. Mooß-Beeren, Sumpf-Beeren.
 
-Þessi ber eru súr, og einsaman lítt æt, enn betri ødrum berium at fá af þeim svartann lit eda blek, sem getid var ádr um Adal-bláber.
+Þeſsi ber eru ſúr, og einſaman lítt æt, enn betri ødrum berium at fá af þeim ſvartann lit eda blek, ſem getid var ádr um Adal-bláber.
 
-Seu þessi ber med miklu sykri tilbúin, verdr þar af eitt hid lystugasta muss, og merkilega kælandi, hallda menn sama muss hollt þeim mønnum, sem hafa skir-biúg, eda hollds-veiki.
+Seu þeſsi ber med miklu ſykri tilbúin, verdr þar af eitt hid lyſtugaſta muſſ, og merkilega kælandi, hallda menn ſama muſſ hollt þeim mønnum, ſem hafa ſkir-biúg, eda hollds-veiki.
 
 ## PDF page 175 — printed page 160
 
-Gull-smidir sióda og hreinsa silfr, i legi þessara beria, ei sídr enn annara bláberia.
+Gull-ſmidir ſióda og hreinſa ſilfr, i legi þeſsara beria, ei ſídr enn annara bláberia.
 
 ### CXXIV. Myra-fióla.
 
-*Viola palustris, acaulis. Syngenesia Monogamia.*
+*Viola paluſtris, acaulis. Syngeneſia Monogamia.*
 
 Nor. Myr-Fioler.
 
-Dan. Fioler med askefarvede Blomster.
+Dan. Fioler med aſkefarvede Blomſter.
 
-Þessi fióla hefur vidlíka verkan og adrar fiólur, enn má vera nockud krafta minni.
+Þeſsi fióla hefur vidlíka verkan og adrar fiólur, enn má vera nockud krafta minni.
 
-### CXXV. Myra-sef.
+### CXXV. Myra-ſef.
 
-*Scirpus palustris sive cæspitosus. Triandria Monogynia.*
+*Scirpus paluſtris ſive cæſpitoſus. Triandria Monogynia.*
 
-Nor. Myre-Sæv, Myre-Bust, Finn-Skiæg.
+Nor. Myre-Sæv, Myre-Buſt, Finn-Skiæg.
 
 Dan. Myre-Sif.
 
-Þetta myra-sef er halldid vet gott miólkur hey fyri kyr; má brúkaz vidlíka og alment sef.
+Þetta myra-ſef er halldid vet gott miólkur hey fyri kyr; má brúkaz vidlíka og alment ſef.
 
 ## PDF page 176 — printed page 161
 
-Nockrir hafa þakid med þessu myra sefi hús og hey, og hefur velfarnaz: enn her um pláts, hvar allr þorri lands er svardlaus, og hey-fáng lítid, mun þat flestum þykia ofdyrt þak.
+Nockrir hafa þakid med þeſsu myra ſefi hús og hey, og hefur velfarnaz: enn her um pláts, hvar allr þorri lands er ſvardlaus, og hey-fáng lítid, mun þat fleſtum þykia ofdyrt þak.
 
-Myri-kiarne, siá Mari-kiarni.
+Myri-kiarne, ſiá Mari-kiarni.
 
 ### CXVI. Netla. Stóra Netlan.
 
@@ -2557,17 +2557,17 @@ Nor. Stor Brænn-Hærte.
 
 Dan. Stor Brende-Nælde.
 
-Þydsk. Heiter-Nesseln, grosse Nessel.
+Þydſk. Heiter-Neſſeln, groſſe Neſſel.
 
-Rótin þeirrar stóru netlu i víni sodin, og med hunángi mengud, er gód vid hósta og hryglu, og allri brióst-veiki, þvi at hún hreinsar vel lúngun, eydir úfi, og dreifir øllu slími, sem setz hefur og stadnad fyri brióstinu, og tekr madr þá tvo eda þriú spón-blød, qvelld og morgna.
+Rótin þeirrar ſtóru netlu i víni ſodin, og med hunángi mengud, er gód vid hóſta og hryglu, og allri brióſt-veiki, þvi at hún hreinſar vel lúngun, eydir úfi, og dreifir øllu ſlími, ſem ſetz hefur og ſtadnad fyri brióſtinu, og tekr madr þá tvo eda þriú ſpón-blød, qvelld og morgna.
 
 ## PDF page 177 — printed page 162
 
-Af netlu má fá hør, og þat hefur eg reynt á netlu þeirri, sem eg hefi fengid híngat úr Steingríms-firdi.
+Af netlu má fá hør, og þat hefur eg reynt á netlu þeirri, ſem eg hefi fengid híngat úr Steingríms-firdi.
 
-Enskir giøra smá lereft úr netlu-hør, sem þar af kallaz nettil-dúkr, eda netlu-dúkr: af sama efni giøriz líka gódr skrif-pappír.
+Enſkir giøra ſmá lereft úr netlu-hør, ſem þar af kallaz nettil-dúkr, eda netlu-dúkr: af ſama efni giøriz líka gódr ſkrif-pappír.
 
-Saxada netlu eta høns vel, og bú-peníngr allr etr únga netlu, ádr enn hún hleypr i nióla og trenaz. peningr miólkar vel af henni, verdr og so hraustr og feitr; tvisvar á sumri má slá netlu, um Jóns-messu og um høfud-dag; þridia hvert ár verdr hún þó at fella fræ, annars deyr hún út.
+Saxada netlu eta høns vel, og bú-peníngr allr etr únga netlu, ádr enn hún hleypr i nióla og trenaz. peningr miólkar vel af henni, verdr og ſo hrauſtr og feitr; tviſvar á ſumri má ſlá netlu, um Jóns-meſſu og um høfud-dag; þridia hvert ár verdr hún þó at fella fræ, annars deyr hún út.
 
 Netlu-knappar eru i Svíariki etnir med káli, eins til búnir, á medan þeir eru úngir.
 
@@ -2581,9 +2581,9 @@ Nor. Qviitdaa.
 
 Dan. Blind-Nælde, Døv-Nælde.
 
-Þydsk. Taube Nesseln.
+Þydſk. Taube Neſſeln.
 
-Þessi netla er her fyri nockrum árum innlend ordin, þvi hennar fræ hefur boriz i garda vora, og lifir so enn undir veggium allann vetr; hún er frá fyrri tíd heim-alin á Flat ey á Breida-firdi; má hún brúkaz eins og stóra netlan saman vid kál, snemma á vori, og líka fyri penings fódr.
+Þeſsi netla er her fyri nockrum árum innlend ordin, þvi hennar fræ hefur boriz i garda vora, og lifir ſo enn undir veggium allann vetr; hún er frá fyrri tíd heim-alin á Flat ey á Breida-firdi; má hún brúkaz eins og ſtóra netlan ſaman vid kál, ſnemma á vori, og líka fyri penings fódr.
 
 ### CXXVIII. Niardar-vøttr.
 
@@ -2591,87 +2591,87 @@ Dan. Blind-Nælde, Døv-Nælde.
 
 Nor. Siø-Svamp, Siø-Vott.
 
-Þessi sæ-urt þurkud, brúkaz til at fægia og húda málma, líka tre-smíd.
+Þeſsi ſæ-urt þurkud, brúkaz til at fægia og húda málma, líka tre-ſmíd.
 
 ## PDF page 179 — printed page 164
 
-I sessum og jafnvel sængum, helldr sig vel eitt ár, eda lengr, fylling af niardar-vattar blómstrum, enn þeir verda vel at afvatnaz þar til; þeir kunna líka at brúkaz fyrir þvøgur, og þvara i kyli og ønnur sár.
+I ſeſsum og jafnvel ſængum, helldr ſig vel eitt ár, eda lengr, fylling af niardar-vattar blómſtrum, enn þeir verda vel at afvatnaz þar til; þeir kunna líka at brúkaz fyrir þvøgur, og þvara i kyli og ønnur ſár.
 
 ### CXXIX. Næpa.
 
-*Napus. Tedradynamia siliqvosa.*
+*Napus. Tedradynamia ſiliqvoſa.*
 
-Þessi urt er ordin mønnum so alkunnug, at hún má kallaz her innlend, og allir vita, at hún er brúkud til mann-fædis.
+Þeſsi urt er ordin mønnum ſo alkunnug, at hún má kallaz her innlend, og allir vita, at hún er brúkud til mann-fædis.
 
-Næpna fræ má leggia i vín, og drecka sídan hvort-tveggia saman, þat opnar og dreifir; vatn má líka til þess brúka, þat er gott vid kølldu-syki, og bólna-sótt: líka kalla nockrir þat gott til at deyfa losta.
+Næpna fræ má leggia i vín, og drecka ſídan hvort-tveggia ſaman, þat opnar og dreifir; vatn má líka til þeſs brúka, þat er gott vid kølldu-ſyki, og bólna-ſótt: líka kalla nockrir þat gott til at deyfa loſta.
 
-Allar næpur, rófur, og þesslags rætur, sem eru Tedradynamia siliqvosa, bæta melting og maga-slím, leida hland-stein og tídir qvenna, eyda skir-biúgi.
+Allar næpur, rófur, og þeſslags rætur, ſem eru Tedradynamia ſiliqvoſa, bæta melting og maga-ſlím, leida hland-ſtein og tídir qvenna, eyda ſkir-biúgi.
 
 ## PDF page 180 — printed page 165
 
-Se næpna-fræ bleytt i Midi, ádr enn sád er, segia menn at næpur verdi sætari, enn þá verdr líka jørdin at vera gód og sæt, hellst hvørki súr nie barkandi.
+Se næpna-fræ bleytt i Midi, ádr enn ſád er, ſegia menn at næpur verdi ſætari, enn þá verdr líka jørdin at vera gód og ſæt, hellſt hvørki ſúr nie barkandi.
 
-### CXXX. Olafs-súra.
+### CXXX. Olafs-ſúra.
 
-*Rumex didymus, Acetosa Britannica. Hexandria Trigynia.*
+*Rumex didymus, Acetoſa Britannica. Hexandria Trigynia.*
 
 Nor. Field-Syre, Berg-Syre.
 
-Þessi súra med krínglóttum blødum, hefur sama krapt sem almenn súra; hún dreifir bólgu vidløgd, og lætr mein vegia. Af þessari súru giøra Lapp-Finnar súr-miólk, og geyma til vetrar.
+Þeſsi ſúra med krínglóttum blødum, hefur ſama krapt ſem almenn ſúra; hún dreifir bólgu vidløgd, og lætr mein vegia. Af þeſsari ſúru giøra Lapp-Finnar ſúr-miólk, og geyma til vetrar.
 
-Rót hennar opnar vel, enn fræid styrkir hiartad, i víni inntekid. Løgr hennar brúkaz af nockrum, at bera i þynnt og stird augu, og þykir þat bata þaug, þat hafa líka nockrir menn her vel reynt.
+Rót hennar opnar vel, enn fræid ſtyrkir hiartad, i víni inntekid. Løgr hennar brúkaz af nockrum, at bera i þynnt og ſtird augu, og þykir þat bata þaug, þat hafa líka nockrir menn her vel reynt.
 
 ## PDF page 181 — printed page 166
 
-Til matar má hana brúka, sem almennilega súru, og med sama tilbúningi, til ymsrar mat-giørdar.
+Til matar má hana brúka, ſem almennilega ſúru, og med ſama tilbúningi, til ymſrar mat-giørdar.
 
-Olúa-gras siá Madra.
+Olúa-gras ſiá Madra.
 
 ### CXXXI. Pípar-rót.
 
-*Raphanus rusticanus. Tetradynamia siliqvosa.*
+*Raphanus ruſticanus. Tetradynamia ſiliqvoſa.*
 
-Pípar-rót vex hiá hvørium manni, er vill; og þar sem hún er einu sinni pløntud, lifir hún og eykst af siálfri ser árlega, enda má planta hennar rótar-ánga út, hvar vid hún margfalldaz miøg.
+Pípar-rót vex hiá hvørium manni, er vill; og þar ſem hún er einu ſinni pløntud, lifir hún og eykſt af ſiálfri ſer árlega, enda má planta hennar rótar-ánga út, hvar vid hún margfalldaz miøg.
 
-Smá-rifin þessi rót er gott og hollt krydd, til áláts kiøts og feitra fiska; hún er einhver hollust urt i móti skir-biúgi og hollds-veiki, skynsamlega brúkud.
+Smá-rifin þeſsi rót er gott og hollt krydd, til áláts kiøts og feitra fiſka; hún er einhver holluſt urt i móti ſkir-biúgi og hollds-veiki, ſkynſamlega brúkud.
 
-Vín, sem á henni hefur stadid nockra stund, drepr orma i manni, at qvelldi
+Vín, ſem á henni hefur ſtadid nockra ſtund, drepr orma i manni, at qvelldi
 
 ## PDF page 182 — printed page 167
 
-druckid: þat eydir og hland-stemmu at morgne druckid, og læknar vel alla óreglu magans. Pípar-rót hreinsar blód, bætir hæsi og þurrann hósta, blód-spíu, fóta-veiki og vats-sótt.
+druckid: þat eydir og hland-ſtemmu at morgne druckid, og læknar vel alla óreglu magans. Pípar-rót hreinſar blód, bætir hæſi og þurrann hóſta, blód-ſpíu, fóta-veiki og vats-ſótt.
 
-Pípar-rótar blød sundr rifin, og velgd i potti, løgd sídan vid brennandi heima-komu, hafa góda verkan til at køla og dreifa.
+Pípar-rótar blød ſundr rifin, og velgd i potti, løgd ſídan vid brennandi heima-komu, hafa góda verkan til at køla og dreifa.
 
-Of miøg etin pípar-rót gierir høfuda-verk, og døpur augu, vidlíka sem mustardr og karse, þad allt hefur mier tídum reynst; urtin vex best i deig-lendi og forsælu.
+Of miøg etin pípar-rót gierir høfuda-verk, og døpur augu, vidlíka ſem muſtardr og karſe, þad allt hefur mier tídum reynſt; urtin vex beſt i deig-lendi og forſælu.
 
-Púka-bit siá stúfa.
+Púka-bit ſiá ſtúfa.
 
-Púng-arbi siá hiart-arbi.
+Púng-arbi ſiá hiart-arbi.
 
-Púnga-gras siá hol-urt.
+Púnga-gras ſiá hol-urt.
 
-Puntr siá hrossa-puntr.
+Puntr ſiá hrosſa-puntr.
 
 ## PDF page 183 — printed page 168
 
-### CXXXII. Purpura-blómstr.
+### CXXXII. Purpura-blómſtr.
 
-*Epilobium Tetragonum palustre. Octandria monogynia.*
+*Epilobium Tetragonum paluſtre. Octandria monogynia.*
 
 Nor. Bred-mjetle, eda Bred-miølke.
 
-Þessi urt brúkaz til matar sem kál, snemma á vori, þvi þá eru blødin miúk og lagar-full.
+Þeſsi urt brúkaz til matar ſem kál, ſnemma á vori, þvi þá eru blødin miúk og lagar-full.
 
-Þessi urt hefur marga hvíta og lánga stikla undir jørdinni, sem má til matar brúka; þó eru þeir bestir at þurka þá og mala til miøls, og má þat miøl bædi brúka til brauds og grauta.
+Þeſsi urt hefur marga hvíta og lánga ſtikla undir jørdinni, ſem má til matar brúka; þó eru þeir beſtir at þurka þá og mala til miøls, og má þat miøl bædi brúka til brauds og grauta.
 
-Qveikia-sly siá Sly.
+Qveikia-ſly ſiá Sly.
 
-Qveisu-gras siá Hor-blaka.
+Qveiſu-gras ſiá Hor-blaka.
 
-Adrir kalla eina Gentianam Qveisu-gras ɔ: purpuream.
+Adrir kalla eina Gentianam Qveiſu-gras ɔ: purpuream.
 
-Reidinga-gras siá Hor-blaka.
+Reidinga-gras ſiá Hor-blaka.
 
 ## PDF page 184 — printed page 169
 
@@ -2681,81 +2681,81 @@ Reidinga-gras siá Hor-blaka.
 
 Nor. Rem-Tang, Siø-Remmer.
 
-Er halldinn eitt skársta æti-þáng; má og brúkaz sem mar-þrádr.
+Er halldinn eitt ſkárſta æti-þáng; má og brúkaz ſem mar-þrádr.
 
-Renning-blød siá hor-blaka.
+Renning-blød ſiá hor-blaka.
 
 ### CXXXIV. Reydi-kúla.
 
-*Boletus luteus, Gunneri. Agaricus, pileo convexo, suillus, von Aphelens. Fungus Divi Georgii. Amanita campestris. Cryptogamia.*
+*Boletus luteus, Gunneri. Agaricus, pileo convexo, ſuillus, von Aphelens. Fungus Divi Georgii. Amanita campeſtris. Cryptogamia.*
 
 Nor. Mat-Sopp.
 
-Dan. Pølse. Þydsk. Stein-Pils.
+Dan. Pølſe. Þydſk. Stein-Pils.
 
-Utlendskir kalla þennan svepp Champignon eda Skampinjon. Dr. Zinche segir at þessi sveppr se hinn allra besti og þægilegasti til átu, af øllum æti-sveppum.
+Utlendſkir kalla þennan ſvepp Champignon eda Skampinjon. Dr. Zinche ſegir at þeſsi ſveppr ſe hinn allra beſti og þægilegaſti til átu, af øllum æti-ſveppum.
 
 ## PDF page 185 — printed page 170
 
-Varma-bed má fyri þá tilbúa, hvar þeir vaxa: enn her taka menn og brúka þá eina, sem villir vaxa i úthøgum.
+Varma-bed má fyri þá tilbúa, hvar þeir vaxa: enn her taka menn og brúka þá eina, ſem villir vaxa i úthøgum.
 
 Mat-búning þeirra má finna, i mat-urtabók. E. O S. §. 133.
 
-Hægasti tilbúningr fyri fátæka bú-menn, er at leggia þá eina nott i vatn, sídan flysia, hreinsa og saxa til grautar, sem strax er etinn med súru jucki; ellegar þvo þá nya, sióda nockud, og súrsa sídan i gódri genginni syru.
+Hægaſti tilbúningr fyri fátæka bú-menn, er at leggia þá eina nott i vatn, ſídan flyſia, hreinſa og ſaxa til grautar, ſem ſtrax er etinn med ſúru jucki; ellegar þvo þá nya, ſióda nockud, og ſúrſa ſídan i gódri genginni ſyru.
 
-Þessi sveppr hefur sem hatt upprettann, og brettiz hann, þvi meir sem sveppurinn vex, enn fanirnar eru raud leitar nedan undir.
+Þeſsi ſveppr hefur ſem hatt upprettann, og brettiz hann, þvi meir ſem ſveppurinn vex, enn fanirnar eru raud leitar nedan undir.
 
-Nockrir herda og geyma so þessa sveppa, og má þá so til matar brúka; Von Aphelen. Zinchen segir at þurkadir og malldir sveppar seu gódir at brúka til ymsra retta, og hafi þann kost, at þeir giøri nyann friskann smeck, eins og sveppurinn væri friskr og nyr.
+Nockrir herda og geyma ſo þeſsa ſveppa, og má þá ſo til matar brúka; Von Aphelen. Zinchen ſegir at þurkadir og malldir ſveppar ſeu gódir at brúka til ymſra retta, og hafi þann koſt, at þeir giøri nyann friſkann ſmeck, eins og ſveppurinn væri friſkr og nyr.
 
 ## PDF page 186 — printed page 171
 
 ### CXXXV. Reynir.
 
-*Sorbus acuparia. Icosandria Trigynia.*
+*Sorbus acuparia. Icoſandria Trigynia.*
 
 Nor. Rogn, Rogne-Træ.
 
 Dan. Røn, Rønne-Træ.
 
-Þydsk. Qvitsch-Beeren.
+Þydſk. Qvitſch-Beeren.
 
-Reyni-ber þerra, draga saman, stilla blód-lát og líf-syki. Berium má safna grænum, og þurka sídan vid ofn; hænsa-fædi eru þaug og agn fyri titlinga.
+Reyni-ber þerra, draga ſaman, ſtilla blód-lát og líf-ſyki. Berium má ſafna grænum, og þurka ſídan vid ofn; hænſa-fædi eru þaug og agn fyri titlinga.
 
-Tred er þurt, hart og seigt, hentugt til amboda; reyni-qvistir gefa gódan svartan lit; af þurkudum og møldum reyni-berium, ma giøra gott og hollt braud.
+Tred er þurt, hart og ſeigt, hentugt til amboda; reyni-qviſtir gefa gódan ſvartan lit; af þurkudum og møldum reyni-berium, ma giøra gott og hollt braud.
 
-Reyni-rót er hentug til hníf-skafta, matsleifa, og alls þess smáa og fína renni-smídis.
+Reyni-rót er hentug til hníf-ſkafta, matſleifa, og alls þeſs ſmáa og fína renni-ſmídis.
 
-Reyni-laufi safna bændur i Norvegi, þvi þar er þat kallad gott fódr fyri kyr, hesta og geitur, saud-fe og kálfa, eins er børkurinn þurkadr.
+Reyni-laufi ſafna bændur i Norvegi, þvi þar er þat kallad gott fódr fyri kyr, heſta og geitur, ſaud-fe og kálfa, eins er børkurinn þurkadr.
 
 ## PDF page 187 — printed page 172
 
-Reyni-ber sióda menn, med kál-blødum, og gefa svínum og kálfum sem hvort tveggia fitna þar af.
+Reyni-ber ſióda menn, med kál-blødum, og gefa ſvínum og kálfum ſem hvort tveggia fitna þar af.
 
-af øllu þvi, sem vidar kyns er á voru landi, er reynir þat besta og varanlegasta tre, til allrar brúkunar.
+af øllu þvi, ſem vidar kyns er á voru landi, er reynir þat beſta og varanlegaſta tre, til allrar brúkunar.
 
-Reyni-beria saft hreinsar vel, og læknar líka vats-sótt; reyni-blómstr eru stór prydi urta-potta, og hallda ser líka lengi heilum, án þess at følna.
+Reyni-beria ſaft hreinſar vel, og læknar líka vats-ſótt; reyni-blómſtr eru ſtór prydi urta-potta, og hallda ſer líka lengi heilum, án þeſs at følna.
 
-hestum segia menn ei megi gefa ofmikid af reyni-laufi, þvi þeir skáldiz þar af.
+heſtum ſegia menn ei megi gefa ofmikid af reyni-laufi, þvi þeir ſkáldiz þar af.
 
-Med øllum þessum kostum, hefur þó reynir ecki getad halldid gódum þocka hiá heimskum mønnum i landi voru; þvi fiandi vor, sem vill giøra oss allar Guds gáfur grunsamar, hefur komid þeim til at hallda reyni vera óhappa tre, so sem til dæmis: at reynir megi alldrei vera keip-nagli á annad bord báti, nema á bædi se; annars se þer vodi, at bátnum hvolfi; annad þat, hann megi ei vera skurdrags nagli, nema
+Med øllum þeſsum koſtum, hefur þó reynir ecki getad halldid gódum þocka hiá heimſkum mønnum i landi voru; þvi fiandi vor, ſem vill giøra oſs allar Guds gáfur grunſamar, hefur komid þeim til at hallda reyni vera óhappa tre, ſo ſem til dæmis: at reynir megi alldrei vera keip-nagli á annad bord báti, nema á bædi ſe; annars ſe þer vodi, at bátnum hvolfi; annad þat, hann megi ei vera ſkurdrags nagli, nema
 
 ## PDF page 188 — printed page 173
 
-hann se líka i framm-dragi; þridia þat, at hvørki konum manna, ne neinu ber-qvikindi i dyra-ríkinu gefiz kraptar til at fæda, þar sem reyni-tre er nockurs-stadar i húsi. Þá er hid fiórda at vinátta manna hafi þar enda, er tveir sitia sinn meginn hver vid elld þann sem af reyni kyntr er.
+hann ſe líka i framm-dragi; þridia þat, at hvørki konum manna, ne neinu ber-qvikindi i dyra-ríkinu gefiz kraptar til at fæda, þar ſem reyni-tre er nockurs-ſtadar i húſi. Þá er hid fiórda at vinátta manna hafi þar enda, er tveir ſitia ſinn meginn hver vid elld þann ſem af reyni kyntr er.
 
-### CXXXVI. Reyr, Reyr-gresi.
+### CXXXVI. Reyr, Reyr-greſi.
 
-*Holcus odoratus, Aira odorifera. Gramen Mariæ Borussorum. Polygamia.*
+*Holcus odoratus, Aira odorifera. Gramen Mariæ Boruſſorum. Polygamia.*
 
 Nor. Mari-Gras, Lugt-Græs.
 
-Vegna sinnar ágætu lyktar hefur þetta gras fengid þá virding, at þat er veniulega þurkad, og lagt á medal klæda, af hvøriu helst tægi sem þaug eru, líka so á milli bóka; gefr hún þvi øllu, sem hiá henni liggr, sætan ylm, og ver þat líka møli og mocku.
+Vegna ſinnar ágætu lyktar hefur þetta gras fengid þá virding, at þat er veniulega þurkad, og lagt á medal klæda, af hvøriu helſt tægi ſem þaug eru, líka ſo á milli bóka; gefr hún þvi øllu, ſem hiá henni liggr, ſætan ylm, og ver þat líka møli og mocku.
 
-Gras þetta sodid med feiti, læknar útbrot, og se seydid af þvi druckid, rekr
+Gras þetta ſodid med feiti, læknar útbrot, og ſe ſeydid af þvi druckid, rekr
 
 ## PDF page 189 — printed page 174
 
-þat vilsu út af manns líkama, i gegnum svita-holur hørundsins, þat er gott vats-siúkum mønnum og vessa fullum.
+þat vilſu út af manns líkama, i gegnum ſvita-holur hørundſins, þat er gott vats-ſiúkum mønnum og veſsa fullum.
 
 ### CXXXVII. Rif-hrís.
 
@@ -2763,41 +2763,41 @@ Gras þetta sodid med feiti, læknar útbrot, og se seydid af þvi druckid, rekr
 
 Dan. Krat.
 
-Þetta er úrkyniad birki, kreklótt, sem ecki verdr hærra, enn medal manni undir hønd, dugir lítid til kol-gerdar, enn hentugt til elldi-vidar; þess lim er gott á vetrum til beitar, og líka gelld-neyta fódurs; blødin gagna til sama, sem ønnur birki-blød.
+Þetta er úrkyniad birki, kreklótt, ſem ecki verdr hærra, enn medal manni undir hønd, dugir lítid til kol-gerdar, enn hentugt til elldi-vidar; þeſs lim er gott á vetrum til beitar, og líka gelld-neyta fódurs; blødin gagna til ſama, ſem ønnur birki-blød.
 
 ### CXXXVIII. Rófa.
 
-*Rapa, Rapum. Tetradynamia siliqvosa.*
+*Rapa, Rapum. Tetradynamia ſiliqvoſa.*
 
 Dan. Roe.
 
-Um rófu má segia hid sama, sem um næpu hefur sagt verid; rófa er køllud gód vid
+Um rófu má ſegia hid ſama, ſem um næpu hefur ſagt verid; rófa er køllud gód vid
 
 ## PDF page 190 — printed page 175
 
-munn-svida, líka skir-biúgi og kølldu. Bædi rótin siálf, samt løgr hennar eda seydi af henni, er gott vid hósta; hún er optast mat-búin sem næpa hiá bændum; enn smeck-vandari menn láta þær mat-reida hvørtia fyrir sig, med ymsu móti.
+munn-ſvida, líka ſkir-biúgi og kølldu. Bædi rótin ſiálf, ſamt løgr hennar eda ſeydi af henni, er gott vid hóſta; hún er optaſt mat-búin ſem næpa hiá bændum; enn ſmeck-vandari menn láta þær mat-reida hvørtia fyrir ſig, med ymſu móti.
 
 ### CXXXIX. Rúgr.
 
 *Secale. Triandria digynia.*
 
-Þydsk. Rocken.
+Þydſk. Rocken.
 
-Rúg þeckia allir, sem er þat korngresi er best nærir: rúg-braud nybakad er gott medal til at lífga med þá menn, sem af van-megni i ómeginn falla, se þvi vermu halldid fyri vitin á þeim.
+Rúg þeckia allir, ſem er þat korngreſi er beſt nærir: rúg-braud nybakad er gott medal til at lífga med þá menn, ſem af van-megni i ómeginn falla, ſe þvi vermu halldid fyri vitin á þeim.
 
-### CXL. Sand-stør.
+### CXL. Sand-ſtør.
 
 *Carex arenaria. Monoecia Triandria.*
 
-Nor. Sandstær, Kryp-Star, europæisk Sarsaparil.
+Nor. Sandſtær, Kryp-Star, europæiſk Sarſaparil.
 
-Þessi stør giørir her sama gagn og melr, bindr vel fok-sandinn, og er halldin gott nauta-fódr.
+Þeſsi ſtør giørir her ſama gagn og melr, bindr vel fok-ſandinn, og er halldin gott nauta-fódr.
 
 ## PDF page 191 — printed page 176
 
-Gunnerus biskup segir, at rót þessarar starar meigi brúkaz i stadinn fyrir Sarsaparils-rót, enn læknar brúka seydi þeirrar rótar, at láta menn drecka i móti sára-sótt, illsku kaunum, gømlum úflætti, lángvinnum høfud-verki, lida-verki, samt øllum meinsemdum lifrar og milltis. Siá Blancardi Lexicon.
+Gunnerus biſkup ſegir, at rót þeſsarar ſtarar meigi brúkaz i ſtadinn fyrir Sarſaparils-rót, enn læknar brúka ſeydi þeirrar rótar, at láta menn drecka i móti ſára-ſótt, illſku kaunum, gømlum úflætti, lángvinnum høfud-verki, lida-verki, ſamt øllum meinſemdum lifrar og milltis. Siá Blancardi Lexicon.
 
-Her i minni land-eign, og þó vídar se leitad, fær madr alldrei betra eingis þetti, enn þat, sem sandstør tímgaz i, og i hly-vidri med sólar hita verdr hún her rúmlega yfir sælendska alin at hæd, hellst hvar hún er nykomin i lenduna.
+Her i minni land-eign, og þó vídar ſe leitad, fær madr alldrei betra eingis þetti, enn þat, ſem ſandſtør tímgaz i, og i hly-vidri med ſólar hita verdr hún her rúmlega yfir ſælendſka alin at hæd, hellſt hvar hún er nykomin i lenduna.
 
 ### CXL. Sand-vidir.
 
@@ -2805,17 +2805,17 @@ Her i minni land-eign, og þó vídar se leitad, fær madr alldrei betra eingis 
 
 Nor. Sandevie.
 
-Þat tel eg med lucku minni, at þetta óvand-fædda vidir kyn elr sig á þessari lendu; þviat væri þat ecki, þá mundi ábylis jørd mín fyri laungu ordin at audn og eydi sandi.
+Þat tel eg med lucku minni, at þetta óvand-fædda vidir kyn elr ſig á þeſsari lendu; þviat væri þat ecki, þá mundi ábylis jørd mín fyri laungu ordin at audn og eydi ſandi.
 
 ## PDF page 192 — printed page 177
 
-Sand-vidir hefur lodin blød, og lángar tága rætur; fræ-hulstr hanns, (sem hægast er at skoda um summar-mál, strax þegar madr kemst at hánni,) eru nær so stór sem þúfu-tytlings egg, lodin og miøg barkandi: þykir mer ecki minna enn hálf reynt her, at þaug hafi meiri krapt til at barka og draga saman, enn annar vidir, og megi þvi ei sídr þar til brúkaz.
+Sand-vidir hefur lodin blød, og lángar tága rætur; fræ-hulſtr hanns, (ſem hægaſt er at ſkoda um ſummar-mál, ſtrax þegar madr kemſt at hánni,) eru nær ſo ſtór ſem þúfu-tytlings egg, lodin og miøg barkandi: þykir mer ecki minna enn hálf reynt her, at þaug hafi meiri krapt til at barka og draga ſaman, enn annar vidir, og megi þvi ei ſídr þar til brúkaz.
 
-Lauf þessa vidis er her slegid med liá, og er gott fiár-fódr, þó er hann þarfari at binda jard-veg, og þvi læt eg miøg spada slátt hanns.
+Lauf þeſsa vidis er her ſlegid med liá, og er gott fiár-fódr, þó er hann þarfari at binda jard-veg, og þvi læt eg miøg ſpada ſlátt hanns.
 
-Hann vex her i einum saman sandi, enn ecki hefur eg getad enn þá til vissu neinnar komiz á þann veg, at planta hann; þó veit eg þat, at hann þarf rakt og sendid land, leir þolir hann nockurn, enn ecki feira jørd.
+Hann vex her i einum ſaman ſandi, enn ecki hefur eg getad enn þá til viſsu neinnar komiz á þann veg, at planta hann; þó veit eg þat, at hann þarf rakt og ſendid land, leir þolir hann nockurn, enn ecki feira jørd.
 
-Þat eru mestu jardar spiøll at rífa hann, nema þar sem hann er ordinn daudr, og at ver-heinum.
+Þat eru meſtu jardar ſpiøll at rífa hann, nema þar ſem hann er ordinn daudr, og at ver-heinum.
 
 ## PDF page 193 — printed page 178
 
@@ -2825,49 +2825,49 @@ Hann vex her i einum saman sandi, enn ecki hefur eg getad enn þá til vissu nei
 
 Svíar kalla Storm-hatt.
 
-Þessi jurt er halldin eitrud invortis, bædi mønnum og fenadi; enn útvortis er hún søgd gód, at leggia yfir bólgu og þrota, at dreifa þeim.
+Þeſsi jurt er halldin eitrud invortis, bædi mønnum og fenadi; enn útvortis er hún ſøgd gód, at leggia yfir bólgu og þrota, at dreifa þeim.
 
-Urtin qvad hvergi vaxa her i landi, nema austr á Burstar-felli.
+Urtin qvad hvergi vaxa her i landi, nema auſtr á Burſtar-felli.
 
-Norskir bændur seida þessa jurt alla med med rótinni, og þar vid bæta þeir stundum tóbaki; i þessu seydi þvo þeir bú-pening, at drepa lús á hønum.
+Norſkir bændur ſeida þeſsa jurt alla med med rótinni, og þar vid bæta þeir ſtundum tóbaki; i þeſsu ſeydi þvo þeir bú-pening, at drepa lús á hønum.
 
-Hr. von Linne telr þessa jurt ban-væna, bædi naut-peningi og geit-fe, hellst þvi sem nykomid se i land manns, og ecki þeckia urtina; þat er þó hyggia mín, og fleiri bænda her vestan lands, at skilningar vit alls bú-smala, vari hann vid allri ólífian, so hann
+Hr. von Linne telr þeſsa jurt ban-væna, bædi naut-peningi og geit-fe, hellſt þvi ſem nykomid ſe i land manns, og ecki þeckia urtina; þat er þó hyggia mín, og fleiri bænda her veſtan lands, at ſkilningar vit alls bú-ſmala, vari hann vid allri ólífian, ſo hann
 
 ## PDF page 194 — printed page 179
 
-fordiz hana siálf-krafa, nema húngr eda þorsti naudgi hønum, á móti náttúru hanns.
+fordiz hana ſiálf-krafa, nema húngr eda þorſti naudgi hønum, á móti náttúru hanns.
 
 ### CXLIII. Saud-laukr.
 
-*Triglochin maritimum perenne, palustre. Hexandria Trigynia.*
+*Triglochin maritimum perenne, paluſtre. Hexandria Trigynia.*
 
-Sv. Kiærsælting.
+Sv. Kiærſælting.
 
-Þetta gras er besta fódr bædi nauta og sauda, enn af þvi her kemr opt med sand-falli af austri líka sædrif, enn urtin siálf er miøg søllt, þá skilr saud-fe hana eptir i beitar landi á vetrum upprifna, sem eg hefi opt adgætt her skamt frá bæ mínum, i røku hallendi.
+Þetta gras er beſta fódr bædi nauta og ſauda, enn af þvi her kemr opt med ſand-falli af auſtri líka ſædrif, enn urtin ſiálf er miøg ſøllt, þá ſkilr ſaud-fe hana eptir i beitar landi á vetrum upprifna, ſem eg hefi opt adgætt her ſkamt frá bæ mínum, i røku hallendi.
 
-Tonning hrósar þessari sølltu feitu urt og segir at gott væri at sá til hennar, þar sem at er væta og mosi, og helst hvar vatn stendr yfir møsanum á vetrum, hún vari vel, þar sem hún er einu sinni innkomin.
+Tonning hróſar þeſsari ſølltu feitu urt og ſegir at gott væri at ſá til hennar, þar ſem at er væta og moſi, og helſt hvar vatn ſtendr yfir møſanum á vetrum, hún vari vel, þar ſem hún er einu ſinni innkomin.
 
-Her hefur eg ecki, þat eg man, sed hana i full-búnu fræi, og hefur eg þó gætt þess,
+Her hefur eg ecki, þat eg man, ſed hana i full-búnu fræi, og hefur eg þó gætt þeſs,
 
 ## PDF page 195 — printed page 180
 
-helst þar er bú-jørd mín tekr nafn af þessari jurt, sem her er mikid af, og máske hafi verid meira ádr til forna, þegar bærinn tók nafn af henni.
+helſt þar er bú-jørd mín tekr nafn af þeſsari jurt, ſem her er mikid af, og máſke hafi verid meira ádr til forna, þegar bærinn tók nafn af henni.
 
-At saud-fe skili þessa urt eptir i haga vegna ofseltu, kann eg ei víst segia, þvi hún kann at rífaz upp af þvi, og verda sídan eptir at þvi óvøru; líka hefur feid her i sama stad gras-vidi, sem er þess sælgæti.
+At ſaud-fe ſkili þeſsa urt eptir i haga vegna ofſeltu, kann eg ei víſt ſegia, þvi hún kann at rífaz upp af þvi, og verda ſídan eptir at þvi óvøru; líka hefur feid her i ſama ſtad gras-vidi, ſem er þeſs ſælgæti.
 
-### CXLIV. Saud-qvistr.
+### CXLIV. Saud-qviſtr.
 
 *Salix repens, pumila, graminea, herbacea. Dioecia diandria.*
 
-Þessi vídir-tegund er ein þarfasta, þvi hún hefur vidlíka verkan, sem hinar adrar vidir-tegundir, enn er þó miúkara fódur fyrir allann pening, þvi fitnar peningr fliótar af hønum enn ødrum vídi.
+Þeſsi vídir-tegund er ein þarfaſta, þvi hún hefur vidlíka verkan, ſem hinar adrar vidir-tegundir, enn er þó miúkara fódur fyrir allann pening, þvi fitnar peningr fliótar af hønum enn ødrum vídi.
 
-Þat er almenn søgn, at þat verdi betri skinn af slátur-fe, sem þat hefur gengid á
+Þat er almenn ſøgn, at þat verdi betri ſkinn af ſlátur-fe, ſem þat hefur gengid á
 
 ## PDF page 196 — printed page 181
 
-saud-qvistar landi um sumar, enn þó ønnur gód beit væri.
+ſaud-qviſtar landi um ſumar, enn þó ønnur gód beit væri.
 
-Kálfar, lømb, og allt undan-elldi, hefur alldrei betri þrif, enn þegar þat fær beiti-qvist; þat er betra enn hid besta hey, þvi þessi saud- eda beiti-qistr bædi fædir, elr og feitir allann bú-pening og bú-smala; þó er hann betri fyrir geldann enn mylkann pening.
+Kálfar, lømb, og allt undan-elldi, hefur alldrei betri þrif, enn þegar þat fær beiti-qviſt; þat er betra enn hid beſta hey, þvi þeſsi ſaud- eda beiti-qiſtr bædi fædir, elr og feitir allann bú-pening og bú-ſmala; þó er hann betri fyrir geldann enn mylkann pening.
 
 ### CXLV. Sef.
 
@@ -2877,289 +2877,289 @@ Nor. Kyll-Frytle.
 
 Dan. Siv-Græs.
 
-Þydsk. Wasser-Gras.
+Þydſk. Waſſer-Gras.
 
-Menn segia, at mergurinn innann úr sefinu, kunni at brúkaz til kerta-raka.
+Menn ſegia, at mergurinn innann úr ſefinu, kunni at brúkaz til kerta-raka.
 
-Sef kalla vorir landar og so Scirpus culmo tereti lacustris. Gunnerus. Hann
+Sef kalla vorir landar og ſo Scirpus culmo tereti lacuſtris. Gunnerus. Hann
 
 ## PDF page 197 — printed page 182
 
-brúkaz i sængur, þvi at flær tímgaz eigi þar i, so sem i hálmi; þat má vel brúkaz fyri tród á hús, þegar þat er ádr vel þurt, og best árs-gamallt, skal þat tród vera vel hálfrar álnar þyckt i fyrstu.
+brúkaz i ſængur, þvi at flær tímgaz eigi þar i, ſo ſem i hálmi; þat má vel brúkaz fyri tród á hús, þegar þat er ádr vel þurt, og beſt árs-gamallt, ſkal þat tród vera vel hálfrar álnar þyckt i fyrſtu.
 
-Ræturnar geta ordid at mati, maladar sem korn, og brúkaz þat miøl til brauds eda grauta.
+Ræturnar geta ordid at mati, maladar ſem korn, og brúkaz þat miøl til brauds eda grauta.
 
-Nockrir segia þessa urt vera eina med Triandria digynia. enn þat hefi eg eigi getad sied her vestra, þar sem eg hefi atgætt; þat munar og so lítlu.
+Nockrir ſegia þeſsa urt vera eina med Triandria digynia. enn þat hefi eg eigi getad ſied her veſtra, þar ſem eg hefi atgætt; þat munar og ſo lítlu.
 
-### CXLVI. Sel-gresi.
+### CXLVI. Sel-greſi.
 
-*Plantago angustifolia, lanceolata, coronopus. Tetrandria Monogynia.*
+*Plantago anguſtifolia, lanceolata, coronopus. Tetrandria Monogynia.*
 
-Rót þessarar urtar kallaz svína-rót sum stadar; seydi af henni grædir og þerrar; inntekin hressir hún, gód vid qvefi, blód-sótt og búk-hlaupi, drepr líka orma i idrum manna.
+Rót þeſsarar urtar kallaz ſvína-rót ſum ſtadar; ſeydi af henni grædir og þerrar; inntekin hreſsir hún, gód vid qvefi, blód-ſótt og búk-hlaupi, drepr líka orma i idrum manna.
 
 ## PDF page 198 — printed page 183
 
-Se þessi rót marin saman vid vall-humal, og so løgd vid sár, grædir þat enn betr.
+Se þeſsi rót marin ſaman vid vall-humal, og ſo løgd vid ſár, grædir þat enn betr.
 
-Rót þessarar urtar i víni sodin, læknar alla bresti hland-blødrunnar, se hún so etin.
+Rót þeſsarar urtar i víni ſodin, læknar alla breſti hland-blødrunnar, ſe hún ſo etin.
 
-Sel-gresi, má brúka sem kál, til súpu á vor-dag, at dæmi Nordmanna, fyrr enn urtin kemr i blómstr; enn upp frá þvi er hún lakari.
+Sel-greſi, má brúka ſem kál, til ſúpu á vor-dag, at dæmi Nordmanna, fyrr enn urtin kemr i blómſtr; enn upp frá þvi er hún lakari.
 
-Sel-gresi matbúid og etid sem kál, læknar innvortis sár, líf-syki og allan blód-gáng upp eda nidr; sama verkar løgr af þvi; hann er og so gódr at væta i hønum klút, og leggia vid høfud-verk; se hann i augu edr eyru borinn, læknar hann hvort-tveggia bædi syn og heyrn.
+Sel-greſi matbúid og etid ſem kál, læknar innvortis ſár, líf-ſyki og allan blód-gáng upp eda nidr; ſama verkar løgr af þvi; hann er og ſo gódr at væta i hønum klút, og leggia vid høfud-verk; ſe hann i augu edr eyru borinn, læknar hann hvort-tveggia bædi ſyn og heyrn.
 
-Sami løgr læknar munn-svida, samt bólgu i munni og qverkum, ef menn skola opt munninn þar med.
+Sami løgr læknar munn-ſvida, ſamt bólgu i munni og qverkum, ef menn ſkola opt munninn þar med.
 
-Urtin siálf eydir og dreifir heima-komu, og annari bólgu, sem er heit.
+Urtin ſiálf eydir og dreifir heima-komu, og annari bólgu, ſem er heit.
 
 ## PDF page 199 — printed page 184
 
 ### Sína.
 
-*Gramen exsuccum, Carex exsucca.*
+*Gramen exſuccum, Carex exſucca.*
 
-Þetta visnada gras, má brúka til elld qveikiu, sem annad tundr; þvi segia menn um reidi-giarnann mann: hann er eins og elldr i sínu.
+Þetta viſnada gras, má brúka til elld qveikiu, ſem annad tundr; þvi ſegia menn um reidi-giarnann mann: hann er eins og elldr i ſínu.
 
 ### CXLVII. Skarfa-kál.
 
-Rettar at kalla Skurfu-kál (edr eptir ordfæri Englismanna,) Scurf, Scurfineß, Scurvy-graß.
+Rettar at kalla Skurfu-kál (edr eptir ordfæri Engliſmanna,) Scurf, Scurfineß, Scurvy-graß.
 
-*Cochlearia. Tetradynamia siliqvosa.*
+*Cochlearia. Tetradynamia ſiliqvoſa.*
 
 Nor. Cochleare, Finnmarke-Kaal. Stort Erichs-Græs, Skiørbugs-græs
 
 Dan. Skee-Urt, Cochlearie, Skiørbugs-urt.
 
-Þydsk. Løffel Kraut.
+Þydſk. Løffel Kraut.
 
-Þessi urt er halldin ein sú allra bezta i móti skir-biúgi, hún er og gód i móti tída-stemmu qvenna.
+Þeſsi urt er halldin ein ſú allra bezta i móti ſkir-biúgi, hún er og gód i móti tída-ſtemmu qvenna.
 
 ## PDF page 200 — printed page 185
 
-Af skarfa-káli giøriz grautr, sem af ødru káli, má þat líka sallta til matar, og geyma so; líka giøriz þar af gott og hollt salat.
+Af ſkarfa-káli giøriz grautr, ſem af ødru káli, má þat líka ſallta til matar, og geyma ſo; líka giøriz þar af gott og hollt ſalat.
 
-At setia brenni-vín, franskt eda danskt, ellegar og so franskt vín á skarfa-káls blómstr, gefr hollann dryck á fastandi maga, helst þeim sem hætt er vid skir-biúgi; gott er líka at skola þar med munninn vid and-fylu.
+At ſetia brenni-vín, franſkt eda danſkt, ellegar og ſo franſkt vín á ſkarfa-káls blómſtr, gefr hollann dryck á faſtandi maga, helſt þeim ſem hætt er vid ſkir-biúgi; gott er líka at ſkola þar med munninn vid and-fylu.
 
-Gott franskt brenni-vín, sem stadid hefur á blómi skarfa-káls (helldr enn blødum þess) her um þriá mánadi, er ypparlegt til at smyria med kullda bólgu, og allan þann kullda, sem setr sig á vissan stad líkamans, og hleypir þar saman blódi; þó er enn betra at væta miúka lyu i þeim sama legi, og leggia hann yfir kullda þrotann.
+Gott franſkt brenni-vín, ſem ſtadid hefur á blómi ſkarfa-káls (helldr enn blødum þeſs) her um þriá mánadi, er ypparlegt til at ſmyria med kullda bólgu, og allan þann kullda, ſem ſetr ſig á viſsan ſtad líkamans, og hleypir þar ſaman blódi; þó er enn betra at væta miúka lyu i þeim ſama legi, og leggia hann yfir kullda þrotann.
 
-Skarí-fífíll, siá unda-fífíll.
+Skarí-fífíll, ſiá unda-fífíll.
 
 ## PDF page 201 — printed page 186
 
-### CXLVIII. Skelia-mosi.
+### CXLVIII. Skelia-moſi.
 
-*Lichen gelidus, crustaceus. Cryptogamia.*
+*Lichen gelidus, cruſtaceus. Cryptogamia.*
 
-Nor. Kall-Mosse, Kall Skiærpa.
+Nor. Kall-Moſſe, Kall Skiærpa.
 
-Þessi mosi hefur vidlíka, edr nockud veikari krapt at lita allslags verk, sem sá almenni litunar mosi: enn af þvi vídast er lítill fengr i hønum, þá giøra menn ser minna ómak at reyna hann betr.
+Þeſsi moſi hefur vidlíka, edr nockud veikari krapt at lita allſlags verk, ſem ſá almenni litunar moſi: enn af þvi vídaſt er lítill fengr i hønum, þá giøra menn ſer minna ómak at reyna hann betr.
 
-Skolla-fingr, siá Jafna-bródir.
+Skolla-fingr, ſiá Jafna-bródir.
 
 ### CXXLIX. Skya-fall edr Skya-blóm.
 
-*Flos coeli. Tremella Nostoc, plicata, undulata. Cryptogamia fungorum.*
+*Flos coeli. Tremella Noſtoc, plicata, undulata. Cryptogamia fungorum.*
 
 Nor. og Sv. Sky-Fall.
 
 Dan. Trølld-Smør.
 
-Nockrir her vestra kalla þetta sveppa-kyn tún-krepiu, af þess verkan, at bædi her á bæ og so vídar er ecki hættalaust, at
+Nockrir her veſtra kalla þetta ſveppa-kyn tún-krepiu, af þeſs verkan, at bædi her á bæ og ſo vídar er ecki hættalauſt, at
 
 ## PDF page 202 — printed page 187
 
-gánga i hallendi eptir regn, vegna þess menn renna úr spori á skya-fallinu: einninn skemmiz miøg hey, sem úti liggr i regnum, af þessum sama sveppi, sem hefur líka óþæga lykt.
+gánga i hallendi eptir regn, vegna þeſs menn renna úr ſpori á ſkya-fallinu: einninn ſkemmiz miøg hey, ſem úti liggr i regnum, af þeſsum ſama ſveppi, ſem hefur líka óþæga lykt.
 
-Þegar gras-ormurinn spillti her mest túnum og engium manna árid 1777, þá var þar lángmest af hønum, sem skya-fallid var vant at fylla alla rót á sumrum, og hellst haustum, enn þat sama ár sást einginn af þessum sveppum: hefur þvi, máske, gras-ormurinn lifad á sømu saft jardar, sem sveppr þessi vex af.
+Þegar gras-ormurinn ſpillti her meſt túnum og engium manna árid 1777, þá var þar lángmeſt af hønum, ſem ſkya-fallid var vant at fylla alla rót á ſumrum, og hellſt hauſtum, enn þat ſama ár ſáſt einginn af þeſsum ſveppum: hefur þvi, máſke, gras-ormurinn lifad á ſømu ſaft jardar, ſem ſveppr þeſsi vex af.
 
-Vatn vid einsaman sólar-hita destillerad eda dropid af þessum jardar ávexti, er sagt, at Sveitziskir læknar brúki til at stilla verki innvortis, og lækni allrahanda sár, líka átu-mein, eda krabba, þegar madr vætir dúk i þvi, og leggr vid útvortis.
+Vatn vid einſaman ſólar-hita deſtillerad eda dropid af þeſsum jardar ávexti, er ſagt, at Sveitziſkir læknar brúki til at ſtilla verki innvortis, og lækni allrahanda ſár, líka átu-mein, eda krabba, þegar madr vætir dúk i þvi, og leggr vid útvortis.
 
-Þydskir bændur styrkia med þvi hár-vøxt; þeir trúa og so þvi, at þessi ávextr, þurkadr
+Þydſkir bændur ſtyrkia med þvi hár-vøxt; þeir trúa og ſo þvi, at þeſsi ávextr, þurkadr
 
 ## PDF page 203 — printed page 188
 
-og malinn i smátt dupt eda miøl, verki sama og vatnid.
+og malinn i ſmátt dupt eda miøl, verki ſama og vatnid.
 
 ### CL. Sly.
 
-*Byssus lanuginosa. Flos aqvæ. Conferva palustris. Cryptogamia.*
+*Byſſus lanuginoſa. Flos aqvæ. Conferva paluſtris. Cryptogamia.*
 
-Nor. Vass-Blom, Fisk-Glunga, Vask-miøl.
+Nor. Vaſs-Blom, Fiſk-Glunga, Vaſk-miøl.
 
 Sv. Vatne-Blommer, Vatn-Glunga.
 
-Þessi vats-urt brúkaz til raks i kerti, og so kolur, og er hún þar til i mørgu betri enn fífan.
+Þeſsi vats-urt brúkaz til raks i kerti, og ſo kolur, og er hún þar til i mørgu betri enn fífan.
 
-Hana má brúka i hægindi og sængur-ver, líka lætr slyid spinnaz sem ull, vili menn brúka þat hentuglega til at stappa dags- og nætur-føt manna á milli fódra, eda til annarar uppfyllingar; enn so varanlegt sem ull verdr þat ecki.
+Hana má brúka i hægindi og ſængur-ver, líka lætr ſlyid ſpinnaz ſem ull, vili menn brúka þat hentuglega til at ſtappa dags- og nætur-føt manna á milli fódra, eda til annarar uppfyllingar; enn ſo varanlegt ſem ull verdr þat ecki.
 
 ## PDF page 204 — printed page 189
 
 ### CLI. Smári.
 
-*Trifolium pratense, flore albo. Diadelphia, decandria.*
+*Trifolium pratenſe, flore albo. Diadelphia, decandria.*
 
 Dan. Klever-Blad, vor Herres Brød, Himmel-Brød.
 
-Þydsk. Klee, Klever, Weisen-Klee.
+Þydſk. Klee, Klever, Weiſen-Klee.
 
-Þessi urt hefir frá fyrri ølld etin verid, af mønnum her á landi, bædi hrá og líka sodin i miólk; væri þá gott at saxa hana sem kál, þar til at sá matr yrdi frambærilegr. Siá mat-urta bók Hr. E. O. S.
+Þeſsi urt hefir frá fyrri ølld etin verid, af mønnum her á landi, bædi hrá og líka ſodin i miólk; væri þá gott at ſaxa hana ſem kál, þar til at ſá matr yrdi frambærilegr. Siá mat-urta bók Hr. E. O. S.
 
-Írar giøra gott braud af blómstrunum þessarar urtar, sem þeir kalla Chambroch, og verdr þat þeim at fullri næringu, gott væri at sá til þessarar urtar, þar hún er bædi hæf til mann-elldis, og líka gott fódr fyri allann qvik-fenad.
+Írar giøra gott braud af blómſtrunum þeſsarar urtar, ſem þeir kalla Chambroch, og verdr þat þeim at fullri næringu, gott væri at ſá til þeſsarar urtar, þar hún er bædi hæf til mann-elldis, og líka gott fódr fyri allann qvik-fenad.
 
-Smári hefir verid verdlagdr her i landi, þá smæra tunnan kostadi 10 álnir.
+Smári hefir verid verdlagdr her i landi, þá ſmæra tunnan koſtadi 10 álnir.
 
-Smædin-kál, siá Beria-arbi.
+Smædin-kál, ſiá Beria-arbi.
 
 ## PDF page 205 — printed page 190
 
 ### CLII. Snóka edr Snáka-hvønn.
 
-*Aegopodium, Podagraria. Herba Sti Gerhardi. Angelica sylvestris.*
+*Aegopodium, Podagraria. Herba Sti Gerhardi. Angelica ſylveſtris.*
 
 Nor. Sqvaller-Kaal.
 
 Dan. Vild Angelica, Svine-Kaal.
 
-Þydsk: Gersck, Geiß-Fuß.
+Þydſk: Gerſck, Geiß-Fuß.
 
-Þessi urt hefir sømu verkan, sem geitna hvønn, og er henni so lík, at þær skilr ei stórum annad enn þat, at þessi er minni enn hin, og er máske ei annad enn úrættud geitla, hún hefir þeckianlegra og og meira drag-farid innan i hvørium legg enn hin, sem er barkandi undir stødu, lands merki, og at þat se surt.
+Þeſsi urt hefir ſømu verkan, ſem geitna hvønn, og er henni ſo lík, at þær ſkilr ei ſtórum annad enn þat, at þeſsi er minni enn hin, og er máſke ei annad enn úrættud geitla, hún hefir þeckianlegra og og meira drag-farid innan i hvørium legg enn hin, ſem er barkandi undir ſtødu, lands merki, og at þat ſe ſurt.
 
 ### CLIII. Sóley.
 
 *Ranunculus acris. Polyandria Polygynia.*
 
-N. Smør Blomster, Soløie, Hane Fod.
+N. Smør Blomſter, Soløie, Hane Fod.
 
 Dan. Drage-Tæer, Hane Fod, Smør-Legger, Smør-Urt.
 
-Þessi sóley marin og vidløgd, hleypir upp vats-blødrum, og af þeim verda fúl
+Þeſsi ſóley marin og vidløgd, hleypir upp vats-blødrum, og af þeim verda fúl
 
 ## PDF page 206 — printed page 191
 
-sár, ef at sóleyin er látin brenna inn i holld manns; enn eins er hún gód og spáns-flugr, ef at hún liggr ecki lengr vid hørundid, enn til þess þat rodnar, og þá kemr sídan bladra af siálfri ser. Þegar þær blødrur falla, þá er gott at leggia þar yfir grædi-bløku.
+ſár, ef at ſóleyin er látin brenna inn i holld manns; enn eins er hún gód og ſpáns-flugr, ef at hún liggr ecki lengr vid hørundid, enn til þeſs þat rodnar, og þá kemr ſídan bladra af ſiálfri ſer. Þegar þær blødrur falla, þá er gott at leggia þar yfir grædi-bløku.
 
-Sóley er óhollt fódur fyrir allann pening, enn þó verst fyrir ásaud, sem sykiz þar af.
+Sóley er óhollt fódur fyrir allann pening, enn þó verſt fyrir áſaud, ſem ſykiz þar af.
 
-Sólsequia siá Fialla-fífíll.
+Sólſequia ſiá Fialla-fífíll.
 
 ### CXLIV. Sortu Lyng.
 
-*Uva ursi. Arbutus, caulibus procumbentibus, foliis integerrimis, sempervivens. Decandria Monogynia.*
+*Uva urſi. Arbutus, caulibus procumbentibus, foliis integerrimis, ſempervivens. Decandria Monogynia.*
 
 Nor. Meel-Beer, Miøl-Bær, Miølne-Bær.
 
-Þetta lyng barkar miøg; seydi þar af, ellegar af blødum þess, enn hellst af þess berium, (sem kallaz mudlingar, eda skilianligar ad segia munlingar,) ef þat er i súpu arla á
+Þetta lyng barkar miøg; ſeydi þar af, ellegar af blødum þeſs, enn hellſt af þeſs berium, (ſem kallaz mudlingar, eda ſkilianligar ad ſegia munlingar,) ef þat er i ſúpu arla á
 
 ## PDF page 207 — printed page 192
 
-morgni etid, er einkar hollt fyri þá sem þiást af stein-sótt, ellegar hland-stemmu.
+morgni etid, er einkar hollt fyri þá ſem þiáſt af ſtein-ſótt, ellegar hland-ſtemmu.
 
-Þat stillir líf-syki, þegar maginn er ádr vel hreinsadr; sama verkar seydi af blødunum, sem thee druckid.
+Þat ſtillir líf-ſyki, þegar maginn er ádr vel hreinſadr; ſama verkar ſeydi af blødunum, ſem thee druckid.
 
-Sortu-lyngs blød reykia enskir menn med tobaki, ellegar i tóbaks stad, og gáfu her um 5 ríkis-dali fyri pund af þeim, þegar þeim vóru fyrst færd þessi blød frá Vest-Indium, og nefnd Jackas Hapuk.
+Sortu-lyngs blød reykia enſkir menn med tobaki, ellegar i tóbaks ſtad, og gáfu her um 5 ríkis-dali fyri pund af þeim, þegar þeim vóru fyrſt færd þeſsi blød frá Veſt-Indium, og nefnd Jackas Hapuk.
 
-Ullar verk er litad i þessa lyngs legi, sem alkunnugt er, og verdr gul-móraudt.
+Ullar verk er litad i þeſsa lyngs legi, ſem alkunnugt er, og verdr gul-móraudt.
 
-Af vatni, sem lengi hefur á sortu-lyngs blødunum stadid, má giøra blek, med þvi móti, at láta koma eitt lód af járn-vítríli i einn pott lyng-lagar: næsta dag eptir er vícktrílid runnid og blekid algiørt, sem þat kann at verda, hafi þad stadid á hlyum stad um nóttina, annars þarf tvær nætur; betra er at hálft lod gúmmi komi þar til; i stadinn fyri vítríl má iarn-svarf hafa, enn þá verdr lengr at standa, og er þetta
+Af vatni, ſem lengi hefur á ſortu-lyngs blødunum ſtadid, má giøra blek, med þvi móti, at láta koma eitt lód af járn-vítríli i einn pott lyng-lagar: næſta dag eptir er vícktrílid runnid og blekid algiørt, ſem þat kann at verda, hafi þad ſtadid á hlyum ſtad um nóttina, annars þarf tvær nætur; betra er at hálft lod gúmmi komi þar til; i ſtadinn fyri vítríl má iarn-ſvarf hafa, enn þá verdr lengr at ſtanda, og er þetta
 
 ## PDF page 208 — printed page 193
 
-blek, sem her i landi brúkaz, so undir komid.
+blek, ſem her i landi brúkaz, ſo undir komid.
 
-Af sortu-lyngs og sortu legi giøra menn alment blek, med mikilli seydslu, og vidir-legium þar til; er þat vel brúkandi, hellst á þyckda og setta skrift.
+Af ſortu-lyngs og ſortu legi giøra menn alment blek, med mikilli ſeydſlu, og vidir-legium þar til; er þat vel brúkandi, hellſt á þyckda og ſetta ſkrift.
 
-Svíar lita grátt med þessum blødum og alúni; líka barka þeir med þeim ledr.
+Svíar lita grátt med þeſsum blødum og alúni; líka barka þeir med þeim ledr.
 
-Hálft qvintin af þessum blødum, eda helldr berium, inntekid hvern dag eptir annann, i hænsa- edr annari þesslags-súpu, 10 og allt til 14 daga, segia menn brióti stein; þar til má og brúka blødin þurkud og malin i dupt, sem eins er medfarid. Zinche.
+Hálft qvintin af þeſsum blødum, eda helldr berium, inntekid hvern dag eptir annann, i hænſa- edr annari þeſslags-ſúpu, 10 og allt til 14 daga, ſegia menn brióti ſtein; þar til má og brúka blødin þurkud og malin i dupt, ſem eins er medfarid. Zinche.
 
-Þessum raudleitu berium má safna á hausti, þaug fást stundum ecki fullordin, og þá eru þaug þurkud vid sól, enn verda þar af nockud súrari.
+Þeſsum raudleitu berium má ſafna á hauſti, þaug fáſt ſtundum ecki fullordin, og þá eru þaug þurkud vid ſól, enn verda þar af nockud ſúrari.
 
-Menn meria þaug, kreista úr þeim løginn i gegnum lerept og sióda hann i potti til þess hann þycknar, er hann þvi betri, sem hann er lengr sodinn; af þessum legi
+Menn meria þaug, kreiſta úr þeim løginn i gegnum lerept og ſióda hann i potti til þeſs hann þycknar, er hann þvi betri, ſem hann er lengr ſodinn; af þeſsum legi
 
 ## PDF page 209 — printed page 194
 
-taka menn nockur spón blød, blanda þar i víni og sykri, og reida þetta fram, til ídyfingar med allslags steikum.
+taka menn nockur ſpón blød, blanda þar i víni og ſykri, og reida þetta fram, til ídyfingar med allſlags ſteikum.
 
-Þessi saft ørfvar blódid og matar lystina; adrir sallta mudlinga i sykri og ediki, og þegar þá skal frambera, blanda þar vid sykrudu víni.
+Þeſsi ſaft ørfvar blódid og matar lyſtina; adrir ſallta mudlinga i ſykri og ediki, og þegar þá ſkal frambera, blanda þar vid ſykrudu víni.
 
 ### CLV. Søl.
 
-*Alga saccharifera. Fucus folio polytomo.*
+*Alga ſaccharifera. Fucus folio polytomo.*
 
 Nor. Søll, Søll-Blad, Blad-Tarre, Bu-Tarre.
 
 Dan. Stor Strand-Klever.
 
-Sølin giøra miúkt líf og næra þó, hafa þægann smek, eru holl og verda fliótt hvørium manni at næringu, líka þó veikr og lemagna se.
+Sølin giøra miúkt líf og næra þó, hafa þægann ſmek, eru holl og verda fliótt hvørium manni at næringu, líka þó veikr og lemagna ſe.
 
-Sølin hafa mikid fínt sallt i ser, og eru holl i køldum siúkdómum, þaug giøra bædi matar lyst og þorsta, lækna klýu, veria sió-syki, uppþembing og hard-lífi.
+Sølin hafa mikid fínt ſallt i ſer, og eru holl i køldum ſiúkdómum, þaug giøra bædi matar lyſt og þorſta, lækna klýu, veria ſió-ſyki, uppþembing og hard-lífi.
 
 ## PDF page 210 — printed page 195
 
-Þaug greida alla náttúrlega rás líkhamsins, þaug feita mann, og styrkia bædi karla og konur til barn-lagnadar; um þessi søl hefir vor sálugi lærdi madr, Landphysicus B. Pálsson, serilagi skrifad ágætann bækling, sem er betri enn so, at mitt hrós sæmi hann.
+Þaug greida alla náttúrlega rás líkhamſins, þaug feita mann, og ſtyrkia bædi karla og konur til barn-lagnadar; um þeſsi ſøl hefir vor ſálugi lærdi madr, Landphyſicus B. Pálsſon, ſerilagi ſkrifad ágætann bækling, ſem er betri enn ſo, at mitt hrós ſæmi hann.
 
-Þeir sem med ofdryckiu hafa spillt reglu maga síns og blóds-tempran, hafa gott af þvi, at brúka søl fyrir mat og krydd næsta dag.
+Þeir ſem med ofdryckiu hafa ſpillt reglu maga ſíns og blóds-tempran, hafa gott af þvi, at brúka ſøl fyrir mat og krydd næſta dag.
 
-Skottar eta søl, ei sídr enn ver. Gunn.
+Skottar eta ſøl, ei ſídr enn ver. Gunn.
 
 ### CLVI. Sølva-mædur.
 
 *Fucus ciliatus, edr helldr reticularis.*
 
-At þetta kyn siávar ávaxta se, eptir nafninu, vidur-elldi sølvanna, eda ønnur friófgan, kann eg ei fyri víst at segia, enn hitt er víst, at ecki vaxa søl nema þar sem sølva-mædur eru fyri; og sagan er sønn,
+At þetta kyn ſiávar ávaxta ſe, eptir nafninu, vidur-elldi ſølvanna, eda ønnur friófgan, kann eg ei fyri víſt at ſegia, enn hitt er víſt, at ecki vaxa ſøl nema þar ſem ſølva-mædur eru fyri; og ſagan er ſønn,
 
 ## PDF page 211 — printed page 196
 
-at nockr ágiarn madr, sem átti Hollt, einn bæ i Saurbæ sydra, þóttiz ei fá nógann sølva fiøru toll, og løgfesti sølva-fiøruna; enn næsta vor kom so mikid ís-rek, at allar sølvamædur rifuz upp, uxu þar ecki søl heil 3 ár eptir; þar af siá menn at sølvamædur eru annad hvert ung-vidi sølva, eda nockur ønnur urt, sem skylir at þeirra frævan.
+at nockr ágiarn madr, ſem átti Hollt, einn bæ i Saurbæ ſydra, þóttiz ei fá nógann ſølva fiøru toll, og løgfeſti ſølva-fiøruna; enn næſta vor kom ſo mikid ís-rek, at allar ſølvamædur rifuz upp, uxu þar ecki ſøl heil 3 ár eptir; þar af ſiá menn at ſølvamædur eru annad hvert ung-vidi ſølva, eda nockur ønnur urt, ſem ſkylir at þeirra frævan.
 
-Sølva-mædur eru bestar af øllu þángi, til at bera á aldingarda til ræktanar, at hausti; og er ei ólíklegt, at þær se ei verri, enn annad þáng til átu.
+Sølva-mædur eru beſtar af øllu þángi, til at bera á aldingarda til ræktanar, at hauſti; og er ei ólíklegt, at þær ſe ei verri, enn annad þáng til átu.
 
 ### CLVII. Stein-bløda þari.
 
 *Coralloides. Cryptogamia.*
 
-Þetta Lithophyton er síald-sied, þat rekr þó her i Patreks-firde stundum, i aust-nordann sióar gángi; er þessi steinda urt skøpud sem søl, og at þvi leiti hentugri til at húda málma, strax úr fiøru tekin, enn
+Þetta Lithophyton er ſíald-ſied, þat rekr þó her i Patreks-firde ſtundum, i auſt-nordann ſióar gángi; er þeſsi ſteinda urt ſkøpud ſem ſøl, og at þvi leiti hentugri til at húda málma, ſtrax úr fiøru tekin, enn
 
 ## PDF page 212 — printed page 197
 
-adrar stein-urta tegundir; hana má og so brúka til ymsrar annarar húss-pryde, vidlíka eda betr, enn þat annad sem skel-dyra kynin gefa.
+adrar ſtein-urta tegundir; hana má og ſo brúka til ymſrar annarar húſs-pryde, vidlíka eda betr, enn þat annad ſem ſkel-dyra kynin gefa.
 
 ### CLVIII. Stein-brytill, Steint-briótr.
 
 *Saxifraga. Decandria, digynia.*
 
-Nor. Field-Frue, Berg-Krans, Lunge-Græs, Feld-Rose.
+Nor. Field-Frue, Berg-Krans, Lunge-Græs, Feld-Roſe.
 
-Þessi urt hefir margar tegundir, enn kenningar nafn hafa þær allar af þvi, at fræid fyrst, og sídan rótin urtarinnar, brióta eda rettar sagt, eyda frá ser grióti og klettum, á medan þær eru at vaxa, (so sem líka hvønn og fleiri urtir giøra); hafa menn trúad, at eins brióti þær stein i manni, og greidi hland-rás, samt tída-føll qvenna, innteknar, en útvortis dreifi þær hvar sem þær eru vidlagdar.
+Þeſsi urt hefir margar tegundir, enn kenningar nafn hafa þær allar af þvi, at fræid fyrſt, og ſídan rótin urtarinnar, brióta eda rettar ſagt, eyda frá ſer grióti og klettum, á medan þær eru at vaxa, (ſo ſem líka hvønn og fleiri urtir giøra); hafa menn trúad, at eins brióti þær ſtein i manni, og greidi hland-rás, ſamt tída-føll qvenna, innteknar, en útvortis dreifi þær hvar ſem þær eru vidlagdar.
 
-Her meina eg helst þá Saxifragam, sem á fiøllum vex, og hefir briøskleg nedstu blød,
+Her meina eg helſt þá Saxifragam, ſem á fiøllum vex, og hefir briøſkleg nedſtu blød,
 
 ## PDF page 213 — printed page 198
 
-sem nú kallaz Saxifraga cotylidon. Seydi af þessum urtum brúka Normenn i móti upp-dráttar sótt, bædi manna og fenadar.
+ſem nú kallaz Saxifraga cotylidon. Seydi af þeſsum urtum brúka Normenn i móti upp-dráttar ſótt, bædi manna og fenadar.
 
-Stein-mosi, siá Geitna-skóf.
+Stein-moſi, ſiá Geitna-ſkóf.
 
-Stiúpu-blómi, siá Þrenníngar-gras.
+Stiúpu-blómi, ſiá Þrenníngar-gras.
 
-Storka-nef, siá blá-gresi.
+Storka-nef, ſiá blá-greſi.
 
-### CLIX. Stør, Star-gresi.
+### CLIX. Stør, Star-greſi.
 
 *Carex. Monæcia Triandria.*
 
 Dan. Star.
 
-Stør er alkendt myra-gras, eitt af þeim lakari fódur urtum, nema hvar fialla-stør hefir skiól af snió allann vetr, enn vætu og feitustu vøkvan af leysing hans á vori; sumir reikna þá vætu stør, jafn-góda hinni, er siór fellr yfir einu sinni eda lítlu meir á vetri, þó at hún vaxi á láglendi, og er þat trúlegt, þar til hefi eg líka her i Sveit fleiri enn eitt flædi-engia dæmi.
+Stør er alkendt myra-gras, eitt af þeim lakari fódur urtum, nema hvar fialla-ſtør hefir ſkiól af ſnió allann vetr, enn vætu og feituſtu vøkvan af leyſing hans á vori; ſumir reikna þá vætu ſtør, jafn-góda hinni, er ſiór fellr yfir einu ſinni eda lítlu meir á vetri, þó at hún vaxi á láglendi, og er þat trúlegt, þar til hefi eg líka her i Sveit fleiri enn eitt flædi-engia dæmi.
 
-Sú hvíta kvodulega saft stararinnar er gód at hella i voda stíngi, og líka er
+Sú hvíta kvodulega ſaft ſtararinnar er gód at hella i voda ſtíngi, og líka er
 
 ## PDF page 214 — printed page 199
 
-marin eda tuggin stør gott medal, til at leggia þar utan-fyrir, sem flís edr annad þesslags er i holldi manns, þat er út þarf at ná, þvi hún mykir og gleidr, þar sem hún er vidløgd.
+marin eda tuggin ſtør gott medal, til at leggia þar utan-fyrir, ſem flís edr annad þeſslags er i holldi manns, þat er út þarf at ná, þvi hún mykir og gleidr, þar ſem hún er vidløgd.
 
-Þá løkustu stør, hellst árs gamla, hafa menn ádr haft til tróds; og mun þat vera vidlíka rád, og þeirra er brúka þar til sef, og se eins þykt.
+Þá løkuſtu ſtør, hellſt árs gamla, hafa menn ádr haft til tróds; og mun þat vera vidlíka rád, og þeirra er brúka þar til ſef, og ſe eins þykt.
 
-Utan yfir torf leggia menn stør i smá vindlum, austr um land, og helldr þat vel regni, jafn-vel árum saman.
+Utan yfir torf leggia menn ſtør i ſmá vindlum, auſtr um land, og helldr þat vel regni, jafn-vel árum ſaman.
 
 ### CLX. Strand-kál.
 
@@ -3169,139 +3169,139 @@ Dan. & Nor. Strand-Kaal.
 
 Dan. Strand-Krage-Tæer, Ravne-Fod.
 
-Þetta strand-kál er etid, sem annad kál, og eins tilbúid i Norvegi, þat hefir líka her verid giørt.
+Þetta ſtrand-kál er etid, ſem annad kál, og eins tilbúid i Norvegi, þat hefir líka her verid giørt.
 
 ## PDF page 215 — printed page 200
 
-Sama urt læknar sár og drepr orma, med þvi móti ad hún purgerar, og hefur þess sídasta þó lítid gætt, þegar hún hefir her mat-reidd verid med rúg miøli gømlu.
+Sama urt læknar ſár og drepr orma, med þvi móti ad hún purgerar, og hefur þeſs ſídaſta þó lítid gætt, þegar hún hefir her mat-reidd verid med rúg miøli gømlu.
 
-Blødin úng má brúka sem salat, enn þaug eru miøg søllt, og þess vegna hentugri til súpu.
+Blødin úng má brúka ſem ſalat, enn þaug eru miøg ſøllt, og þeſs vegna hentugri til ſúpu.
 
-Þegar urtin er ordin stór, segia menn, at súpa af hennar blødum, giøri nockurn høfud-svima.
+Þegar urtin er ordin ſtór, ſegia menn, at ſúpa af hennar blødum, giøri nockurn høfud-ſvima.
 
-Urtin lyktar miøg þægilega, enn missir þá sætu lykt, þegar hún er þurkud.
+Urtin lyktar miøg þægilega, enn miſsir þá ſætu lykt, þegar hún er þurkud.
 
-Hún syniz vera skøpud af þeirri bestu forsión til þess, at sió-madr sem verdr at lenda vid eydi sanda, hafi þó strax nockud, sem endur-nærir hann.
+Hún ſyniz vera ſkøpud af þeirri beſtu forſión til þeſs, at ſió-madr ſem verdr at lenda vid eydi ſanda, hafi þó ſtrax nockud, ſem endur-nærir hann.
 
 ## PDF page 216 — printed page 201
 
 ### CLXI. Stúfa.
 
-*Scabiosa. Morsus diaboli. Tetrandria, Monogynia.*
+*Scabioſa. Morſus diaboli. Tetrandria, Monogynia.*
 
-Nor. Grøn-Skoll, Blaa-Koll, Blaa-Borst, Skore.
+Nor. Grøn-Skoll, Blaa-Koll, Blaa-Borſt, Skore.
 
 Dan. Diævels-Bid, Enge-Knop.
 
-Þydsk. Abbis. Teufels Abbis.
+Þydſk. Abbis. Teufels Abbis.
 
-Þessi urt vex her á landi i aust-fiørdum, enn ecki annars-stadar. Siá Islands Reisu-bók. Enn eg tel hana her, þó hún se mer ókend.
+Þeſsi urt vex her á landi i auſt-fiørdum, enn ecki annars-ſtadar. Siá Iſlands Reiſu-bók. Enn eg tel hana her, þó hún ſe mer ókend.
 
-Þat er gømul skrøk-saga, at þessi urt hafi fordum haft nedan vid rótina hnúd, sem kunni at lækna allar sóttir, enn illr púki, hafi af øfund bitid hann af, og þvi beri urtin þetta nafn.
+Þat er gømul ſkrøk-ſaga, at þeſsi urt hafi fordum haft nedan vid rótina hnúd, ſem kunni at lækna allar ſóttir, enn illr púki, hafi af øfund bitid hann af, og þvi beri urtin þetta nafn.
 
-Háleygir lita ullar garn døck-grænt, med blødum þessarar urtar: menn saxa þaug saman vid hóf-bløku, og sióda þaug so med ullar-garninu og litlu álúni i vatni, sídan
+Háleygir lita ullar garn døck-grænt, med blødum þeſsarar urtar: menn ſaxa þaug ſaman vid hóf-bløku, og ſióda þaug ſo med ullar-garninu og litlu álúni i vatni, ſídan
 
 ## PDF page 217 — printed page 202
 
-taka menn garnid upp, leggia smá-spækiur yfir ketilinn eda pottinn; þar yfir leggia menn tad-arba, þar á ofan lítid af øsku, þá garnid, aptr arba, og øsku efst; þar eptir er allt þetta byrgt med klædum, at gufuna leggi hvergi ut, helldr safniz øll i garnid, þá verdr þat døck-grænt.
+taka menn garnid upp, leggia ſmá-ſpækiur yfir ketilinn eda pottinn; þar yfir leggia menn tad-arba, þar á ofan lítid af øſku, þá garnid, aptr arba, og øſku efſt; þar eptir er allt þetta byrgt med klædum, at gufuna leggi hvergi ut, helldr ſafniz øll i garnid, þá verdr þat døck-grænt.
 
-Hr. von Linne segir nockud ødruvísi frá: hann segir so: ny blødin leggiaz i løginn, siódaz med garninu, sem svarar fiski-sudu, og er so látid liggia i pottinum til annars dags, þá at morgni taka menn garnid upp, sem enn syniz ei litad; þá heita menn løginn á ny, garnid legst á tre-spækiur yfir pottinum, og ofan yfir alla gufuna er hvolft keri, so hún fari ei út, þviat hún er eiginlega þat, sem grænkuna giørir; at morgni er allt úr pottinum tekid, undid, og blødunum burt kastad, lítilli øsku er bætt vid seydid, og er garnid þá seinast velkt þar nidri i, ádr þurkad se.
+Hr. von Linne ſegir nockud ødruvíſi frá: hann ſegir ſo: ny blødin leggiaz i løginn, ſiódaz med garninu, ſem ſvarar fiſki-ſudu, og er ſo látid liggia i pottinum til annars dags, þá at morgni taka menn garnid upp, ſem enn ſyniz ei litad; þá heita menn løginn á ny, garnid legſt á tre-ſpækiur yfir pottinum, og ofan yfir alla gufuna er hvolft keri, ſo hún fari ei út, þviat hún er eiginlega þat, ſem grænkuna giørir; at morgni er allt úr pottinum tekid, undid, og blødunum burt kaſtad, lítilli øſku er bætt vid ſeydid, og er garnid þá ſeinaſt velkt þar nidri i, ádr þurkad ſe.
 
 ## PDF page 218 — printed page 203
 
 ### CLXII. Súra.
 
-*Rumex vulgaris, Acetosa vulgaris. Hexandria Trigynia.*
+*Rumex vulgaris, Acetoſa vulgaris. Hexandria Trigynia.*
 
 Dan. & Nor. Syre, Enge-Syre.
 
-Þydsk. Sauer-Ampfer.
+Þydſk. Sauer-Ampfer.
 
-Þessi urt er bædi gód til lækninga og fædis; seydi súru rótar verdr raudt at liti, læknar mat leida, stillir þorsta og hita gallsins, ver rotnan.
+Þeſsi urt er bædi gód til lækninga og fædis; ſeydi ſúru rótar verdr raudt at liti, læknar mat leida, ſtillir þorſta og hita gallſins, ver rotnan.
 
-Saup af súru og skarfa-káli saman, er eitt hvort besta medal vid skir-biúgi, og gott kølldu-siúkum mønnum.
+Saup af ſúru og ſkarfa-káli ſaman, er eitt hvort beſta medal vid ſkir-biúgi, og gott kølldu-ſiúkum mønnum.
 
-Þessi urt temprar blóds hita, og hreinsar þat, enn styrkir hiarta og lifur, læknar gulu-sótt.
+Þeſsi urt temprar blóds hita, og hreinſar þat, enn ſtyrkir hiarta og lifur, læknar gulu-ſótt.
 
-Súru má her vel i alldin gørdum rækta, þat hefir eg reynt, og verda þá líka hennar blød stærri og saftugri.
+Súru má her vel i alldin gørdum rækta, þat hefir eg reynt, og verda þá líka hennar blød ſtærri og ſaftugri.
 
-Súru-fræ stillir laust líf, þat fræ má þurka og steyta til miøls, hvar af giøriz
+Súru-fræ ſtillir lauſt líf, þat fræ má þurka og ſteyta til miøls, hvar af giøriz
 
 ## PDF page 219 — printed page 204
 
-braud eda grautr, sem þó verkar helldr enn ecki hart líf, hellst þat braud sem þar af giøriz, þat læknar blód-sótt.
+braud eda grautr, ſem þó verkar helldr enn ecki hart líf, hellſt þat braud ſem þar af giøriz, þat læknar blód-ſótt.
 
-Af einum saman súru-blødum giøriz bædi innanlands og líka erlendis saup eda grautr, sem Danir kalla súr-kál: líka hefir her verid tilbúinn af þeim annar matr, i líkning af plock- eda láng-káli, sem her kallaz súrna-stappa, og þykir sælgæti.
+Af einum ſaman ſúru-blødum giøriz bædi innanlands og líka erlendis ſaup eda grautr, ſem Danir kalla ſúr-kál: líka hefir her verid tilbúinn af þeim annar matr, i líkning af plock- eda láng-káli, ſem her kallaz ſúrna-ſtappa, og þykir ſælgæti.
 
-Se súra brúkud i salats stad, med sykri og olíu og litlu ediki, er eitt hid besta hressandi og vidurqveikandi salat, og er þó so hægt og vída at fá.
+Se ſúra brúkud i ſalats ſtad, med ſykri og olíu og litlu ediki, er eitt hid beſta hreſsandi og vidurqveikandi ſalat, og er þó ſo hægt og vída at fá.
 
-Um súr-miólk Finna skrifar Hr. E. Olafsson. Finnar seyda líka miólk med súrum, og dreka strax.
+Um ſúr-miólk Finna ſkrifar Hr. E. Olafsſon. Finnar ſeyda líka miólk med ſúrum, og dreka ſtrax.
 
-Af súru-rótum fá Normenn og Lappir gulann eda bleikann lit, sióda sídan verkid i lút, at liturinn se fastari.
+Af ſúru-rótum fá Normenn og Lappir gulann eda bleikann lit, ſióda ſídan verkid i lút, at liturinn ſe faſtari.
 
-Nockrir leggia súru-blød i vatn, sem þá súrnar, er þat dregr súru saftina til sín, og er druckid á sumri, strax sem þat er
+Nockrir leggia ſúru-blød i vatn, ſem þá ſúrnar, er þat dregr ſúru ſaftina til ſín, og er druckid á ſumri, ſtrax ſem þat er
 
 ## PDF page 220 — printed page 205
 
-súrt ordid, enn þat geymiz ei lengi, þvi so lítt tilbúid fúlnar þat vid lánga bid.
+ſúrt ordid, enn þat geymiz ei lengi, þvi ſo lítt tilbúid fúlnar þat vid lánga bid.
 
-Sveppr, siá Æti-sveppr.
+Sveppr, ſiá Æti-ſveppr.
 
-Sæ-arbi, siá Strand-kál.
+Sæ-arbi, ſiá Strand-kál.
 
 ### CLXIII. Sæ-hvønn.
 
-*Imperatoria, Astrantia, Ostratium, Magistrantia. Pentandria, digynia.*
+*Imperatoria, Aſtrantia, Oſtratium, Magiſtrantia. Pentandria, digynia.*
 
-Þydsk. Meister-Wurz.
+Þydſk. Meiſter-Wurz.
 
-Þessi urt hefir verkanir líkar almennilegri hvønn, vermir og opnar maga, ørfar svita.
+Þeſsi urt hefir verkanir líkar almennilegri hvønn, vermir og opnar maga, ørfar ſvita.
 
-Þeim sem hafa nidur-falls sótt, er hún gód, bætir hráa, eydir vindi i maga, styrkir høfud.
+Þeim ſem hafa nidur-falls ſótt, er hún gód, bætir hráa, eydir vindi i maga, ſtyrkir høfud.
 
-Rótin sodin og etin med seydinu, eda hrá søxud og etin, er eitt besta medal til at verka tída-føll qvenna, sem hafa misst þaug; kallar Hofmann hana guddómlegt medal þar til. Hana má og eta saxada i mel-grauti eda braudi, til sama gagns.
+Rótin ſodin og etin med ſeydinu, eda hrá ſøxud og etin, er eitt beſta medal til at verka tída-føll qvenna, ſem hafa miſſt þaug; kallar Hofmann hana guddómlegt medal þar til. Hana má og eta ſaxada i mel-grauti eda braudi, til ſama gagns.
 
 ## PDF page 221 — printed page 206
 
-Vín, sem á henni hefir stadid, er sagt rett gód lækning vid innan-tøkum, og øllum siúkleika magans, item hósta og hryglu, sem af kullda koma, líka vats-sótt.
+Vín, ſem á henni hefir ſtadid, er ſagt rett gód lækning vid innan-tøkum, og øllum ſiúkleika magans, item hóſta og hryglu, ſem af kullda koma, líka vats-ſótt.
 
-Hvanna rótar dygdir, sem til lækninga þiena, hefir sæ-hvønn allar, og þó hellst þær, sem veria skadsømu lopti. Vín, sem á henni stód, eydir lenda-steini, ørfar hland-rás og svita; rótin marin og løgd vid þrota og hnúta á líkama manns, eydir þeim.
+Hvanna rótar dygdir, ſem til lækninga þiena, hefir ſæ-hvønn allar, og þó hellſt þær, ſem veria ſkadſømu lopti. Vín, ſem á henni ſtód, eydir lenda-ſteini, ørfar hland-rás og ſvita; rótin marin og løgd vid þrota og hnúta á líkama manns, eydir þeim.
 
-Tad-arbi, siá Arbi.
+Tad-arbi, ſiá Arbi.
 
-Tartufflur, siá Jard-epli.
+Tartufflur, ſiá Jard-epli.
 
 ### CLXIV. Tiarna-ellting.
 
-*Eqvisetum palustre, vel fluviatile. Cryptogamia.*
+*Eqviſetum paluſtre, vel fluviatile. Cryptogamia.*
 
-N. Bursnell. Sv. Knæ græs, Ledgræs.
+N. Burſnell. Sv. Knæ græs, Ledgræs.
 
-Þydsk. Pferde-Schwanz.
+Þydſk. Pferde-Schwanz.
 
-Þessi urt er gott náuta-fódr, enn ecki annars penings; i hallæri hefir þat verid til
+Þeſsi urt er gott náuta-fódr, enn ecki annars penings; i hallæri hefir þat verid til
 
 ## PDF page 222 — printed page 207
 
-bragds tekid, at þurka þessa urt med rótum, mala sídan til miøls, og brúka þat sama miøl, med ødru, til grauta eda brauda.
+bragds tekid, at þurka þeſsa urt med rótum, mala ſídan til miøls, og brúka þat ſama miøl, med ødru, til grauta eda brauda.
 
-Hún kann og so brúkaz, eins og um mosa er sagt, at geyma i vand-ræktada hluti.
+Hún kann og ſo brúkaz, eins og um moſa er ſagt, at geyma i vand-ræktada hluti.
 
-### CLXV. Tiarna-stør.
+### CLXV. Tiarna-ſtør.
 
-*Carex acuta, limosa, maxima, Monoecia, Triandria.*
+*Carex acuta, limoſa, maxima, Monoecia, Triandria.*
 
 Nor. Rød-Star. Svart-Star.
 
 Dan. Stort Cyper-Græs.
 
-Þydsk. Cyper-Græs, Berst, Plaz-Græs.
+Þydſk. Cyper-Græs, Berſt, Plaz-Græs.
 
-Þessi urt gefr i ymsum stødum uppgripa slægiu, enn lett hey-fáng i bygdum, til hollda og mergiar, nockud betri til miólkur.
+Þeſsi urt gefr i ymſum ſtødum uppgripa ſlægiu, enn lett hey-fáng i bygdum, til hollda og mergiar, nockud betri til miólkur.
 
-Þá er þessi stør best, er tiarnir þorna upp af henni á sumrum, og se hún þá strax slegin, og þorne eptir hendinni.
+Þá er þeſsi ſtør beſt, er tiarnir þorna upp af henni á ſumrum, og ſe hún þá ſtrax ſlegin, og þorne eptir hendinni.
 
-Tís-fióla, siá Hunda-fióla.
+Tís-fióla, ſiá Hunda-fióla.
 
 ## PDF page 223 — printed page 208
 
@@ -3311,49 +3311,49 @@ Tís-fióla, siá Hunda-fióla.
 
 Dan. Bregne, Hanbregne.
 
-Þydsk. Farenkraut.
+Þydſk. Farenkraut.
 
-Seydi af tófu-grasi segia menn gott vid qvefi, hósta, allri brióst-veiki, og kláda, þat opni milti, ørfi hland-rás, eydi uppþembingi, og ormum i manni. Zinche.
+Seydi af tófu-graſi ſegia menn gott vid qvefi, hóſta, allri brióſt-veiki, og kláda, þat opni milti, ørfi hland-rás, eydi uppþembingi, og ormum i manni. Zinche.
 
-Falli hestr nidr án orsaka, sem menn kalla trøll-ridinn, þá má leggia nockud af þessari urt, undir túngu rætur hanns; hann kastar strax frá ser vatni sínu og tadi, og sú syki batnar hønum, so hann stendr heill upp; þetta skrifar Hr. Strøm.
+Falli heſtr nidr án orſaka, ſem menn kalla trøll-ridinn, þá má leggia nockud af þeſsari urt, undir túngu rætur hanns; hann kaſtar ſtrax frá ſer vatni ſínu og tadi, og ſú ſyki batnar hønum, ſo hann ſtendr heill upp; þetta ſkrifar Hr. Strøm.
 
-Ena sømu verkan hefr tófu-grasid synt her á einni kú, sem i þriá døgur hafdi ei upp stadid.
+Ena ſømu verkan hefr tófu-graſid ſynt her á einni kú, ſem i þriá døgur hafdi ei upp ſtadid.
 
 ## PDF page 224 — printed page 209
 
-Tóu-gras er gott miólkur-hey kúa, og eitthvert besta fódr alls penings, sem læknar hann og styrkir siúkann og høradann.
+Tóu-gras er gott miólkur-hey kúa, og eitthvert beſta fódr alls penings, ſem læknar hann og ſtyrkir ſiúkann og høradann.
 
-Rætur þessarar urtar mega brúkaz til brauda, og þat hafa adrar þiódir einninn giørt. Gunnerus.
+Rætur þeſsarar urtar mega brúkaz til brauda, og þat hafa adrar þiódir einninn giørt. Gunnerus.
 
-Fátækir Normenn brúka líka miøl þessarar urtar til øl-gerdar, og bæta þar vid einum þridiúngi malts.
+Fátækir Normenn brúka líka miøl þeſsarar urtar til øl-gerdar, og bæta þar vid einum þridiúngi malts.
 
 ### CLXVII. Trølla-grøs.
 
 *Lichen albus, perforatus, maximus. Cryptogamia.*
 
-Þessi trølla-grøs eru miøg lík hreina-mosa, enn eru stærri og enn hvítari; þaug mega eins brúkaz, sem nefndr hreina-mosi, og hafa vidlíka verkan.
+Þeſsi trølla-grøs eru miøg lík hreina-moſa, enn eru ſtærri og enn hvítari; þaug mega eins brúkaz, ſem nefndr hreina-moſi, og hafa vidlíka verkan.
 
-Tún-fífíll siá fífill.
+Tún-fífíll ſiá fífill.
 
 ## PDF page 225 — printed page 210
 
 ### CLXVIII. Túngl-urt.
 
-*Osmunda lunaria. Cryptogamia.*
+*Oſmunda lunaria. Cryptogamia.*
 
 Dan. Maane-Rude.
 
-Þydsk. Mond-Raute, Mond-Kraut.
+Þydſk. Mond-Raute, Mond-Kraut.
 
-Þessi urt er halldin gód vid qvefi, og stillir fleiri afrásir líkamans; útvortis er hún vidløgd til at greida fæding qvenna.
+Þeſsi urt er halldin gód vid qvefi, og ſtillir fleiri afráſir líkamans; útvortis er hún vidløgd til at greida fæding qvenna.
 
-Þó þessi urt se þyck og saftar-mikil, þá etr hana her enginn peningr, so hún ver sig siálf heila á stødla bóli, allt sumar; enn her er lítid af henni.
+Þó þeſsi urt ſe þyck og ſaftar-mikil, þá etr hana her enginn peningr, ſo hún ver ſig ſiálf heila á ſtødla bóli, allt ſumar; enn her er lítid af henni.
 
-Tún-krepia siá skya-fall.
+Tún-krepia ſiá ſkya-fall.
 
-Tún-súra siá súra.
+Tún-ſúra ſiá ſúra.
 
-### CLXIX. Vatna-sóley.
+### CLXIX. Vatna-ſóley.
 
 *Ranunculus aqvaticus, capillaceus. Polyandria polygynia.*
 
@@ -3361,59 +3361,59 @@ Nor. Vas-Soley.
 
 Dan. Haaragtig Vand-Hanefod.
 
-Þydsk. Wasser-Haulein.
+Þydſk. Waſſer-Haulein.
 
-Þessi urt er halldin skadvæn og jafnvel eitrud fyrir allann bú-pening, hellst
+Þeſsi urt er halldin ſkadvæn og jafnvel eitrud fyrir allann bú-pening, hellſt
 
 ## PDF page 226 — printed page 211
 
-saud-fe, enda sneidir allr peningr hiá henni i haganum; þat er órád at þurka hana saman vid annad hey; her vex mikid af henni, i síki nockru vid vatnid, hvar hún er aud þækt af fari sínu, og hvítu blómstri.
+ſaud-fe, enda ſneidir allr peningr hiá henni i haganum; þat er órád at þurka hana ſaman vid annad hey; her vex mikid af henni, i ſíki nockru vid vatnid, hvar hún er aud þækt af fari ſínu, og hvítu blómſtri.
 
 ### CLXX. Vall-humall.
 
-*Millefolium, Tonacetum, Achillea. Supercilium Veneris. Syngenesia. Polygamia superflua.*
+*Millefolium, Tonacetum, Achillea. Supercilium Veneris. Syngeneſia. Polygamia ſuperflua.*
 
 Nor. Jørd-Humle.
 
 Dan. Røllike, Garbe.
 
-Þydsk. Tausendblad, Schaf-Garbe.
+Þydſk. Tauſendblad, Schaf-Garbe.
 
-Þessi jurt er ein besta læknis-urt til at græda sár, og at stilla allt blód-lát innvortis og útvortis, einkum seydid af henni. Hún hreinsar blód, brúkud sem thee, læknar innan-tøkur, uppsølu og hland-stemmu.
+Þeſsi jurt er ein beſta læknis-urt til at græda ſár, og at ſtilla allt blód-lát innvortis og útvortis, einkum ſeydid af henni. Hún hreinſar blód, brúkud ſem thee, læknar innan-tøkur, uppſølu og hland-ſtemmu.
 
-Utvortis vidløgd græn og marin, bætir hún høfud-verk, item haul og fleiri eymstr.
+Utvortis vidløgd græn og marin, bætir hún høfud-verk, item haul og fleiri eymſtr.
 
 ## PDF page 227 — printed page 212
 
-Þurkud og steytt i dupt, hreinsar hún og læknar øll sár; i munni tuggin, læknar hún sárt tann-hold og qverkar. Ny rótin, þá henni er i nasir stúngid, segia menn giøri nasa-blód, edr at minsta kosti, veki dreyra.
+Þurkud og ſteytt i dupt, hreinſar hún og læknar øll ſár; i munni tuggin, læknar hún ſárt tann-hold og qverkar. Ny rótin, þá henni er i naſir ſtúngid, ſegia menn giøri naſa-blód, edr at minſta koſti, veki dreyra.
 
-Seydi af vall-humli drecka konur, sem kenna ser leita-sóttar i Svía-ríki. Þar er og so vall-humall brúkadr, til at troda utan med líkum manna i kistum, at þaug rotni seinna, og ná-lykt verdi minni af þeim.
+Seydi af vall-humli drecka konur, ſem kenna ſer leita-ſóttar i Svía-ríki. Þar er og ſo vall-humall brúkadr, til at troda utan med líkum manna i kiſtum, at þaug rotni ſeinna, og ná-lykt verdi minni af þeim.
 
-Þessi urt, sodin i smiøri, læknar vel sár, útbrot og geitur barna.
+Þeſsi urt, ſodin i ſmiøri, læknar vel ſár, útbrot og geitur barna.
 
-Nockrir á medal Svía brúka hana i humalls stad til øl-gerdar, og segia menn þat verdi áfengt.
+Nockrir á medal Svía brúka hana i humalls ſtad til øl-gerdar, og ſegia menn þat verdi áfengt.
 
-Klád-fellt fe er gott at þvo i seydi þessarar urtar; þó er betra at leggia vondul af henni, sodinn i vatni og heitann, vid þann klád-fellda lim.
+Klád-fellt fe er gott at þvo i ſeydi þeſsarar urtar; þó er betra at leggia vondul af henni, ſodinn i vatni og heitann, vid þann klád-fellda lim.
 
-Flest innan mein kúa og ásaudar læknar hún, se hennar seydi hellt ofan i fenadinn.
+Fleſt innan mein kúa og áſaudar læknar hún, ſe hennar ſeydi hellt ofan i fenadinn.
 
 ## PDF page 228 — printed page 213
 
-Sá sem hefir ofetid edr ofdruckid at qvølldi, drecki vel sterkt seydi þessarar urtar, sem thee at morgni, og hefir hann gott af þvi, líka hinn sem hafdi uppþembing af óhollri eda megnri fædu, þá maginn kunni ecki melta.
+Sá ſem hefir ofetid edr ofdruckid at qvølldi, drecki vel ſterkt ſeydi þeſsarar urtar, ſem thee at morgni, og hefir hann gott af þvi, líka hinn ſem hafdi uppþembing af óhollri eda megnri fædu, þá maginn kunni ecki melta.
 
-Vargs-lappi, siá Jafna-bródir.
+Vargs-lappi, ſiá Jafna-bródir.
 
-### CLXXI. Vatna-sef.
+### CLXXI. Vatna-ſef.
 
-*Scirpus palustris, culmo tereti, Scirpus eqviseti capitulo majori. Cryptogamia.*
+*Scirpus paluſtris, culmo tereti, Scirpus eqviſeti capitulo majori. Cryptogamia.*
 
 Nor. Knap-Sef, Myr-Sef.
 
-Dan. Siv, stor Siv, med Heste-rumpes Knoppe.
+Dan. Siv, ſtor Siv, med Heſte-rumpes Knoppe.
 
-Þetta sef er svínum besta sumar beit, og líka á vetrum þurkad, gott fódr halldid i Svía-ríki.
+Þetta ſef er ſvínum beſta ſumar beit, og líka á vetrum þurkad, gott fódr halldid i Svía-ríki.
 
-Menn kalla þat og so gott i rúm fátækra manna, sem ecki eiga kost annars betra, þvi flær safniz ei at þvi.
+Menn kalla þat og ſo gott i rúm fátækra manna, ſem ecki eiga koſt annars betra, þvi flær ſafniz ei at þvi.
 
 ## PDF page 229 — printed page 214
 
@@ -3423,59 +3423,59 @@ Menn kalla þat og so gott i rúm fátækra manna, sem ecki eiga kost annars bet
 
 Dan. Lemmike, Vand-Arve.
 
-Þydsk. Bach-Bungen.
+Þydſk. Bach-Bungen.
 
-Þessi urt er miøg lík fergini, enn vex á þurrari stødum. Um þessa jurt hefir Theodorus Holm giørt bækling, sem er þrycktr 1761, hrósar hann miøg þessari jurt i móti ólmra hunda biti, helst þeirri serlegu verkan þar af, sem kallaz Hydrophobia. Han skrifar so.
+Þeſsi urt er miøg lík fergini, enn vex á þurrari ſtødum. Um þeſsa jurt hefir Theodorus Holm giørt bækling, ſem er þrycktr 1761, hróſar hann miøg þeſsari jurt i móti ólmra hunda biti, helſt þeirri ſerlegu verkan þar af, ſem kallaz Hydrophobia. Han ſkrifar ſo.
 
-Urtin er gód at leggia yfir ill kaun og ønnur sár, hún er og gód at leggia yfir sár augu, þaug hreinsar hún og tekr sky af þeim; líka bletti af húdinni. Malin saman vid tóbak hreinsar hún nasir, læknar høfud- og tann-verk.
+Urtin er gód at leggia yfir ill kaun og ønnur ſár, hún er og gód at leggia yfir ſár augu, þaug hreinſar hún og tekr ſky af þeim; líka bletti af húdinni. Malin ſaman vid tóbak hreinſar hún naſir, læknar høfud- og tann-verk.
 
-Se hún malin til miøls og sodin i graut, og sá sami eins og bakstr vidlagdr flag-brióstid, læknar nidr-falls sótt og ásvik.
+Se hún malin til miøls og ſodin i graut, og ſá ſami eins og bakſtr vidlagdr flag-brióſtid, læknar nidr-falls ſótt og áſvik.
 
 ## PDF page 230 — printed page 215
 
-Innvortis hreinsar urtin lifrina, og ørfar tída-føll qvenna; hún er gód fyri þúnglynda menn, hellst løgr og saft úr henni, sem giørir miúkt og opid líf, er og gód vid nidr-falls sótt, hún þynnir blód, og hreinsar maga-slím, hún drepr orma i manni, þvi hún er beisk.
+Innvortis hreinſar urtin lifrina, og ørfar tída-føll qvenna; hún er gód fyri þúnglynda menn, hellſt løgr og ſaft úr henni, ſem giørir miúkt og opid líf, er og gód vid nidr-falls ſótt, hún þynnir blód, og hreinſar maga-ſlím, hún drepr orma i manni, þvi hún er beiſk.
 
-Allra mesta gagn urtarinnar og hennar rótar, er at lækna ólmra hunda-bit; er þá dupti hennar sád i sárid, nær þat er ádr þvegid i volgu vatni. Sama dupt tekr sá veiki inn, líka vatn eda løg rótarinnar.
+Allra meſta gagn urtarinnar og hennar rótar, er at lækna ólmra hunda-bit; er þá dupti hennar ſád i ſárid, nær þat er ádr þvegid i volgu vatni. Sama dupt tekr ſá veiki inn, líka vatn eda løg rótarinnar.
 
-Veg-breid, siá Grædi-súra.
+Veg-breid, ſiá Grædi-ſúra.
 
 ### CXXIII. Veg-arbi.
 
-*Cerastium vulgatum, Myosotis arvensis. Pentandria Monogynia.*
+*Ceraſtium vulgatum, Myoſotis arvenſis. Pentandria Monogynia.*
 
 Nor. Løen-Arve, Vej-Arve.
 
 Dan. Liden laaden Arve.
 
-Þessi arbi, sem er lodinn, med hvítu blómstri, má brúkaz marinn til at leggia yfir
+Þeſsi arbi, ſem er lodinn, med hvítu blómſtri, má brúkaz marinn til at leggia yfir
 
 ## PDF page 231 — printed page 216
 
-opin sár, til at græda þaug, og líka yfir þrota, at mykia hann.
+opin ſár, til at græda þaug, og líka yfir þrota, at mykia hann.
 
-Enginn peningr etr þessa urt, so eg hafi sed, og þat mun sannara, at hún se óholl innvortis.
+Enginn peningr etr þeſsa urt, ſo eg hafi ſed, og þat mun ſannara, at hún ſe óholl innvortis.
 
 ### CLXXIV. Veggia-arbi.
 
 *Polygonum aviculare. Centum-nodia officinarum. Octandria Trigynia.*
 
-Nor. og Dan. Hønse-Græs.
+Nor. og Dan. Hønſe-Græs.
 
 Dan. Vey-Græs, hundrede Knuder, Gaard-Græs, Tramp-Græs.
 
-Þydsk. Wege-Tritt, Wege-Gras.
+Þydſk. Wege-Tritt, Wege-Gras.
 
-Sumir kalla þessa urt raudan arba, þvi hann hefir raudt og smátt blómstr.
+Sumir kalla þeſsa urt raudan arba, þvi hann hefir raudt og ſmátt blómſtr.
 
-Urtin þurkar og þerrar, hennar løgr stemmir nasa-blód og blód-fall qvenna, nær klútr er vættr þar i og vidlagdr.
+Urtin þurkar og þerrar, hennar løgr ſtemmir naſa-blód og blód-fall qvenna, nær klútr er vættr þar i og vidlagdr.
 
-Rótin i miólk sodin og sú miólk druckin, brúkaz i Norvegi at stilla líf-syki.
+Rótin i miólk ſodin og ſú miólk druckin, brúkaz i Norvegi at ſtilla líf-ſyki.
 
 ## PDF page 232 — printed page 217
 
-Menn segaz hafa reynt, at þá þeir hafi at eins halldid þessari urt i hendi ser, til þess hún følnadi, hafi þeim batnad nasa-dreyri.
+Menn ſegaz hafa reynt, at þá þeir hafi at eins halldid þeſsari urt i hendi ſer, til þeſs hún følnadi, hafi þeim batnad naſa-dreyri.
 
-Hæns og allir smá-fuglar sækia miøg at fræi þessarar urtar á haustin, og segir Hr. von Linne, at hvar þessi urt vex, megi þat kalla tytlinga kynsins akr, sem fadir vor himneskr hefir gefid þvi til framfæris, so hver spaurr hafi þar sinn forda, þó hvørki sái hann nie safni i hlødur.
+Hæns og allir ſmá-fuglar ſækia miøg at fræi þeſsarar urtar á hauſtin, og ſegir Hr. von Linne, at hvar þeſsi urt vex, megi þat kalla tytlinga kynſins akr, ſem fadir vor himneſkr hefir gefid þvi til framfæris, ſo hver ſpaurr hafi þar ſinn forda, þó hvørki ſái hann nie ſafni i hlødur.
 
 ### CLXXV. Velants-urt.
 
@@ -3485,21 +3485,21 @@ Nor. Vendel-Rood, Vendings-Rood.
 
 Dan. Vild Baldrian, Valerian, Oyen-Rod, vild Nardus, Welangs-Urt.
 
-Þydsk. Wilder Baldrian, Kazen-Wurzel.
+Þydſk. Wilder Baldrian, Kazen-Wurzel.
 
-Þessa urt hafa nockrer kallad *Talistrum alpinum*. hennar seydi opnar og dreifir,
+Þeſsa urt hafa nockrer kallad *Taliſtrum alpinum*. hennar ſeydi opnar og dreifir,
 
 ## PDF page 233 — printed page 218
 
-flytir þvagi og vall-gángi, læknar gulu, líka útvortis vidløgd gømul sár og briósta-mein.
+flytir þvagi og vall-gángi, læknar gulu, líka útvortis vidløgd gømul ſár og brióſta-mein.
 
-Þat eru sagnir gamlar og hiátrú, at þessi urt giøri fyri karlmenn og øll karl-kend dyr.
+Þat eru ſagnir gamlar og hiátrú, at þeſsi urt giøri fyri karlmenn og øll karl-kend dyr.
 
-Urtin þurkud og malin i dupt, bløndud so vid nef-tóbak, er halldid gott medal til at skerpa syn: sama segia menn verki, se þetta i víni árla á morgna til sín tekid, hálft qvintin um sinn; þvoi madr augun i seydinu af rótinni, verkar þat hid sama; og er þá best at seyda rótina i øli.
+Urtin þurkud og malin i dupt, bløndud ſo vid nef-tóbak, er halldid gott medal til at ſkerpa ſyn: ſama ſegia menn verki, ſe þetta i víni árla á morgna til ſín tekid, hálft qvintin um ſinn; þvoi madr augun i ſeydinu af rótinni, verkar þat hid ſama; og er þá beſt at ſeyda rótina i øli.
 
-Mølr fordaz þurkada velants-urt, þessi urt malin er løgd vid heima-kømu, líka vid sár, og læknar hún hvort-tveggia.
+Mølr fordaz þurkada velants-urt, þeſsi urt malin er løgd vid heima-kømu, líka vid ſár, og læknar hún hvort-tveggia.
 
-Blómstr hennar bløndud vid þunna tiøru, eru løgd vid malir kúa, þegar þær eru sligadar, og kalla Normenn þat gott rád.
+Blómſtr hennar bløndud vid þunna tiøru, eru løgd vid malir kúa, þegar þær eru ſligadar, og kalla Normenn þat gott rád.
 
 ## PDF page 234 — printed page 219
 
@@ -3507,69 +3507,69 @@ Blómstr hennar bløndud vid þunna tiøru, eru løgd vid malir kúa, þegar þ�
 
 *Veronica officinalis. Thee Europæum vel norvegicum. Diandria, Monogynia.*
 
-Nor. Bustleik, Flesme-Græs, norsk Thee.
+Nor. Buſtleik, Flesme-Græs, norſk Thee.
 
-Þydsk. Ehrenpreis. Dan. Ærenpriis.
+Þydſk. Ehrenpreis. Dan. Ærenpriis.
 
-Þessi urt hefir ei Islendskt nafn, nema menn vili mynda þat eptir Dønskunni og kalla æru-prís, eins og Danskir hafa fengid henni nafn frá Þydskum.
+Þeſsi urt hefir ei Iſlendſkt nafn, nema menn vili mynda þat eptir Dønſkunni og kalla æru-prís, eins og Danſkir hafa fengid henni nafn frá Þydſkum.
 
-Urtin er grædandi, bædi útvortis og innvortis, gód er hún vats-siúkum mønnum, ørfar svita, læknar uppdráttar sótt, líka útbrot og kláda.
+Urtin er grædandi, bædi útvortis og innvortis, gód er hún vats-ſiúkum mønnum, ørfar ſvita, læknar uppdráttar ſótt, líka útbrot og kláda.
 
-At brúka i thee stad er hún gód, og þá vid frekt samandragandi: hún vex sem optaz her vestra i lág-lendis móum, eda breckum, hefir blátt blómstr.
+At brúka i thee ſtad er hún gód, og þá vid frekt ſamandragandi: hún vex ſem optaz her veſtra i lág-lendis móum, eda breckum, hefir blátt blómſtr.
 
 ## PDF page 235 — printed page 220
 
-Seydi af urtinni brúka Normenn at hella ofan i qvík-fenad, þegar hønum verdr kránkt, eins sióda þeir graut, af blødum urtarinnar, med hafra-miøli, og leggia yfir kaun smalans. Tonning.
+Seydi af urtinni brúka Normenn at hella ofan i qvík-fenad, þegar hønum verdr kránkt, eins ſióda þeir graut, af blødum urtarinnar, med hafra-miøli, og leggia yfir kaun ſmalans. Tonning.
 
-Sú er ønnur Veronica, sem er Erecta spicata, vex bædi her og vídast annar stadar, ecki nema á fiøllum, og er hún besta saud-fiar beit, hún er minni enn sú fyrri.
+Sú er ønnur Veronica, ſem er Erecta ſpicata, vex bædi her og vídaſt annar ſtadar, ecki nema á fiøllum, og er hún beſta ſaud-fiar beit, hún er minni enn ſú fyrri.
 
 ### CLXXVII. Vetrar-blóm.
 
-*Saxifraga oppositifolia. Decandria digynia.*
+*Saxifraga oppoſitifolia. Decandria digynia.*
 
-Nor. Berg-Dusk.
+Nor. Berg-Duſk.
 
-Þetta vetrar-blóm hefr nafn af þvi, at þat kemr fyrst allra urta i blómstr á vori; enn hefir vidlíka verkan sem adrir stein-brytlar, eda Saxifragæ.
+Þetta vetrar-blóm hefr nafn af þvi, at þat kemr fyrſt allra urta i blómſtr á vori; enn hefir vidlíka verkan ſem adrir ſtein-brytlar, eda Saxifragæ.
 
 ## PDF page 236 — printed page 221
 
 ### CLXXVIII. Vetrar-laukr.
 
-*Pyrola minor ramosa. Pyrola floribus racemosis. Decandria Monogynia.*
+*Pyrola minor ramoſa. Pyrola floribus racemoſis. Decandria Monogynia.*
 
-Nor. Sau-Strúng, Øien-Blomster.
+Nor. Sau-Strúng, Øien-Blomſter.
 
 Dan. Vinter grøn, Vinter-Lillie.
 
-Þydsk. Winter-Grün.
+Þydſk. Winter-Grün.
 
-Þessa urt kalla nockrir menn eptir Dønskunni vetrar lauk, og fylgir eg þvi nafni. Urtin er grædandi, bædi sem bakstr vidløgd og líka seydi hennar; þat segia menn at lækni brióst-veiki og rirnunar sótt.
+Þeſsa urt kalla nockrir menn eptir Dønſkunni vetrar lauk, og fylgir eg þvi nafni. Urtin er grædandi, bædi ſem bakſtr vidløgd og líka ſeydi hennar; þat ſegia menn at lækni brióſt-veiki og rirnunar ſótt.
 
-At tiggia þessa urt kallar Hr. von Linne ágætt læknis-medal fyrir augn-veika og vot-eygda menn.
+At tiggia þeſsa urt kallar Hr. von Linne ágætt læknis-medal fyrir augn-veika og vot-eygda menn.
 
-Þegar menn þurka blød þessarar urtar, hallda sídan einu þessu bladi um stund i munni ser, og leggia þat þá yfir augad, er besta og audfengnast medal vid sión-depru lærdra manna, sem sitia lengi, og lesa á
+Þegar menn þurka blød þeſsarar urtar, hallda ſídan einu þeſsu bladi um ſtund i munni ſer, og leggia þat þá yfir augad, er beſta og audfengnaſt medal vid ſión-depru lærdra manna, ſem ſitia lengi, og leſa á
 
 ## PDF page 237 — printed page 222
 
-nætur vid liós, so þeir verda þar af raud-eygdir og glám-skygnir. Idem.
+nætur vid liós, ſo þeir verda þar af raud-eygdir og glám-ſkygnir. Idem.
 
-### CLXXIX. Vidar-mosi.
+### CLXXIX. Vidar-moſi.
 
 *Lichen parietinus, imbricatus. Cryptogamia.*
 
-Nor. Gar-Mose, Huus-mose.
+Nor. Gar-Moſe, Huus-moſe.
 
-Dan. Guul-Muus, som voxer paa Træer som en Skorpe.
+Dan. Guul-Muus, ſom voxer paa Træer ſom en Skorpe.
 
-Sv. Wægg-Mossa.
+Sv. Wægg-Moſſa.
 
-Þessi mosi vex á vidi og triá-byggingum, gulr med smáum hruckóttum høfdum, sem skaraz hvort inn undir annad.
+Þeſsi moſi vex á vidi og triá-byggingum, gulr med ſmáum hruckóttum høfdum, ſem ſkaraz hvort inn undir annad.
 
-Hand-fylli af þessum mosa, taka bændur i Norvegi, og sióda her um fiórda part úr einum tíma i potti miólkur undir þiettum hlemmi, sía sídan og drecka qvølld og morgna einn the-bolla þar af; er þessu medali miøg hrósad i móti gulu; þessi mosi gefr og gulann lit; enn raudan saman
+Hand-fylli af þeſsum moſa, taka bændur i Norvegi, og ſióda her um fiórda part úr einum tíma i potti miólkur undir þiettum hlemmi, ſía ſídan og drecka qvølld og morgna einn the-bolla þar af; er þeſsu medali miøg hróſad i móti gulu; þeſsi moſi gefr og gulann lit; enn raudan ſaman
 
 ## PDF page 238 — printed page 223
 
-vid geitaskóf ellegar og so litunar mosa, sem Normenn taka nú til at brúka. Von Linne.
+vid geitaſkóf ellegar og ſo litunar moſa, ſem Normenn taka nú til at brúka. Von Linne.
 
 ### CLXXX. Vidir.
 
@@ -3579,141 +3579,141 @@ Nor. Selje, Vidie, Vie.
 
 Dan. Vie-Træ.
 
-Þydsk. Sal-Weiden.
+Þydſk. Sal-Weiden.
 
-Vatn af vídi inntekid, þerrar, kælir, sefar losta, og stillir blódlát. Vidir-tred siálft má brúka til at fegia á og hvetia mat-knífa i brynis stad.
+Vatn af vídi inntekid, þerrar, kælir, ſefar loſta, og ſtillir blódlát. Vidir-tred ſiálft má brúka til at fegia á og hvetia mat-knífa i brynis ſtad.
 
-Ungr vidir er gott fódr, bædi nauta og sauda, sem fitna vel af hønum, og fá þyckt skinn. Vidir-børkr má brúkaz til at lita skinn.
+Ungr vidir er gott fódr, bædi nauta og ſauda, ſem fitna vel af hønum, og fá þyckt ſkinn. Vidir-børkr má brúkaz til at lita ſkinn.
 
 ## PDF page 239 — printed page 224
 
-Um blek-til-búning af sortu-lyngs legi med vídir leggium þar til, siá sortu-lyng.
+Um blek-til-búning af ſortu-lyngs legi med vídir leggium þar til, ſiá ſortu-lyng.
 
-Villi-ertur, siá Ærtur.
+Villi-ertur, ſiá Ærtur.
 
-Villi-laukr, siá Laukr.
+Villi-laukr, ſiá Laukr.
 
-Vióla, siá Fióla.
+Vióla, ſiá Fióla.
 
 ### CLXXXI. Umfedming-gras.
 
-*Vicia serpens, Cracca. Diadelphia decandria.*
+*Vicia ſerpens, Cracca. Diadelphia decandria.*
 
 Dan. og Nor. Fugle Vikker, Mus-Ærter, Vey-græs, Vey-Flock.
 
-Þydsk. Vogel-Wicken, Zeck-Wicken, Wicken.
+Þydſk. Vogel-Wicken, Zeck-Wicken, Wicken.
 
-Þessi urt vermir, og hreinsar, og er nockud samandragandi, er þá heil urtin þurkud, malin i dupt, og þat til sín tekid: ellegar seydi hennar druckid, urtin er gott fódr øllum fenadi.
+Þeſsi urt vermir, og hreinſar, og er nockud ſamandragandi, er þá heil urtin þurkud, malin i dupt, og þat til ſín tekid: ellegar ſeydi hennar druckid, urtin er gott fódr øllum fenadi.
 
 ## PDF page 240 — printed page 225
 
 ### CLXXXII. Urda-fífill.
 
-*Hieracium præmorsum. Syngenesia polygamia æqvalis.*
+*Hieracium præmorſum. Syngeneſia polygamia æqvalis.*
 
-Þessi jurt hefr sømu eda miøglíka verkan og almennilegr fífill. Gulleitann blackann lit má úr fíflum fá, og nafnid sialft synir at urtin hefr verid brúkud til at græda undir og sár.
+Þeſsi jurt hefr ſømu eda miøglíka verkan og almennilegr fífill. Gulleitann blackann lit má úr fíflum fá, og nafnid ſialft ſynir at urtin hefr verid brúkud til at græda undir og ſár.
 
-Vog-súra, siá Grædi-súra.
+Vog-ſúra, ſiá Grædi-ſúra.
 
-Ýfiar, siá Leysinga-sly.
+Ýfiar, ſiá Leyſinga-ſly.
 
 ### CLXXXIII. Þáng.
 
 *Fucus dichotomus. Cryptogamia.*
 
-Ur þessu alkunnuga þángi giøra Normenn graut, med einhvørslags korn-tegund, og gefa hann kálfum eda svínum, og segia at þeir og þaug hafiz vel vid á þvi.
+Ur þeſsu alkunnuga þángi giøra Normenn graut, med einhvørslags korn-tegund, og gefa hann kálfum eda ſvínum, og ſegia at þeir og þaug hafiz vel vid á þvi.
 
 ## PDF page 241 — printed page 226
 
-Allt vaxtar-kyns, sem úti skal veriaz vetrar froste búa, menn hellst um med þessu almennasta fiøru þángi, þvi þat er allvídast audfengid vid sió-síduna.
+Allt vaxtar-kyns, ſem úti ſkal veriaz vetrar froſte búa, menn hellſt um med þeſsu almennaſta fiøru þángi, þvi þat er allvídaſt audfengid vid ſió-ſíduna.
 
-Til Elldsneytis brúka nockrir þetta þáng, enn þat gefr lítinn hita, og þó ódaun i húsi þegar þvi er brent, og ósmeck matnum sem þar vid er sodinn.
+Til Elldsneytis brúka nockrir þetta þáng, enn þat gefr lítinn hita, og þó ódaun i húſi þegar þvi er brent, og óſmeck matnum ſem þar vid er ſodinn.
 
-Allt nytt þáng, se þat borid á tún edr alldin-garda, látid þar sídan fúna og geraz saman i haug til næsta árs, er hinn besti áburdr.
+Allt nytt þáng, ſe þat borid á tún edr alldin-garda, látid þar ſídan fúna og geraz ſaman i haug til næſta árs, er hinn beſti áburdr.
 
-Þáng-docka, siá Þursa-skegg.
+Þáng-docka, ſiá Þurſa-ſkegg.
 
 ### CLXXXIV. Þari.
 
-*Fuci egestitii pelagici.*
+*Fuci egeſtitii pelagici.*
 
-Þari kallaz her allslags sióar-ávextir, sem rekr á land i sióar-gángi, og i vorri gømlu løg-bók er sami skilningr þara nafnsins, enn tegundir þeirra ávaxta eru miøg margar,
+Þari kallaz her allſlags ſióar-ávextir, ſem rekr á land i ſióar-gángi, og i vorri gømlu løg-bók er ſami ſkilningr þara nafnſins, enn tegundir þeirra ávaxta eru miøg margar,
 
 ## PDF page 242 — printed page 227
 
-flestum ótelianlegar, máske og so fleiri enn ødrum lærdum mønnum utanlands eru kunnar, af þeim sem rekr her á land, úr voru opna nord-vestr hafi, þegar hafrót er; eg heyri og minna getid um fiøru-gædi i kríngum Island, annarsstadar enn her á vest-fiørdum.
+fleſtum ótelianlegar, máſke og ſo fleiri enn ødrum lærdum mønnum utanlands eru kunnar, af þeim ſem rekr her á land, úr voru opna nord-veſtr hafi, þegar hafrót er; eg heyri og minna getid um fiøru-gædi i kríngum Iſland, annarsſtadar enn her á veſt-fiørdum.
 
-Þarinn giørir mikid gagn vída her um plátz til vetrar beitar og nockrir bæir eru her i grend hvar menn kalla 18 vikna fiøru, og þar sem lítid, og þó nockud, gagn þykir at fiøru 8 eda 6 vikna fiara: þat eru þeir bæir, hvørra fiøru mál liggr so vel vid þara rekanum, at fe á hvørium vetri lifir á hønum, þó jard-laust se 18-12-8-6 vikur; þegar þetta þara-rek bregst, verda optast fiár-fellir á þeim bæum sem hanns var var von, þvi menn vænta hanns alltid.
+Þarinn giørir mikid gagn vída her um plátz til vetrar beitar og nockrir bæir eru her i grend hvar menn kalla 18 vikna fiøru, og þar ſem lítid, og þó nockud, gagn þykir at fiøru 8 eda 6 vikna fiara: þat eru þeir bæir, hvørra fiøru mál liggr ſo vel vid þara rekanum, at fe á hvørium vetri lifir á hønum, þó jard-lauſt ſe 18-12-8-6 vikur; þegar þetta þara-rek bregſt, verda optaſt fiár-fellir á þeim bæum ſem hanns var var von, þvi menn vænta hanns alltid.
 
-Þat er ein gagnsemi þara beitar, at þarinn er salltr, lettr og giørir saudfenadi opid líf, þá þegar saudurinn fer á vori, i gott beitar land, er hann ordinn ger og
+Þat er ein gagnſemi þara beitar, at þarinn er ſalltr, lettr og giørir ſaudfenadi opid líf, þá þegar ſaudurinn fer á vori, i gott beitar land, er hann ordinn ger og
 
 ## PDF page 243 — printed page 228
 
-maga mikill, leggr sig þess betr til hagans og verdr feitari haustit eptir.
+maga mikill, leggr ſig þeſs betr til hagans og verdr feitari hauſtit eptir.
 
 ### CLXXXV. Þøngull.
 
-*Fucus selaginoides. Fucus, abies marina. Cryptogamia.*
+*Fucus ſelaginoides. Fucus, abies marina. Cryptogamia.*
 
-Nor. Busk-tang.
+Nor. Buſk-tang.
 
-Þessir þønglar þurkadir eru brúkadir til ellds-neytis vída her vid sió-síduna, og gefa þeir mestann hita, af øllu þángi, enn ólykt og ósmeck þeim mati sem þar vid er sodinn, eins og annad þáng-kyn.
+Þeſsir þønglar þurkadir eru brúkadir til ellds-neytis vída her vid ſió-ſíduna, og gefa þeir meſtann hita, af øllu þángi, enn ólykt og óſmeck þeim mati ſem þar vid er ſodinn, eins og annad þáng-kyn.
 
-At skera þøngla i stóra bita og láta þá koma þar i jørd, sem madr ætlar ser at planta rætur þær, er ár um kríng eda lengr eiga i jørd kyrrar at standa, hefir mer reynst gott rád, þvi þeir kurfar fúna og leysaz upp jafn ódum sem rótin heimtir næring; og hefir þat sømu røk sem menn hafa skrifad um hræ ymsra dyra, grafid nærri úng-vidis rótum.
+At ſkera þøngla i ſtóra bita og láta þá koma þar i jørd, ſem madr ætlar ſer at planta rætur þær, er ár um kríng eda lengr eiga i jørd kyrrar at ſtanda, hefir mer reynſt gott rád, þvi þeir kurfar fúna og leyſaz upp jafn ódum ſem rótin heimtir næring; og hefir þat ſømu røk ſem menn hafa ſkrifad um hræ ymſra dyra, grafid nærri úng-vidis rótum.
 
-Þolin-mæda, siá Himin-nióli.
+Þolin-mæda, ſiá Himin-nióli.
 
 ## PDF page 244 — printed page 229
 
 ### CLXXXVI. Þrenníngar-gras.
 
-*Viola tricolor, foliis oblongis incisis. Herba & flos Trinitatis. Synegenesia monogamia.*
+*Viola tricolor, foliis oblongis inciſis. Herba & flos Trinitatis. Synegeneſia monogamia.*
 
-Dan. og Nor. Stifmoders og Stifmoers Blomster.
+Dan. og Nor. Stifmoders og Stifmoers Blomſter.
 
-Þydsk. Dreifaltigkeits-Blume, Freisam-Kraut.
+Þydſk. Dreifaltigkeits-Blume, Freiſam-Kraut.
 
-Þessi þrílita fióla hefir ymist blá, raud hvít eda gul blómstr, stundum alla þessa liti i senn, eda tvo af þeim.
+Þeſsi þrílita fióla hefir ymiſt blá, raud hvít eda gul blómſtr, ſtundum alla þeſsa liti i ſenn, eda tvo af þeim.
 
-Urtin hefir sama krapt og adrar fiólur; þessari fiólu er serilagi eignadr sá kraptr, at hennar blóm-blød styrki hiartad, endurnæri og myki innvortis.
+Urtin hefir ſama krapt og adrar fiólur; þeſsari fiólu er ſerilagi eignadr ſá kraptr, at hennar blóm-blød ſtyrki hiartad, endurnæri og myki innvortis.
 
-Háleygir lita rautt med rótum þessarar urtar.
+Háleygir lita rautt med rótum þeſsarar urtar.
 
-### CLXXXVII. Þursa-skegg.
+### CLXXXVII. Þurſa-ſkegg.
 
 *Fucus barbatus vel ramentaceus.*
 
-Nor. Børst-Slinka, Ros-Tagl.
+Nor. Børſt-Slinka, Ros-Tagl.
 
-Þetta þáng-kyn má brúkaz eins og mar-þrádr, og þar at auki giøra nockrir af þvi viskur at sópa med bord.
+Þetta þáng-kyn má brúkaz eins og mar-þrádr, og þar at auki giøra nockrir af þvi viſkur at ſópa med bord.
 
 ## PDF page 245 — printed page 230
 
-### CLXXXVIII. Æti-sveppr.
+### CLXXXVIII. Æti-ſveppr.
 
-*Fungus esculentus campestris, vulgatissimus minor agaricus, Amanita.*
+*Fungus eſculentus campeſtris, vulgatiſſimus minor agaricus, Amanita.*
 
-Þessi sveppr er flattr og liós-raud leitr ofan, enn hvítr nedan; hann er matgiørdr eins og reydi kúla.
+Þeſsi ſveppr er flattr og liós-raud leitr ofan, enn hvítr nedan; hann er matgiørdr eins og reydi kúla.
 
-Varla vex þessi sveppr, nema i møgru hall-lendi, hellst i forsælu, hann er fastr i ser, og lyktar vel.
+Varla vex þeſsi ſveppr, nema i møgru hall-lendi, hellſt i forſælu, hann er faſtr i ſer, og lyktar vel.
 
 ### CLXXXIX. Æti-þáng.
 
-*Fucus dichotomus, caule & vesiculis angustis coriaceis fimbriatis.*
+*Fucus dichotomus, caule & veſiculis anguſtis coriaceis fimbriatis.*
 
-Þetta þáng er líkt hrossa-þángi, enn er nockud gul-leitara, og er etid i hardindum af fátæku fólki; er þá þetta þáng afvatnad, ei skemr enn tvo daga, sídan saxad og sodid i súru, líka miølkastad, ef at miøl er
+Þetta þáng er líkt hrosſa-þángi, enn er nockud gul-leitara, og er etid i hardindum af fátæku fólki; er þá þetta þáng afvatnad, ei ſkemr enn tvo daga, ſídan ſaxad og ſodid i ſúru, líka miølkaſtad, ef at miøl er
 
 ## PDF page 246 — printed page 231
 
-til, og myndi þat betra af rúgi, enn ødru korni; korn-súru miøl væri þar og hentugt til.
+til, og myndi þat betra af rúgi, enn ødru korni; korn-ſúru miøl væri þar og hentugt til.
 
-Sú matskapan af þángi, myndi á rædilegri, at afvatna þat vel, þurka sídan til fulls, mala og brúka þá saman vid korn-miøl til brauda eda grauta.
+Sú matſkapan af þángi, myndi á rædilegri, at afvatna þat vel, þurka ſídan til fulls, mala og brúka þá ſaman vid korn-miøl til brauda eda grauta.
 
 ### CXC. Æti-þari.
 
 *Cryptogamia, (per totum.)*
 
-Þessi þari finst opt innan um annann þara i sióar hrønnum, og telst her vída einn besti partr þess, sem vorra kyrkna máldagar kalla fiøru-gædi.
+Þeſsi þari finſt opt innan um annann þara i ſióar hrønnum, og telſt her vída einn beſti partr þeſs, ſem vorra kyrkna máldagar kalla fiøru-gædi.
 
 | | |
 | --- | --- |
@@ -3723,4 +3723,4 @@ Sú matskapan af þángi, myndi á rædilegri, at afvatna þat vel, þurka sída
 
 Bialla, hún er nedri partr marikiarnans.
 
-Allar þessar tegundir matbúaz eins og æti-þáng, og allar þær eru betri til mann-elldis enn æti þángid, sem einasta lengir líf manns i húngurs tíd.
+Allar þeſsar tegundir matbúaz eins og æti-þáng, og allar þær eru betri til mann-elldis enn æti þángid, ſem einaſta lengir líf manns i húngurs tíd.

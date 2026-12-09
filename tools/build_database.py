@@ -15,6 +15,7 @@ import build_indexes
 from transcription_annotations import load_annotations
 from source_pages import arabic_number
 from remedies import load_remedies
+from modern_spellings import FIELDS as SPELLING_FIELDS, load_modern_spellings
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGE = re.compile(r'^## (?:PDF page (?P<gras>\d+)(?P<gras_label>[^\n]*)|(?P<laek_label>Printed page .+|Unnumbered) — PDF (?P<laek>\d+))$', re.MULTILINE)
@@ -249,12 +250,38 @@ CREATE INDEX remedies_source_unit ON remedies(book,source_unit_id);
 COLUMNS['remedies'] = ('id','book','source_unit_id','source_file','pdf_page',
                        'printed_page_label','discourse','source_excerpt','review_status','record_json')
 
+MODERN_SPELLING_SCHEMA = """
+CREATE TABLE modern_spellings (
+ id TEXT PRIMARY KEY,
+ book_id TEXT NOT NULL REFERENCES books(id),
+ source_file TEXT NOT NULL REFERENCES text_parts(source_file),
+ pdf_page INTEGER NOT NULL,
+ source_text TEXT NOT NULL,
+ span_start INTEGER NOT NULL CHECK (span_start >= 0),
+ span_end INTEGER NOT NULL CHECK (span_end > span_start),
+ source_form TEXT NOT NULL,
+ modern_form TEXT NOT NULL,
+ review_date TEXT NOT NULL,
+ reviewer TEXT NOT NULL,
+ review_file TEXT NOT NULL,
+ review_anchor TEXT NOT NULL,
+ editorial_annotation_ids TEXT NOT NULL,
+ FOREIGN KEY (book_id,pdf_page) REFERENCES pages(book_id,pdf_page)
+);
+CREATE INDEX modern_spellings_page ON modern_spellings(book_id,pdf_page);
+CREATE VIEW page_search_text AS
+ SELECT book_id, pdf_page, replace(content, 'ſ', 's') AS search_text,
+        editorial_annotation_ids FROM pages;
+"""
+COLUMNS['modern_spellings'] = (*SPELLING_FIELDS, 'editorial_annotation_ids')
+
 ORDER = {'books':'id','text_parts':'book_id, position','pages':'book_id, pdf_page','symptoms':'symptom_id','symptom_evidence':'evidence_id'}
 ORDER.update({'plants':'sequence','plant_names':'id','laekningabok_sections':'sequence','laekningabok_plants':'sequence','ailment_attestations':'id'})
 ORDER['ailment_symptoms'] = 'association_id'
 ORDER['source_reviews'] = 'book, source_unit_id, review_scope'
 ORDER['editorial_annotations'] = 'id'
 ORDER['remedies'] = 'id'
+ORDER['modern_spellings'] = 'id'
 
 
 def read_csv(path):
@@ -318,6 +345,8 @@ def expected_rows(root):
     for row in load_remedies(root):
         values = dict(row, record_json=json.dumps(row, ensure_ascii=False))
         records['remedies'].append(tuple(values[c] for c in COLUMNS['remedies']))
+    for row in load_modern_spellings(root):
+        records['modern_spellings'].append(tuple(row[c] for c in COLUMNS['modern_spellings']))
     return records
 
 
@@ -350,6 +379,11 @@ def check_database(path, expected):
         actual_links = database.execute('SELECT plant_name_id,id FROM plant_name_annotations ORDER BY plant_name_id,id').fetchall()
         if actual_links != expected_links:
             raise ValueError('Plant-name annotation view has incomplete links')
+        search_pages = database.execute('SELECT book_id,pdf_page,search_text,editorial_annotation_ids '
+                                        'FROM page_search_text ORDER BY book_id,pdf_page').fetchall()
+        expected_search = sorted((r[0],r[1],r[4].replace('ſ','s'),r[5]) for r in expected['pages'])
+        if search_pages != expected_search:
+            raise ValueError('Search text lost source text or qualification links')
 
 
 def main():
@@ -362,8 +396,8 @@ def main():
     output = args.output or root / 'data/transcription-depot.sqlite3'
     for tool in ['build_transcriptions.py','validate_catalogue.py','build_indexes.py']:
         command = [sys.executable,str(root / 'tools' / tool)]
-        command += ['--check'] if tool=='build_transcriptions.py' else ['--root',str(root)]
-        if tool=='build_indexes.py':
+        command += ['--root',str(root)]
+        if tool=='build_indexes.py' or (tool=='build_transcriptions.py' and args.check):
             command += ['--check']
         subprocess.run(command,check=True)
     expected = expected_rows(root)
@@ -376,7 +410,7 @@ def main():
         temporary = Path(stream.name)
     try:
         with closing(sqlite3.connect(temporary)) as database:
-            database.executescript(SCHEMA+(root/'tools/source_schema.sql').read_text()+ATTESTATION_SCHEMA+ASSOCIATION_SCHEMA+SOURCE_REVIEW_SCHEMA+ANNOTATION_SCHEMA+REMEDY_SCHEMA)
+            database.executescript(SCHEMA+(root/'tools/source_schema.sql').read_text()+ATTESTATION_SCHEMA+ASSOCIATION_SCHEMA+SOURCE_REVIEW_SCHEMA+ANNOTATION_SCHEMA+REMEDY_SCHEMA+MODERN_SPELLING_SCHEMA)
             for table, columns in COLUMNS.items():
                 database.executemany(f'INSERT INTO {table} ({", ".join(columns)}) VALUES ({", ".join("?" for _ in columns)})',expected[table])
             database.commit()

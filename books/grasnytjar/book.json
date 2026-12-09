@@ -51,9 +51,9 @@
     }
   ],
   "editorial": {
-    "methodology": "../../METHODOLOGY.md",
+    "methodology": "../METHODOLOGY.md",
     "declaration": "METHODOLOGY.md",
-    "review_records": "reference/character-glossary.md",
+    "review_records": "reference/review-records.md",
     "reading_annotations": "reference/transcription-annotations.json"
   },
   "licensing": {

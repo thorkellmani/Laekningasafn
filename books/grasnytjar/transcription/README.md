@@ -8,8 +8,8 @@
 | [indexes.md](indexes.md) | Unnumbered PDF 254–295: Icelandic, Latin and subject registers |
 | [end-matter.md](end-matter.md) | Unnumbered PDF 296–305: closing letters, blank leaves and binding |
 
-[complete.md](complete.md) joins these files into a single reading copy. It is generated; the individual parts are the editable originals.
+[Download the complete text](https://github.com/thorkellmani/transcription-depot/releases/latest/download/grasnytjar.md) as a single Markdown file.
 
-## Editorial declaration
+## Conventions and review
 
-See the [transcription conventions](../METHODOLOGY.md) for how the printed text is represented, and the [book overview](../README.md#review-history) for review history.
+See the [transcription conventions](../METHODOLOGY.md) for how the printed text is represented, and the [review records](../reference/review-records.md#review-history) for review history.

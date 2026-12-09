@@ -1,307 +1,307 @@
 register_pdf,printed_name,expanded_name,printed_reference,reference_inherited,body_entry_order,body_printed_heading,body_plant,body_printed_page,body_pdf,body_latin,comparison,assessment
-266,Abies marina,Abies marina,185,false,185,CLXXXV,Þøngull.,228,243,"Fucus selaginoides. Fucus, abies marina. Cryptogamia.",latin phrase match,
-266,Acetosa vulgaris,Acetosa vulgaris,162,false,162,CLXII,Súra.,203,218,"Rumex vulgaris, Acetosa vulgaris. Hexandria Trigynia.",latin phrase match,
-266,Acetosa brittannica,Acetosa brittannica,130,false,130,CXXX,Olafs-súra.,165,180,"Rumex didymus, Acetosa Britannica. Hexandria Trigynia.",printed spelling difference,"Register brittannica; body Britannica, printed165/PDF180. Both visible spellings stand."
-266,Achilela,Achilela,170,false,170,CLXX,Vall-humall.,211,226,"Millefolium, Tonacetum, Achillea. Supercilium Veneris. Syngenesia. Polygamia superflua.",printed spelling difference,"Register Achilela; body Achillea, printed211/PDF226. Preserve both; body also visibly prints Tonacetum."
-266,Aconitum salutiferum,Aconitum salutiferum,41,false,41,XLI,Fiógra-laufa smári.,65,80,Paris qvadrifolia. Herba Paris. Uva inversa. Aconitum salutiferum. Octandria Trigynia.,latin phrase match,
+266,Abies marina,Abies marina,185,false,185,CLXXXV,Þøngull.,228,243,"Fucus ſelaginoides. Fucus, abies marina. Cryptogamia.",latin phrase match,
+266,Acetoſa vulgaris,Acetoſa vulgaris,162,false,162,CLXII,Súra.,203,218,"Rumex vulgaris, Acetoſa vulgaris. Hexandria Trigynia.",latin phrase match,
+266,Acetoſa brittannica,Acetoſa brittannica,130,false,130,CXXX,Olafs-ſúra.,165,180,"Rumex didymus, Acetoſa Britannica. Hexandria Trigynia.",printed spelling difference,"Register brittannica; body Britannica, printed165/PDF180. Both visible spellings stand."
+266,Achilela,Achilela,170,false,170,CLXX,Vall-humall.,211,226,"Millefolium, Tonacetum, Achillea. Supercilium Veneris. Syngeneſia. Polygamia ſuperflua.",printed spelling difference,"Register Achilela; body Achillea, printed211/PDF226. Preserve both; body also visibly prints Tonacetum."
+266,Aconitum ſalutiferum,Aconitum ſalutiferum,41,false,41,XLI,Fiógra-laufa ſmári.,65,80,Paris qvadrifolia. Herba Paris. Uva inverſa. Aconitum ſalutiferum. Octandria Trigynia.,latin phrase match,
 266,— Cæruleum,Aconitum Cæruleum,142,false,142,CXLII,Saud-bani.,178,193,Aconitum cæruleum. Napellus. Polyandria Trygynia.,latin phrase match,
-266,Adiantum aureum,Adiantum aureum,143,false,143,CXLIII,Saud-laukr.,179,194,"Triglochin maritimum perenne, palustre. Hexandria Trigynia.",printed reference error,"Register visibly143. Entry CXLIII at printed179/PDF194 is Triglochin. Exact Adiantum aureum belongs to XLIII at printed67/PDF82; apparent extra1 in register, retained."
-266,Ægopodium,Ægopodium,152,false,152,CLII,Snóka edr Snáka-hvønn.,190,205,"Aegopodium, Podagraria. Herba Sti Gerhardi. Angelica sylvestris.",printed orthographic variant,"Register Ægopodium ligature; body Aegopodium, printed190/PDF205. Same explicit synonym and reference152."
+266,Adiantum aureum,Adiantum aureum,143,false,143,CXLIII,Saud-laukr.,179,194,"Triglochin maritimum perenne, paluſtre. Hexandria Trigynia.",printed reference error,"Register visibly143. Entry CXLIII at printed179/PDF194 is Triglochin. Exact Adiantum aureum belongs to XLIII at printed67/PDF82; apparent extra1 in register, retained."
+266,Ægopodium,Ægopodium,152,false,152,CLII,Snóka edr Snáka-hvønn.,190,205,"Aegopodium, Podagraria. Herba Sti Gerhardi. Angelica ſylveſtris.",printed orthographic variant,"Register Ægopodium ligature; body Aegopodium, printed190/PDF205. Same explicit synonym and reference152."
 266,Agaricus fimetorum,Agaricus fimetorum,51,false,51,LI,Gor-kúla.,77,92,Fungus campanulatus. Agaricus Fimerum. Cryptogamia.,printed spelling difference,"Register fimetorum; body visibly Fime- / rum, joined Fimerum, printed77/PDF92. Do not repair body from register."
-266,Agaricus campestris,Agaricus campestris,188,false,188,CLXXXVIII,Æti-sveppr.,230,245,"Fungus esculentus campestris, vulgatissimus minor agaricus, Amanita.",compressed synonym phrase,"Register Agaricus campestris; body printed230/PDF245 says Fungus esculentus campestris, vulgatissimus minor agaricus, Amanita. Register recombines terms; no literal transcription conflict."
-266,— pileo convexo,Agaricus pileo convexo,134,false,134,CXXXIV,Reydi-kúla.,169,184,"Boletus luteus, Gunneri. Agaricus, pileo convexo, suillus, von Aphelens. Fungus Divi Georgii. Amanita campestris. Cryptogamia.",latin phrase match,
-266,Aira odorifera,Aira odorifera,136,false,136,CXXXVI,"Reyr, Reyr-gresi.",173,188,"Holcus odoratus, Aira odorifera. Gramen Mariæ Borussorum. Polygamia.",latin phrase match,
+266,Agaricus campeſtris,Agaricus campeſtris,188,false,188,CLXXXVIII,Æti-ſveppr.,230,245,"Fungus eſculentus campeſtris, vulgatiſſimus minor agaricus, Amanita.",compressed synonym phrase,"Register Agaricus campestris; body printed230/PDF245 says Fungus esculentus campestris, vulgatissimus minor agaricus, Amanita. Register recombines terms; no literal transcription conflict."
+266,— pileo convexo,Agaricus pileo convexo,134,false,134,CXXXIV,Reydi-kúla.,169,184,"Boletus luteus, Gunneri. Agaricus, pileo convexo, ſuillus, von Aphelens. Fungus Divi Georgii. Amanita campeſtris. Cryptogamia.",latin phrase match,
+266,Aira odorifera,Aira odorifera,136,false,136,CXXXVI,"Reyr, Reyr-greſi.",173,188,"Holcus odoratus, Aira odorifera. Gramen Mariæ Boruſſorum. Polygamia.",latin phrase match,
 266,Alchemilla montana,Alchemilla montana,97,false,97,XCVII,"Lións-lappi, Lións-lumma.",133,148,"Alchemilla montana vel alpina, Leontopus, Pentaphyllum argenteum. Tetandria Monogynia.",latin phrase match,
-266,Alchemilla vulgaris,Alchemilla vulgaris,111,false,111,CXI,Mariu-stackr.,146,161,Alchemilla vulgaris. Tetrandria Monogynia.,latin phrase match,
-266,Alectorolophus,Alectorolophus,101,false,101,CI,Loka-siódr.,136,151,"Rhinanthus, Crista galli, Alectorolophus. Didynamia Angiospermia.",latin phrase match,
-266,Alga graminea,Alga graminea,108,false,108,CVIII,Mar-hálmr.,143,158,"Zostera marina, Alga vitriariorum, Ruppia alga graminea. Gynandria, Polyandria.",latin phrase match,
-267,Alga saccharifera,Alga saccharifera,155,false,155,CLV,Søl.,194,209,Alga saccharifera. Fucus folio polytomo.,latin phrase match,
-267,Allium oleraceum,Allium oleraceum,92,false,92,CXII,"Laukr, Villi-laukr.",127,142,"Allium oleraceum, Scorodoprasum. Hexandria monogynia.",latin phrase match,
-267,Alsine media,Alsine media,2,false,2,II,Arbi.,5,20,"Alsine media, Morsus Gallinæ, Decandria Trigynia.",latin phrase match,
-267,Alsine murina,Alsine murina,8,false,8,VIII,Beria-arbi.,16,31,"Arenaria Peploides, Alsina marina, Decandria Trigynia.",printed spelling difference,"Register visibly Alsine murina; body Alsina marina, printed16/PDF31. Register u was already confirmed in fresh enlarged review; do not normalize to marina."
-267,Amanita arvestris,Amanita arvestris,134,false,134,CXXXIV,Reydi-kúla.,169,184,"Boletus luteus, Gunneri. Agaricus, pileo convexo, suillus, von Aphelens. Fungus Divi Georgii. Amanita campestris. Cryptogamia.",different printed epithet,"Register arvestris; body Amanita campestris, printed169/PDF184. Reference134 ties the labels to the same book entry; taxonomic synonymy is not asserted."
-267,— campestris minor,Amanita campestris minor,188,false,188,CLXXXVIII,Æti-sveppr.,230,245,"Fungus esculentus campestris, vulgatissimus minor agaricus, Amanita.",compressed synonym phrase,"Register Amanita campestris minor; body printed230/PDF245 distributes those words across Fungus esculentus campestris, vulgatissimus minor agaricus, Amanita. No missing body text inferred."
-267,Anagallis aqvatica,Anagallis aqvatica,21,false,21,XXI,"Burn, Burni-rót.",36,51,"Rhodiola rosea, rosa montana, radix rhodia. Koeningio, dioecia; aliis Hermaphrodito mascula.",printed reference error,"Register visibly21. Entry XXI printed36/PDF51 is Rhodiola. Anagallis aqvatica minor is CLXXII printed214/PDF229; probable wrong register reference, retained."
+266,Alchemilla vulgaris,Alchemilla vulgaris,111,false,111,CXI,Mariu-ſtackr.,146,161,Alchemilla vulgaris. Tetrandria Monogynia.,latin phrase match,
+266,Alectorolophus,Alectorolophus,101,false,101,CI,Loka-ſiódr.,136,151,"Rhinanthus, Criſta galli, Alectorolophus. Didynamia Angioſpermia.",latin phrase match,
+266,Alga graminea,Alga graminea,108,false,108,CVIII,Mar-hálmr.,143,158,"Zoſtera marina, Alga vitriariorum, Ruppia alga graminea. Gynandria, Polyandria.",latin phrase match,
+267,Alga ſaccharifera,Alga ſaccharifera,155,false,155,CLV,Søl.,194,209,Alga ſaccharifera. Fucus folio polytomo.,latin phrase match,
+267,Allium oleraceum,Allium oleraceum,92,false,92,CXII,"Laukr, Villi-laukr.",127,142,"Allium oleraceum, Scorodopraſum. Hexandria monogynia.",latin phrase match,
+267,Alſine media,Alſine media,2,false,2,II,Arbi.,5,20,"Alſine media, Morſus Gallinæ, Decandria Trigynia.",latin phrase match,
+267,Alſine murina,Alſine murina,8,false,8,VIII,Beria-arbi.,16,31,"Arenaria Peploides, Alſina marina, Decandria Trigynia.",printed spelling difference,"Register visibly Alsine murina; body Alsina marina, printed16/PDF31. Register u was already confirmed in fresh enlarged review; do not normalize to marina."
+267,Amanita arveſtris,Amanita arveſtris,134,false,134,CXXXIV,Reydi-kúla.,169,184,"Boletus luteus, Gunneri. Agaricus, pileo convexo, ſuillus, von Aphelens. Fungus Divi Georgii. Amanita campeſtris. Cryptogamia.",different printed epithet,"Register arvestris; body Amanita campestris, printed169/PDF184. Reference134 ties the labels to the same book entry; taxonomic synonymy is not asserted."
+267,— campeſtris minor,Amanita campestris minor,188,false,188,CLXXXVIII,Æti-ſveppr.,230,245,"Fungus eſculentus campeſtris, vulgatiſſimus minor agaricus, Amanita.",compressed synonym phrase,"Register Amanita campestris minor; body printed230/PDF245 distributes those words across Fungus esculentus campestris, vulgatissimus minor agaricus, Amanita. No missing body text inferred."
+267,Anagallis aqvatica,Anagallis aqvatica,21,false,21,XXI,"Burn, Burni-rót.",36,51,"Rhodiola roſea, roſa montana, radix rhodia. Koeningio, dioecia; aliis Hermaphrodito maſcula.",printed reference error,"Register visibly21. Entry XXI printed36/PDF51 is Rhodiola. Anagallis aqvatica minor is CLXXII printed214/PDF229; probable wrong register reference, retained."
 267,— minor,Anagallis minor,172,false,172,CLXXII,Vats-arbi.,214,229,"Anagallis aqvatica minor, Veronica Beccabunga. Diandria Trigynia.",shortened descriptive phrase,"Register Anagallis minor omits aqvatica from body Anagallis aqvatica minor, printed214/PDF229. Same reference172."
-267,Anemone hepatica,Anemone hepatica,95,false,95,XCV,"Lifrar-urt, med gulu blómstri.",131,146,Anemone hepatica. Poliandria Polygynia.,latin phrase match,
+267,Anemone hepatica,Anemone hepatica,95,false,95,XCV,"Lifrar-urt, med gulu blómſtri.",131,146,Anemone hepatica. Poliandria Polygynia.,latin phrase match,
 267,Angelica,Angelica,72,false,72,LXXII,"Hvønn, Hvann-gras.",103,118,Angelica. Archangelica. Pentandria Digynia.,latin phrase match,
 267,— erratica,Angelica erratica,46,false,46,XLVI,"Geitna-hvønn, Geitna nióli-Geitla.",72,87,"Angelica erratica. Pentandria, digynia.",latin phrase match,
-267,— sylvestris,Angelica sylvestris,152,false,152,CLII,Snóka edr Snáka-hvønn.,190,205,"Aegopodium, Podagraria. Herba Sti Gerhardi. Angelica sylvestris.",latin phrase match,
-267,Anserina,Anserina,120,false,120,CXX,Mura. Muru-gras.,155,170,"Argentina, Anserina, Potentilla reptans. Pentaphyllum. Icosandria Polygynia.",latin phrase match,
-267,Anthemis cotula,Anthemis cotula,5,false,5,V,Balldurs-brá.,10,25,"Cotula fætida. Anthemis, Cotula matricaria inodora. Koenigii Syngenesia Polygynia superflua.",latin phrase match,
-267,Arenaria peploides,Arenaria peploides,8,false,8,VIII,Beria-arbi.,16,31,"Arenaria Peploides, Alsina marina, Decandria Trigynia.",latin phrase match,
+267,— ſylveſtris,Angelica sylvestris,152,false,152,CLII,Snóka edr Snáka-hvønn.,190,205,"Aegopodium, Podagraria. Herba Sti Gerhardi. Angelica ſylveſtris.",latin phrase match,
+267,Anſerina,Anſerina,120,false,120,CXX,Mura. Muru-gras.,155,170,"Argentina, Anſerina, Potentilla reptans. Pentaphyllum. Icoſandria Polygynia.",latin phrase match,
+267,Anthemis cotula,Anthemis cotula,5,false,5,V,Balldurs-brá.,10,25,"Cotula fætida. Anthemis, Cotula matricaria inodora. Koenigii Syngeneſia Polygynia ſuperflua.",latin phrase match,
+267,Arenaria peploides,Arenaria peploides,8,false,8,VIII,Beria-arbi.,16,31,"Arenaria Peploides, Alſina marina, Decandria Trigynia.",latin phrase match,
 267,Archangelica,Archangelica,72,false,72,LXXII,"Hvønn, Hvann-gras.",103,118,Angelica. Archangelica. Pentandria Digynia.,latin phrase match,
-267,Arbutus,Arbutus,154,false,154,CXLIV,Sortu Lyng.,191,206,"Uva ursi. Arbutus, caulibus procumbentibus, foliis integerrimis, sempervivens. Decandria Monogynia.",latin phrase match,
-267,Argentina,Argentina,120,false,120,CXX,Mura. Muru-gras.,155,170,"Argentina, Anserina, Potentilla reptans. Pentaphyllum. Icosandria Polygynia.",latin phrase match,
-267,Arundo arenaria,Arundo arenaria,116,false,116,CXVI,Melr.,150,165,"Grundo arenaria, Elymus arenarius. Gramen spicatum secalinum Triandria. Digynia.",printed spelling difference,"Register Arundo; body clearly Grundo arenaria, printed150/PDF165. Compare saved crop latin01-35-165-grundo.png. Retain G, not a conjectural A."
-267,Astrantia,Astrantia,163,false,163,CLXIII,Sæ-hvønn.,205,220,"Imperatoria, Astrantia, Ostratium, Magistrantia. Pentandria, digynia.",latin phrase match,
+267,Arbutus,Arbutus,154,false,154,CXLIV,Sortu Lyng.,191,206,"Uva urſi. Arbutus, caulibus procumbentibus, foliis integerrimis, ſempervivens. Decandria Monogynia.",latin phrase match,
+267,Argentina,Argentina,120,false,120,CXX,Mura. Muru-gras.,155,170,"Argentina, Anſerina, Potentilla reptans. Pentaphyllum. Icoſandria Polygynia.",latin phrase match,
+267,Arundo arenaria,Arundo arenaria,116,false,116,CXVI,Melr.,150,165,"Grundo arenaria, Elymus arenarius. Gramen ſpicatum ſecalinum Triandria. Digynia.",printed spelling difference,"Register Arundo; body clearly Grundo arenaria, printed150/PDF165. Compare saved crop latin01-35-165-grundo.png. Retain G, not a conjectural A."
+267,Aſtrantia,Aſtrantia,163,false,163,CLXIII,Sæ-hvønn.,205,220,"Imperatoria, Aſtrantia, Oſtratium, Magiſtrantia. Pentandria, digynia.",latin phrase match,
 267,Avena,Avena,55,false,55,LV,Hafrar.,81,96,Avena. Triandria digynia,latin phrase match,
-267,Auricula muris,Auricula muris,121,false,121,CXXI,Músar-eyra.,158,173,"Hieracium, Pilosella, caule repente Auricula muris officinarum. Syngenesia Polygamia.",latin phrase match,
-267,Bartsia alpina,Bartsia alpina,102,false,102,CII,Loka-sióds brodir.,137,152,Bartsia alpina. Didynamia. Angiospermia.,latin phrase match,
+267,Auricula muris,Auricula muris,121,false,121,CXXI,Múſar-eyra.,158,173,"Hieracium, Piloſella, caule repente Auricula muris officinarum. Syngeneſia Polygamia.",latin phrase match,
+267,Bartſia alpina,Bartſia alpina,102,false,102,CII,Loka-ſióds brodir.,137,152,Bartſia alpina. Didynamia. Angioſpermia.,latin phrase match,
 267,Behen album,Behen album,61,false,61,LXI,Hol-urt.,90,105,"Cucubalus major, Behen album. Decandria digynia.",latin phrase match,
-268,Bellis,Bellis,105,false,105,CV,Lykills-urt.,139,154,"Bellis, Flore rubro cæruleo perennis. Syngenesia Polygamia.",latin phrase match,
+268,Bellis,Bellis,105,false,105,CV,Lykills-urt.,139,154,"Bellis, Flore rubro cæruleo perennis. Syngeneſia Polygamia.",latin phrase match,
 268,Betula alba,Betula alba,9,false,9,IX,"Birki, eda Biørk.",17,32,"Betula alba, Monæcia Tetrandria.",latin phrase match,
 268,— nana,Betula nana,33,false,33,XXXIII,Fiall-drapi.,53,68,Betula nana repens. Monoecia Tetrandria.,latin phrase match,
 268,— procumbens,Betula procumbens,137,false,137,CXXXVII,Rif-hrís.,174,189,Betula procumbens. Tetrandria.,latin phrase match,
-268,Bistorta,Bistorta,83,false,83,LXXXIII,Korn-súra.,116,131,"Polygonum viviparum. Bistorta, foliis lanceolatis alternis. Octandria Trigynia.",latin phrase match,
-268,Boletus luteus,Boletus luteus,124,false,124,CXXIV,Myra-fióla.,160,175,"Viola palustris, acaulis. Syngenesia Monogamia.",printed reference error,"Register Boletus luteus visibly124. Body CXXIV printed160/PDF175 is Viola palustris. Exact Boletus luteus is CXXXIV printed169/PDF184; apparent2/3 register error, retained."
+268,Biſtorta,Biſtorta,83,false,83,LXXXIII,Korn-ſúra.,116,131,"Polygonum viviparum. Biſtorta, foliis lanceolatis alternis. Octandria Trigynia.",latin phrase match,
+268,Boletus luteus,Boletus luteus,124,false,124,CXXIV,Myra-fióla.,160,175,"Viola paluſtris, acaulis. Syngeneſia Monogamia.",printed reference error,"Register Boletus luteus visibly124. Body CXXIV printed160/PDF175 is Viola palustris. Exact Boletus luteus is CXXXIV printed169/PDF184; apparent2/3 register error, retained."
 268,— pallidus,Boletus pallidus,13,false,13,XIII,Bleikar-kúlur.,26,41,Boletus Pallidus. Cryptogamia.,latin phrase match,
-268,— bovinus,Boletus bovinus,88,false,88,LXXXVIII,Kúa-lubbi.,122,137,"Boletus bovinus, pileo hemisphærico brunneo.",latin phrase match,
-268,Bovista,Bovista,45,false,45,XLV,Físi-sveppr.,70,85,"Lycoperdon, Crepitus lupi, Bovista Cryptogamia.",latin phrase match,
-268,Brassica,Brassica,80,false,80,LXXX,Kál.,114,129,"Brassica, crambe, olus. Tetradynamia siliqvosa.",latin phrase match,
-268,Bursa pastoris,Bursa pastoris,57,false,57,LVIII,Hiart-arbi.,83,98,Thlaspi. Bursa pastoris. Tetradynamia siliqvosa.,latin phrase match,
-268,Byssus verutina,Byssus verutina,93,false,93,XCIII,Leysíngar-sly.,128,143,Byssus velutina. Cryptogamia.,printed spelling difference,"Register verutina; body velutina, printed128/PDF143. Both source forms clear."
-268,— lanuginosa,Byssus lanuginosa,150,false,150,CL,Sly.,188,203,Byssus lanuginosa. Flos aqvæ. Conferva palustris. Cryptogamia.,latin phrase match,
-268,Caltha palustris,Caltha palustris,59,false,59,LIX,"Hóf-blaka, Hóf-gresi.",88,103,"Caltha palustris, Polyandria, Polygynia. Cochlearia Danica. Tetradynamia",latin phrase match,
+268,— bovinus,Boletus bovinus,88,false,88,LXXXVIII,Kúa-lubbi.,122,137,"Boletus bovinus, pileo hemiſphærico brunneo.",latin phrase match,
+268,Boviſta,Boviſta,45,false,45,XLV,Fíſi-ſveppr.,70,85,"Lycoperdon, Crepitus lupi, Boviſta Cryptogamia.",latin phrase match,
+268,Braſſica,Braſſica,80,false,80,LXXX,Kál.,114,129,"Braſſica, crambe, olus. Tetradynamia ſiliqvoſa.",latin phrase match,
+268,Burſa paſtoris,Burſa paſtoris,57,false,57,LVIII,Hiart-arbi.,83,98,Thlaſpi. Burſa paſtoris. Tetradynamia ſiliqvoſa.,latin phrase match,
+268,Byſſus verutina,Byſſus verutina,93,false,93,XCIII,Leyſíngar-ſly.,128,143,Byſſus velutina. Cryptogamia.,printed spelling difference,"Register verutina; body velutina, printed128/PDF143. Both source forms clear."
+268,— lanuginoſa,Byssus lanuginosa,150,false,150,CL,Sly.,188,203,Byſſus lanuginoſa. Flos aqvæ. Conferva paluſtris. Cryptogamia.,latin phrase match,
+268,Caltha paluſtris,Caltha paluſtris,59,false,59,LIX,"Hóf-blaka, Hóf-greſi.",88,103,"Caltha paluſtris, Polyandria, Polygynia. Cochlearia Danica. Tetradynamia",latin phrase match,
 268,Campanula rotundifolia,Campanula rotundifolia,12,false,12,XII,Bláklucka.,25,40,"Campanula rotundifolia, patula. Polyandria, Polygynia.",latin phrase match,
-268,Cardamine amara,Cardamine amara,63,false,63,LXIII,Hrafna-klucka.,93,108,"Sisymbrium Islandicum. Nasturtium aqvaticum, Cardamine amara. Tetradynamia siliqvosa.",latin phrase match,
-268,Cardamine pratensis,Cardamine pratensis,64,false,64,LXIV,Hrafna-klucka.,94,109,Nasturtium pratense. Cardamine pratensis. Tetradynamia siliqvosa.,latin phrase match,
-268,Carex,Carex,159,false,159,CLIX,"Stør, Star-gresi.",198,213,Carex. Monæcia Triandria.,latin phrase match,
-268,— pallescens,Carex pallescens,66,false,66,LXVI,"Hrínga-stør, Hrínga-brok.",96,111,"Carex pallescens, spicis pendulis. Monæcia Triandria.",latin phrase match,
-268,— arenaria,Carex arenaria,140,false,140,CXL,Sand-stør.,175,190,Carex arenaria. Monoecia Triandria.,latin phrase match,
-268,— acuta limosa,Carex acuta limosa,165,false,165,CLXV,Tiarna-stør.,207,222,"Carex acuta, limosa, maxima, Monoecia, Triandria.",latin phrase match,
-268,Caryophyllæa montana,Caryophyllæa montana,31,false,31,XXXI,Fialldala eda Fialla Fífill.,49,64,"Cariophyllata montana, Geum rivale. Icosandria polygynia.",printed spelling difference,"Register Caryophyllæa; body Cariophyllata montana, printed49/PDF64. Preserve y/i and æa/ata differences."
-268,Caryophyllata alpina,Caryophyllata alpina,60,false,60,LX,Hollta-Soley.,89,104,"Dryas octopetala, caryophyllata alpina. Icosandria Polygynia.",latin phrase match,
+268,Cardamine amara,Cardamine amara,63,false,63,LXIII,Hrafna-klucka.,93,108,"Siſymbrium Islandicum. Naſturtium aqvaticum, Cardamine amara. Tetradynamia ſiliqvoſa.",latin phrase match,
+268,Cardamine pratenſis,Cardamine pratenſis,64,false,64,LXIV,Hrafna-klucka.,94,109,Naſturtium pratenſe. Cardamine pratenſis. Tetradynamia ſiliqvoſa.,latin phrase match,
+268,Carex,Carex,159,false,159,CLIX,"Stør, Star-greſi.",198,213,Carex. Monæcia Triandria.,latin phrase match,
+268,— palleſcens,Carex pallescens,66,false,66,LXVI,"Hrínga-ſtør, Hrínga-brok.",96,111,"Carex palleſcens, ſpicis pendulis. Monæcia Triandria.",latin phrase match,
+268,— arenaria,Carex arenaria,140,false,140,CXL,Sand-ſtør.,175,190,Carex arenaria. Monoecia Triandria.,latin phrase match,
+268,— acuta limoſa,Carex acuta limosa,165,false,165,CLXV,Tiarna-ſtør.,207,222,"Carex acuta, limoſa, maxima, Monoecia, Triandria.",latin phrase match,
+268,Caryophyllæa montana,Caryophyllæa montana,31,false,31,XXXI,Fialldala eda Fialla Fífill.,49,64,"Cariophyllata montana, Geum rivale. Icoſandria polygynia.",printed spelling difference,"Register Caryophyllæa; body Cariophyllata montana, printed49/PDF64. Preserve y/i and æa/ata differences."
+268,Caryophyllata alpina,Caryophyllata alpina,60,false,60,LX,Hollta-Soley.,89,104,"Dryas octopetala, caryophyllata alpina. Icoſandria Polygynia.",latin phrase match,
 268,Caryophyllus marinus,Caryophyllus marinus,48,false,48,XLVIII,Gelldinga-hnappr.,74,89,"Statice armeria. Cariophyllus marinus. Pentandria, Pentagynia.",printed orthographic variant,"Register Caryophyllus; body Cariophyllus marinus, printed74/PDF89. Same reference48; preserve y/i."
 269,"Carum, Carvi","Carum, Carvi",89,false,89,LXXXIX,Kumen.,123,138,"Carum, Carvi, Cuminum. Pentandria digynia.",latin phrase match,
 269,Centumnodia officinarum,Centumnodia officinarum,174,false,174,CLXXIV,Veggia-arbi.,216,231,Polygonum aviculare. Centum-nodia officinarum. Octandria Trigynia.,hyphen difference,"Register Centumnodia; body Centum-nodia officinarum, printed216/PDF231. Matching name with body compound hyphen; no correction."
-269,Cerastium vulgatum,Cerastium vulgatum,173,false,173,CXXIII,Veg-arbi.,215,230,"Cerastium vulgatum, Myosotis arvensis. Pentandria Monogynia.",latin phrase match,
-269,Cochlearia,Cochlearia,147,false,147,CXLVII,Skarfa-kál.,184,199,Cochlearia. Tetradynamia siliqvosa.,latin phrase match,
-269,— Danica,Cochlearia Danica,25,false,25,XXV,Eireks-Gras.,42,57,Cochlearia Danica. Tetradynamiæ siliqvosa.,latin phrase match,
-269,Comarum palustre,Comarum palustre,37,false,37,XXXVII,Fim-fingra-jurt.,61,76,"Comarum palustre, Pentaphyllum sive Qvinqvefolium palustre. Icosandria Polygynia.",latin phrase match,
-269,Conferva fluviatilis,Conferva fluviatilis,3,false,3,III,Argríóts-mosi.,7,22,Conferva fluviatilis. Cryptogamia.,latin phrase match,
-269,Conferva palustris,Conferva palustris,150,false,150,CL,Sly.,188,203,Byssus lanuginosa. Flos aqvæ. Conferva palustris. Cryptogamia.,latin phrase match,
-269,— canolicularis,Conferva canolicularis,79,false,79,LXXIX,Kallda-vesslis mosi.,113,128,Conferva canalicularis. Cryptogamia.,printed spelling difference,"Register canolicularis; body canalicularis, printed113/PDF128. Distinct printed o/a, retained."
+269,Ceraſtium vulgatum,Ceraſtium vulgatum,173,false,173,CXXIII,Veg-arbi.,215,230,"Ceraſtium vulgatum, Myoſotis arvenſis. Pentandria Monogynia.",latin phrase match,
+269,Cochlearia,Cochlearia,147,false,147,CXLVII,Skarfa-kál.,184,199,Cochlearia. Tetradynamia ſiliqvoſa.,latin phrase match,
+269,— Danica,Cochlearia Danica,25,false,25,XXV,Eireks-Gras.,42,57,Cochlearia Danica. Tetradynamiæ ſiliqvoſa.,latin phrase match,
+269,Comarum paluſtre,Comarum paluſtre,37,false,37,XXXVII,Fim-fingra-jurt.,61,76,"Comarum paluſtre, Pentaphyllum ſive Qvinqvefolium paluſtre. Icoſandria Polygynia.",latin phrase match,
+269,Conferva fluviatilis,Conferva fluviatilis,3,false,3,III,Argríóts-moſi.,7,22,Conferva fluviatilis. Cryptogamia.,latin phrase match,
+269,Conferva paluſtris,Conferva paluſtris,150,false,150,CL,Sly.,188,203,Byſſus lanuginoſa. Flos aqvæ. Conferva paluſtris. Cryptogamia.,latin phrase match,
+269,— canolicularis,Conferva canolicularis,79,false,79,LXXIX,Kallda-veſſlis moſi.,113,128,Conferva canalicularis. Cryptogamia.,printed spelling difference,"Register canolicularis; body canalicularis, printed113/PDF128. Distinct printed o/a, retained."
 269,Corallium,Corallium,90,false,90,XC,Kuriel.,125,140,Corallium. Cryptogamia lithophyta.,latin phrase match,
-269,Corallina officinarum,Corallina officinarum,113,false,113,CXIII,Marmennills-þari. (Hvitt þursa skegg.),148,163,Corallina officinarum. Cryptogamia Lithophyta.,latin phrase match,
+269,Corallina officinarum,Corallina officinarum,113,false,113,CXIII,Marmennills-þari. (Hvitt þurſa ſkegg.),148,163,Corallina officinarum. Cryptogamia Lithophyta.,latin phrase match,
 269,Coralloides,Coralloides,157,false,157,CLVII,Stein-bløda þari.,196,211,Coralloides. Cryptogamia.,latin phrase match,
-269,Coronopus,Coronopus,146,false,146,CXLVI,Sel-gresi.,182,197,"Plantago angustifolia, lanceolata, coronopus. Tetrandria Monogynia.; Gramen exsuccum, Carex exsucca.",latin phrase match,
-269,Cotonea,Cotonea,34,false,34,XXXIV,Fianda-fæla.,54,69,"Filago impia, Cotonea. Gnaphalium dioicum. Syngenesia, Polygamia superflua.",latin phrase match,
-269,Cotula fætida,Cotula fætida,5,false,5,V,Balldurs-brá.,10,25,"Cotula fætida. Anthemis, Cotula matricaria inodora. Koenigii Syngenesia Polygynia superflua.",latin phrase match,
-269,Cracca,Cracca,181,false,181,CLXXXI,Umfedming-gras.,224,239,"Vicia serpens, Cracca. Diadelphia decandria.",latin phrase match,
-269,Crambe,Crambe,80,false,80,LXXX,Kál.,114,129,"Brassica, crambe, olus. Tetradynamia siliqvosa.",latin phrase match,
+269,Coronopus,Coronopus,146,false,146,CXLVI,Sel-greſi.,182,197,"Plantago angustifolia, lanceolata, coronopus. Tetrandria Monogynia.; Gramen exsuccum, Carex exsucca.",latin phrase match,
+269,Cotonea,Cotonea,34,false,34,XXXIV,Fianda-fæla.,54,69,"Filago impia, Cotonea. Gnaphalium dioicum. Syngeneſia, Polygamia ſuperflua.",latin phrase match,
+269,Cotula fætida,Cotula fætida,5,false,5,V,Balldurs-brá.,10,25,"Cotula fætida. Anthemis, Cotula matricaria inodora. Koenigii Syngeneſia Polygynia ſuperflua.",latin phrase match,
+269,Cracca,Cracca,181,false,181,CLXXXI,Umfedming-gras.,224,239,"Vicia ſerpens, Cracca. Diadelphia decandria.",latin phrase match,
+269,Crambe,Crambe,80,false,80,LXXX,Kál.,114,129,"Braſſica, crambe, olus. Tetradynamia ſiliqvoſa.",latin phrase match,
 269,— maritima,Crambe maritima,160,false,160,CLX,Strand-kál.,199,214,Plantago maritima. Gunneri. Crambe maritima. Triandria Monogynia.,latin phrase match,
-269,Crepitus lupi,Crepitus lupi,45,false,45,XLV,Físi-sveppr.,70,85,"Lycoperdon, Crepitus lupi, Bovista Cryptogamia.",latin phrase match,
-269,Crista galli,Crista galli,101,false,101,CI,Loka-siódr.,136,151,"Rhinanthus, Crista galli, Alectorolophus. Didynamia Angiospermia.",latin phrase match,
+269,Crepitus lupi,Crepitus lupi,45,false,45,XLV,Fíſi-ſveppr.,70,85,"Lycoperdon, Crepitus lupi, Boviſta Cryptogamia.",latin phrase match,
+269,Criſta galli,Criſta galli,101,false,101,CI,Loka-ſiódr.,136,151,"Rhinanthus, Criſta galli, Alectorolophus. Didynamia Angioſpermia.",latin phrase match,
 269,Cucubalus major,Cucubalus major,61,false,61,LXI,Hol-urt.,90,105,"Cucubalus major, Behen album. Decandria digynia.",latin phrase match,
 269,— acaulis,Cucubalus acaulis,91,false,91,XCI,Lamba-blómi.,126,141,"Cucubalus (minor) acaulis, Silene acaulis. Decandria digynia.",shortened descriptive phrase,"Register Cucubalus acaulis; body Cucubalus (minor) acaulis, printed126/PDF141. Parenthetical adjective simply omitted in register."
-269,Dens leonis,Dens leonis,36,false,36,XXXVI,Fífill.,58,73,"Dens Leonis Taraxacum, Leontodon. Syngenesia Polygamia æqvalis.",latin phrase match,
-269,Drosera rotundifolia,Drosera rotundifolia,67,false,67,LXVI,Hríng-orma græs.,97,112,"Drosera rotundifolia. Ros solis, Rorella. Pentandria Pentagynia.",latin phrase match,
-269,Dryas octopetala,Dryas octopetala,60,false,60,LX,Hollta-Soley.,89,104,"Dryas octopetala, caryophyllata alpina. Icosandria Polygynia.",latin phrase match,
-270,Echium vulgare,Echium vulgare,49,false,49,XLIX,"Gleymdu mer ecki, edr Arbi med bláu blómstri.",75,90,"Echium vulgare, Myosotis Scorpioides. Pentandria monogynia.",latin phrase match,
-270,Elymus arenarius,Elymus arenarius,116,false,116,CXVI,Melr.,150,165,"Grundo arenaria, Elymus arenarius. Gramen spicatum secalinum Triandria. Digynia.",latin phrase match,
+269,Dens leonis,Dens leonis,36,false,36,XXXVI,Fífill.,58,73,"Dens Leonis Taraxacum, Leontodon. Syngeneſia Polygamia æqvalis.",latin phrase match,
+269,Droſera rotundifolia,Droſera rotundifolia,67,false,67,LXVI,Hríng-orma græs.,97,112,"Droſera rotundifolia. Ros ſolis, Rorella. Pentandria Pentagynia.",latin phrase match,
+269,Dryas octopetala,Dryas octopetala,60,false,60,LX,Hollta-Soley.,89,104,"Dryas octopetala, caryophyllata alpina. Icoſandria Polygynia.",latin phrase match,
+270,Echium vulgare,Echium vulgare,49,false,49,XLIX,"Gleymdu mer ecki, edr Arbi med bláu blómſtri.",75,90,"Echium vulgare, Myoſotis Scorpioides. Pentandria monogynia.",latin phrase match,
+270,Elymus arenarius,Elymus arenarius,116,false,116,CXVI,Melr.,150,165,"Grundo arenaria, Elymus arenarius. Gramen ſpicatum ſecalinum Triandria. Digynia.",latin phrase match,
 270,Empetrum,Empetrum,87,false,87,LXXXVII,Kræki- eda Kræku-beria lyng.,119,134,Empetrum nigrum procumbens. Polygamia Triæcia.,latin phrase match,
-270,Epilobium latifolium,Epilobium latifolium,29,false,29,XXIX,Eyra-Rós.,46,61,"Epilobium latifolium. Lysimachia siliqvosa, semina papposa. Octandria Monogynia.",latin phrase match,
-270,— tetragonum,Epilobium tetragonum,132,false,132,CXXXII,Purpura-blómstr.,168,183,Epilobium Tetragonum palustre. Octandria monogynia.,latin phrase match,
-270,Eqvisetum vulgare,Eqvisetum vulgare,26,false,26,XXVI,Ellting.,43,58,Eqvisetum vulgare arvense. Hippuris Cryptogamia.,latin phrase match,
-270,— palustre,Eqvisetum palustre,164,false,164,CLXIV,Tiarna-ellting.,206,221,"Eqvisetum palustre, vel fluviatile. Cryptogamia.",latin phrase match,
-270,— vernum,Eqvisetum vernum,50,false,50,L,Gói-bítill.,76,91,"Equisetum vernum hyemale, caule nudo lævi. Cryptogamia.",printed orthographic variant,"Register Eqvisetum; body Equisetum vernum hyemale, printed76/PDF91. qv versus qu preserved; register also shortens diagnosis."
+270,Epilobium latifolium,Epilobium latifolium,29,false,29,XXIX,Eyra-Rós.,46,61,"Epilobium latifolium. Lyſimachia ſiliqvoſa, ſemina pappoſa. Octandria Monogynia.",latin phrase match,
+270,— tetragonum,Epilobium tetragonum,132,false,132,CXXXII,Purpura-blómſtr.,168,183,Epilobium Tetragonum paluſtre. Octandria monogynia.,latin phrase match,
+270,Eqviſetum vulgare,Eqviſetum vulgare,26,false,26,XXVI,Ellting.,43,58,Eqviſetum vulgare arvenſe. Hippuris Cryptogamia.,latin phrase match,
+270,— paluſtre,Eqvisetum palustre,164,false,164,CLXIV,Tiarna-ellting.,206,221,"Eqviſetum paluſtre, vel fluviatile. Cryptogamia.",latin phrase match,
+270,— vernum,Eqvisetum vernum,50,false,50,L,Gói-bítill.,76,91,"Equiſetum vernum hyemale, caule nudo lævi. Cryptogamia.",printed orthographic variant,"Register Eqvisetum; body Equisetum vernum hyemale, printed76/PDF91. qv versus qu preserved; register also shortens diagnosis."
 270,Erica vulgaris,Erica vulgaris,7,false,7,VII,Beiti-lyng.,15,30,Eirica vulgaris. Octandria monogynia.,printed spelling difference,"Register Erica; body visibly Eirica vulgaris, printed15/PDF30. Extra body i is real, not an OCR inference; saved crop latin01-35-030-eirica.png."
-270,Eriophorum polystachium,Eriophorum polystachium,35,false,35,XXXV,Fífa.,56,71,"Eriophorum polystachium, Linagrostis. Triandria monogynia.",latin phrase match,
-270,Erpillum,Erpillum,14,false,14,XIV,"Blódberg, Blódbiórg, Brádberg.",26,41,"Serpillum, Erpillum, Thymus, Didynamia, Gymnospermia.",latin phrase match,
-270,"Evphrasia, Evphragia","Evphrasia, Evphragia",4,false,4,IV,Augna-fró.,8,23,Euphrasia officialis. Euphragia. Didynamia. Angiosperma.,printed orthographic variant,"Register Evphrasia, Evphragia; body Euphrasia officialis, Euphragia, printed8/PDF23. Preserve source v/u and explicit officialis spelling; not modern officinalis."
-270,Filago impia,Filago impia,34,false,34,XXXIV,Fianda-fæla.,54,69,"Filago impia, Cotonea. Gnaphalium dioicum. Syngenesia, Polygamia superflua.",latin phrase match,
-270,Filipendula,Filipendula,117,false,117,CXVII,Miad-urt.,152,167,"Spirea ulmaria, Regina prati, Filipendula. Icosandria Pentagynia.",latin phrase match,
+270,Eriophorum polyſtachium,Eriophorum polyſtachium,35,false,35,XXXV,Fífa.,56,71,"Eriophorum polyſtachium, Linagroſtis. Triandria monogynia.",latin phrase match,
+270,Erpillum,Erpillum,14,false,14,XIV,"Blódberg, Blódbiórg, Brádberg.",26,41,"Serpillum, Erpillum, Thymus, Didynamia, Gymnoſpermia.",latin phrase match,
+270,"Evphraſia, Evphragia","Evphraſia, Evphragia",4,false,4,IV,Augna-fró.,8,23,Euphraſia officialis. Euphragia. Didynamia. Angioſperma.,printed orthographic variant,"Register Evphrasia, Evphragia; body Euphrasia officialis, Euphragia, printed8/PDF23. Preserve source v/u and explicit officialis spelling; not modern officinalis."
+270,Filago impia,Filago impia,34,false,34,XXXIV,Fianda-fæla.,54,69,"Filago impia, Cotonea. Gnaphalium dioicum. Syngeneſia, Polygamia ſuperflua.",latin phrase match,
+270,Filipendula,Filipendula,117,false,117,CXVII,Miad-urt.,152,167,"Spirea ulmaria, Regina prati, Filipendula. Icoſandria Pentagynia.",latin phrase match,
 270,Filix foemina,Filix foemina,19,false,19,XIX,"Burkni, Stóri-Burkni.",33,48,"Filix foemina, ramosa, frutescens Polipodium dryopteris Est inter classes epiphyllospermatorum Cryptogamia.; Neglectis urenda Filix innascitur agris.",latin phrase match,
 270,— pumila mas,Filix pumila mas,166,false,166,CLXVI,Tófu-gras.,208,223,"Filix pumila, Filix mas, frondibus bipennatis. Cryptogamia.",compressed synonym phrase,"Register Filix pumila mas; body Filix pumila, Filix mas, frondibus bipennatis, printed208/PDF223. Combination of two explicit labels."
-270,Flos aqvæ,Flos aqvæ,150,false,150,CL,Sly.,188,203,Byssus lanuginosa. Flos aqvæ. Conferva palustris. Cryptogamia.,latin phrase match,
-270,Flos coeli,Flos coeli,149,false,149,CXXLIX,Skya-fall edr Skya-blóm.,186,201,"Flos coeli. Tremella Nostoc, plicata, undulata. Cryptogamia fungorum.",latin phrase match,
-270,Fragraria vesca,Fragraria vesca,77,false,77,LXXVII,Jard-beria gras.,110,125,Fragraria vesca. Icosandria Polygynia.,latin phrase match,
-270,Fucus folio polytomo,Fucus folio polytomo,155,false,155,CLV,Søl.,194,209,Alga saccharifera. Fucus folio polytomo.,latin phrase match,
-270,— vesicularis,Fucus vesicularis,16,false,16,XVI,Bólu-þáng.,29,44,"Fucus vesiculosus, caule compresso in vesiculam dilatato. Cryptogamia.",different printed epithet,"Register vesicularis; body Fucus vesiculosus, printed29/PDF44. Both visible; same entry16 does not justify harmonization."
-270,— fastigiatus,Fucus fastigiatus,42,false,42,XLII,Fiøru-grøs.,66,81,"Fucus fastigiatus Lichenoides, coralloides. Cryptogamia.",latin phrase match,
-270,— nodosus,Fucus nodosus,69,false,69,LXIX,Hrossa-þáng.,100,115,"Fucus nodosus, caule compresso dichotomo. Cryptogamia.",latin phrase match,
-271,Fucus folio latissimo,Fucus folio latissimo,81,false,81,LXXXI,Kerlingar-eyra.,115,130,"Fucus, folio latissimo, crassissimo. Cryptogamia.",latin phrase match,
-271,— penniformis,Fucus penniformis,109,false,109,CIX,Mari-Kiarni.,144,159,"Fucus penniformis, Costa intermedia cauleqve eduli. Cryptogamia.",latin phrase match,
+270,Flos aqvæ,Flos aqvæ,150,false,150,CL,Sly.,188,203,Byſſus lanuginoſa. Flos aqvæ. Conferva paluſtris. Cryptogamia.,latin phrase match,
+270,Flos coeli,Flos coeli,149,false,149,CXXLIX,Skya-fall edr Skya-blóm.,186,201,"Flos coeli. Tremella Noſtoc, plicata, undulata. Cryptogamia fungorum.",latin phrase match,
+270,Fragraria veſca,Fragraria veſca,77,false,77,LXXVII,Jard-beria gras.,110,125,Fragraria veſca. Icoſandria Polygynia.,latin phrase match,
+270,Fucus folio polytomo,Fucus folio polytomo,155,false,155,CLV,Søl.,194,209,Alga ſaccharifera. Fucus folio polytomo.,latin phrase match,
+270,— veſicularis,Fucus vesicularis,16,false,16,XVI,Bólu-þáng.,29,44,"Fucus veſiculoſus, caule compreſſo in veſiculam dilatato. Cryptogamia.",different printed epithet,"Register vesicularis; body Fucus vesiculosus, printed29/PDF44. Both visible; same entry16 does not justify harmonization."
+270,— faſtigiatus,Fucus fastigiatus,42,false,42,XLII,Fiøru-grøs.,66,81,"Fucus faſtigiatus Lichenoides, coralloides. Cryptogamia.",latin phrase match,
+270,— nodoſus,Fucus nodosus,69,false,69,LXIX,Hroſsa-þáng.,100,115,"Fucus nodoſus, caule compreſſo dichotomo. Cryptogamia.",latin phrase match,
+271,Fucus folio latiſſimo,Fucus folio latiſſimo,81,false,81,LXXXI,Kerlingar-eyra.,115,130,"Fucus, folio latiſſimo, craſſiſſimo. Cryptogamia.",latin phrase match,
+271,— penniformis,Fucus penniformis,109,false,109,CIX,Mari-Kiarni.,144,159,"Fucus penniformis, Coſta intermedia cauleqve eduli. Cryptogamia.",latin phrase match,
 271,— filiformis,Fucus filiformis,114,false,114,CXIV,Mar-þrádr.,148,163,"Linum Maris, Fucus filiformis. Cryptogamia.",latin phrase match,
 271,— caule tereti,Fucus caule tereti,133,false,133,CXXXIII,Reima-þari.,169,184,"Fucus, caule tereti, loreus.",latin phrase match,
 271,— ciliatus,Fucus ciliatus,156,false,156,CLVI,Sølva-mædur.,195,210,"Fucus ciliatus, edr helldr reticularis.",latin phrase match,
 271,— dichotomus,Fucus dichotomus,183,false,183,CLXXXIII,Þáng.,225,240,Fucus dichotomus. Cryptogamia.,latin phrase match,
-271,— caule fimbriato,Fucus caule fimbriato,179,false,179,CLXXIX,Vidar-mosi.,222,237,"Lichen parietinus, imbricatus. Cryptogamia.",printed reference/description difference,"Register Fucus caule fimbriato visibly179. CLXXIX printed222/PDF237 is Lichen parietinus. CLXXXIX printed230/PDF245 has Fucus dichotomus, caule & vesiculis angustis coriaceis fimbriatis. Probable wrong179 for189 plus abridged wording, retained."
-271,— selaginoides,Fucus selaginoides,185,false,185,CLXXXV,Þøngull.,228,243,"Fucus selaginoides. Fucus, abies marina. Cryptogamia.",latin phrase match,
-271,— barbatus,Fucus barbatus,187,false,187,CLXXXVII,Þursa-skegg.,229,244,Fucus barbatus vel ramentaceus.,latin phrase match,
-271,Fuci egestitii esculenti,Fuci egestitii esculenti,190,false,190,CXC,Æti-þari.,231,246,"Cryptogamia, (per totum.)",register-only descriptive label,"Register Fuci egestitii esculenti190; body CXC printed231/PDF246 has only Cryptogamia, (per totum.) as Latin heading and lists edible algae in prose. Additional register label, not evidence for inserting a missing Latin heading."
-271,— — pelagici,Fuci egestitii pelagici,184,false,184,CLXXXIV,Þari.,226,241,Fuci egestitii pelagici.,latin phrase match,
+271,— caule fimbriato,Fucus caule fimbriato,179,false,179,CLXXIX,Vidar-moſi.,222,237,"Lichen parietinus, imbricatus. Cryptogamia.",printed reference/description difference,"Register Fucus caule fimbriato visibly179. CLXXIX printed222/PDF237 is Lichen parietinus. CLXXXIX printed230/PDF245 has Fucus dichotomus, caule & vesiculis angustis coriaceis fimbriatis. Probable wrong179 for189 plus abridged wording, retained."
+271,— ſelaginoides,Fucus selaginoides,185,false,185,CLXXXV,Þøngull.,228,243,"Fucus ſelaginoides. Fucus, abies marina. Cryptogamia.",latin phrase match,
+271,— barbatus,Fucus barbatus,187,false,187,CLXXXVII,Þurſa-ſkegg.,229,244,Fucus barbatus vel ramentaceus.,latin phrase match,
+271,Fuci egeſtitii eſculenti,Fuci egeſtitii eſculenti,190,false,190,CXC,Æti-þari.,231,246,"Cryptogamia, (per totum.)",register-only descriptive label,"Register Fuci egestitii esculenti190; body CXC printed231/PDF246 has only Cryptogamia, (per totum.) as Latin heading and lists edible algae in prose. Additional register label, not evidence for inserting a missing Latin heading."
+271,— — pelagici,Fuci egestitii pelagici,184,false,184,CLXXXIV,Þari.,226,241,Fuci egeſtitii pelagici.,latin phrase match,
 271,Fungus campanulatus,Fungus campanulatus,51,false,51,LI,Gor-kúla.,77,92,Fungus campanulatus. Agaricus Fimerum. Cryptogamia.,latin phrase match,
-271,— Divi Geororgii,Fungus Divi Geororgii,134,false,134,CXXXIV,Reydi-kúla.,169,184,"Boletus luteus, Gunneri. Agaricus, pileo convexo, suillus, von Aphelens. Fungus Divi Georgii. Amanita campestris. Cryptogamia.",printed spelling difference,"Register visibly Geororgii; body Georgii, printed169/PDF184. Extra register or retained as source misprint."
-271,— esulentus,Fungus esulentus,188,false,188,CLXXXVIII,Æti-sveppr.,230,245,"Fungus esculentus campestris, vulgatissimus minor agaricus, Amanita.",printed spelling difference,"Register visibly esulentus; body esculentus, printed230/PDF245. Missing register c retained."
-271,Galium-verum,Galium-verum,106,false,106,CVI,"Madra, med gulu blómstri.",140,155,"Galium vel Gallium verum, flore luteo. Tetandria Monogynia.",shortened synonym phrase,"Register Galium-verum; body Galium vel Gallium verum, flore luteo, printed140/PDF155. Register selects Galium and verum, with its own hyphen."
-271,Galium boreale,Galium boreale,107,false,107,CVII,"Madra, med hvítu blómstri.",142,157,Galium boreale. Tetrandria Monogynia.,latin phrase match,
-271,— trifidum,Galium trifidum,85,false,85,LXXXV,Kross-madra.,118,133,"Galium Trifidium, Foliis qvaternis, flore albo. Tetrandria monogynia.",printed spelling difference,"Register trifidum; body visibly Trifidium, printed118/PDF133. Extra body i is printed; do not harmonize."
-271,Gentiana autumnalis,Gentiana autumnalis,112,false,112,CXII,Mariu-vøndr.,147,162,"Gentiana autumnalis, nivalis, campestris. Corolla hypocrateriforma. Pentandria Digynia.",latin phrase match,
-271,Geranium montanum,Geranium montanum,11,false,11,XI,Blá-gresi.,24,39,"Geranium Robertianum, montanum Gruinaria, Gratia Dei (Germanorum.) Monadelphia, Decandria.",shortened descriptive phrase,"Register Geranium montanum; body Geranium Robertianum, montanum Gruinaria..., printed24/PDF39. Register selects genus and later adjective."
-271,Geum rivale,Geum rivale,31,false,31,XXXI,Fialldala eda Fialla Fífill.,49,64,"Cariophyllata montana, Geum rivale. Icosandria polygynia.",latin phrase match,
-271,Gnaphalium dioicum,Gnaphalium dioicum,34,false,34,XXXIV,Fianda-fæla.,54,69,"Filago impia, Cotonea. Gnaphalium dioicum. Syngenesia, Polygamia superflua.",latin phrase match,
-271,Gramen scirpoides,Gramen scirpoides,68,false,68,LXVIII,Hrossa-puntr.,99,114,"Gramen scirpoides. Barbatum culmotereti, lignescente cavo. Triandria Digynia.",latin phrase match,
-271,— spicatum secalinum,Gramen spicatum secalinum,116,false,116,CXVI,Melr.,150,165,"Grundo arenaria, Elymus arenarius. Gramen spicatum secalinum Triandria. Digynia.",latin phrase match,
-271,— Mariæ Borussorum,Gramen Mariæ Borussorum,136,false,136,CXXXVI,"Reyr, Reyr-gresi.",173,188,"Holcus odoratus, Aira odorifera. Gramen Mariæ Borussorum. Polygamia.",latin phrase match,
-272,Gratia Dei (germanorum),Gratia Dei (germanorum),11,false,11,XI,Blá-gresi.,24,39,"Geranium Robertianum, montanum Gruinaria, Gratia Dei (Germanorum.) Monadelphia, Decandria.",latin phrase match,
-272,"Gruinaria, idem.",Gruinaria,11,true,11,XI,Blá-gresi.,24,39,"Geranium Robertianum, montanum Gruinaria, Gratia Dei (Germanorum.) Monadelphia, Decandria.",latin phrase match,
-272,Hepatica alba,Hepatica alba,96,false,96,XCVI,Lifrar urt med hvítu blómstri.,132,147,"Parnassia palustris, Hepatica alba. Polyandria Polygynia.",latin phrase match,
-272,Herba et Flos Trinitatis,Herba et Flos Trinitatis,186,false,186,CLXXXVI,Þrenníngar-gras.,229,244,"Viola tricolor, foliis oblongis incisis. Herba & flos Trinitatis. Synegenesia monogamia.",printed abbreviation variant,"Register Herba et Flos Trinitatis; body Herba & flos Trinitatis, printed229/PDF244. et and ampersand are explicit source variants."
-272,Herba Paris,Herba Paris,41,false,41,XLI,Fiógra-laufa smári.,65,80,Paris qvadrifolia. Herba Paris. Uva inversa. Aconitum salutiferum. Octandria Trigynia.,latin phrase match,
-272,— Sti Gerhardi,Herba Sti Gerhardi,152,false,152,CLII,Snóka edr Snáka-hvønn.,190,205,"Aegopodium, Podagraria. Herba Sti Gerhardi. Angelica sylvestris.",latin phrase match,
-272,Hieracium præmorsum,Hieracium præmorsum,182,false,182,CLXXXII,Urda-fífill.,225,240,Hieracium præmorsum. Syngenesia polygamia æqvalis.,latin phrase match,
-272,— caule repente,Hieracium caule repente,121,false,121,CXXI,Músar-eyra.,158,173,"Hieracium, Pilosella, caule repente Auricula muris officinarum. Syngenesia Polygamia.",shortened synonym phrase,"Register Hieracium caule repente; body Hieracium, Pilosella, caule repente..., printed158/PDF173. Intervening synonym omitted, no corruption."
-272,Holcus odoratus,Holcus odoratus,136,false,136,CXXXVI,"Reyr, Reyr-gresi.",173,188,"Holcus odoratus, Aira odorifera. Gramen Mariæ Borussorum. Polygamia.",latin phrase match,
+271,— Divi Geororgii,Fungus Divi Geororgii,134,false,134,CXXXIV,Reydi-kúla.,169,184,"Boletus luteus, Gunneri. Agaricus, pileo convexo, ſuillus, von Aphelens. Fungus Divi Georgii. Amanita campeſtris. Cryptogamia.",printed spelling difference,"Register visibly Geororgii; body Georgii, printed169/PDF184. Extra register or retained as source misprint."
+271,— eſulentus,Fungus esulentus,188,false,188,CLXXXVIII,Æti-ſveppr.,230,245,"Fungus eſculentus campeſtris, vulgatiſſimus minor agaricus, Amanita.",printed spelling difference,"Register visibly esulentus; body esculentus, printed230/PDF245. Missing register c retained."
+271,Galium-verum,Galium-verum,106,false,106,CVI,"Madra, med gulu blómſtri.",140,155,"Galium vel Gallium verum, flore luteo. Tetandria Monogynia.",shortened synonym phrase,"Register Galium-verum; body Galium vel Gallium verum, flore luteo, printed140/PDF155. Register selects Galium and verum, with its own hyphen."
+271,Galium boreale,Galium boreale,107,false,107,CVII,"Madra, med hvítu blómſtri.",142,157,Galium boreale. Tetrandria Monogynia.,latin phrase match,
+271,— trifidum,Galium trifidum,85,false,85,LXXXV,Kroſs-madra.,118,133,"Galium Trifidium, Foliis qvaternis, flore albo. Tetrandria monogynia.",printed spelling difference,"Register trifidum; body visibly Trifidium, printed118/PDF133. Extra body i is printed; do not harmonize."
+271,Gentiana autumnalis,Gentiana autumnalis,112,false,112,CXII,Mariu-vøndr.,147,162,"Gentiana autumnalis, nivalis, campeſtris. Corolla hypocrateriforma. Pentandria Digynia.",latin phrase match,
+271,Geranium montanum,Geranium montanum,11,false,11,XI,Blá-greſi.,24,39,"Geranium Robertianum, montanum Gruinaria, Gratia Dei (Germanorum.) Monadelphia, Decandria.",shortened descriptive phrase,"Register Geranium montanum; body Geranium Robertianum, montanum Gruinaria..., printed24/PDF39. Register selects genus and later adjective."
+271,Geum rivale,Geum rivale,31,false,31,XXXI,Fialldala eda Fialla Fífill.,49,64,"Cariophyllata montana, Geum rivale. Icoſandria polygynia.",latin phrase match,
+271,Gnaphalium dioicum,Gnaphalium dioicum,34,false,34,XXXIV,Fianda-fæla.,54,69,"Filago impia, Cotonea. Gnaphalium dioicum. Syngeneſia, Polygamia ſuperflua.",latin phrase match,
+271,Gramen ſcirpoides,Gramen ſcirpoides,68,false,68,LXVIII,Hroſsa-puntr.,99,114,"Gramen ſcirpoides. Barbatum culmotereti, ligneſcente cavo. Triandria Digynia.",latin phrase match,
+271,— ſpicatum ſecalinum,Gramen spicatum secalinum,116,false,116,CXVI,Melr.,150,165,"Grundo arenaria, Elymus arenarius. Gramen ſpicatum ſecalinum Triandria. Digynia.",latin phrase match,
+271,— Mariæ Boruſſorum,Gramen Mariæ Borussorum,136,false,136,CXXXVI,"Reyr, Reyr-greſi.",173,188,"Holcus odoratus, Aira odorifera. Gramen Mariæ Boruſſorum. Polygamia.",latin phrase match,
+272,Gratia Dei (germanorum),Gratia Dei (germanorum),11,false,11,XI,Blá-greſi.,24,39,"Geranium Robertianum, montanum Gruinaria, Gratia Dei (Germanorum.) Monadelphia, Decandria.",latin phrase match,
+272,"Gruinaria, idem.",Gruinaria,11,true,11,XI,Blá-greſi.,24,39,"Geranium Robertianum, montanum Gruinaria, Gratia Dei (Germanorum.) Monadelphia, Decandria.",latin phrase match,
+272,Hepatica alba,Hepatica alba,96,false,96,XCVI,Lifrar urt med hvítu blómſtri.,132,147,"Parnaſſia paluſtris, Hepatica alba. Polyandria Polygynia.",latin phrase match,
+272,Herba et Flos Trinitatis,Herba et Flos Trinitatis,186,false,186,CLXXXVI,Þrenníngar-gras.,229,244,"Viola tricolor, foliis oblongis inciſis. Herba & flos Trinitatis. Synegeneſia monogamia.",printed abbreviation variant,"Register Herba et Flos Trinitatis; body Herba & flos Trinitatis, printed229/PDF244. et and ampersand are explicit source variants."
+272,Herba Paris,Herba Paris,41,false,41,XLI,Fiógra-laufa ſmári.,65,80,Paris qvadrifolia. Herba Paris. Uva inverſa. Aconitum ſalutiferum. Octandria Trigynia.,latin phrase match,
+272,— Sti Gerhardi,Herba Sti Gerhardi,152,false,152,CLII,Snóka edr Snáka-hvønn.,190,205,"Aegopodium, Podagraria. Herba Sti Gerhardi. Angelica ſylveſtris.",latin phrase match,
+272,Hieracium præmorſum,Hieracium præmorſum,182,false,182,CLXXXII,Urda-fífill.,225,240,Hieracium præmorſum. Syngeneſia polygamia æqvalis.,latin phrase match,
+272,— caule repente,Hieracium caule repente,121,false,121,CXXI,Múſar-eyra.,158,173,"Hieracium, Piloſella, caule repente Auricula muris officinarum. Syngeneſia Polygamia.",shortened synonym phrase,"Register Hieracium caule repente; body Hieracium, Pilosella, caule repente..., printed158/PDF173. Intervening synonym omitted, no corruption."
+272,Holcus odoratus,Holcus odoratus,136,false,136,CXXXVI,"Reyr, Reyr-greſi.",173,188,"Holcus odoratus, Aira odorifera. Gramen Mariæ Boruſſorum. Polygamia.",latin phrase match,
 272,Hordeum,Hordeum,22,false,22,XXII,Bygg.,37,52,"Hordeum. Triandria, digynia.",latin phrase match,
-272,Iacobæa,Iacobæa,77,false,77,LXXVII,Jard-beria gras.,110,125,Fragraria vesca. Icosandria Polygynia.,printed reference error,Register Iacobæa visibly77. Entry LXXVII printed110/PDF125 is Fragraria. Senecio Jacobæa is LXXVI printed109/PDF124. Retain77 and I/J distinction.
-272,Illecebra minor,Illecebra minor,56,false,56,LVI,Hellu-hnodri.,82,97,"Sedum acre, minus vermiculare. Illecebra minor, sempervivum. Decandria, pentagynia.",latin phrase match,
-272,Imperatoria,Imperatoria,163,false,163,CLXIII,Sæ-hvønn.,205,220,"Imperatoria, Astrantia, Ostratium, Magistrantia. Pentandria, digynia.",latin phrase match,
+272,Iacobæa,Iacobæa,77,false,77,LXXVII,Jard-beria gras.,110,125,Fragraria veſca. Icoſandria Polygynia.,printed reference error,Register Iacobæa visibly77. Entry LXXVII printed110/PDF125 is Fragraria. Senecio Jacobæa is LXXVI printed109/PDF124. Retain77 and I/J distinction.
+272,Illecebra minor,Illecebra minor,56,false,56,LVI,Hellu-hnodri.,82,97,"Sedum acre, minus vermiculare. Illecebra minor, ſempervivum. Decandria, pentagynia.",latin phrase match,
+272,Imperatoria,Imperatoria,163,false,163,CLXIII,Sæ-hvønn.,205,220,"Imperatoria, Aſtrantia, Oſtratium, Magiſtrantia. Pentandria, digynia.",latin phrase match,
 272,Iuncus,Iuncus,145,false,145,CXLV,Sef.,181,196,"Juncus, Schænus, Triandria Monogynia.",printed orthographic variant,"Register Iuncus; body visibly Juncus, Schænus, printed181/PDF196. Preserve I/J variation; correct reference145."
-272,— sqvarrosus,Iuncus sqvarrosus,38,false,38,XXXVIII,"Finnungr, Myra-Finnungr.",62,77,Juncus sqvarrosus. Trianandria. Trigynia.,historical letter variant / abbreviated designation,Iuncus/Juncus are visibly different initial forms; sqvarrosus agrees. Reference38 reaches Finnungr. No edit.
+272,— ſqvarroſus,Iuncus sqvarrosus,38,false,38,XXXVIII,"Finnungr, Myra-Finnungr.",62,77,Juncus ſqvarroſus. Trianandria. Trigynia.,historical letter variant / abbreviated designation,Iuncus/Juncus are visibly different initial forms; sqvarrosus agrees. Reference38 reaches Finnungr. No edit.
 272,Iuniperus,Iuniperus,24,false,24,XXIV,"Einir, Eini-Tre.",38,53,Juniperus communis. Dioecia Monadelphia.,historical letter variant / abbreviated designation,Register Iuniperus omits communis; body Juniperus communis. Reference24 is Einir. No edit.
 272,Lamium album,Lamium album,127,false,127,CXXVII,Netlan daufa eda blinda.,163,178,"Lamium album, Urtica mortua. Monoecia Tetrandria.",latin phrase match,
 272,Lapathum,Lapathum,58,false,58,LVIII,"Himin-nióli, Himis-nióli, Heimilis-nióli.",85,100,"Rumex acutus, lapathum. Patientia, oxylapathum. Hexandria Trigynia.",latin phrase match,
-272,Leontodon,Leontodon,36,false,36,XXXVI,Fífill.,58,73,"Dens Leonis Taraxacum, Leontodon. Syngenesia Polygamia æqvalis.",latin phrase match,
+272,Leontodon,Leontodon,36,false,36,XXXVI,Fífill.,58,73,"Dens Leonis Taraxacum, Leontodon. Syngeneſia Polygamia æqvalis.",latin phrase match,
 272,Leontopus,Leontopus,97,false,97,XCVII,"Lións-lappi, Lións-lumma.",133,148,"Alchemilla montana vel alpina, Leontopus, Pentaphyllum argenteum. Tetandria Monogynia.",latin phrase match,
-272,Lichen Islandicus,Lichen Islandicus,32,false,32,XXXII,Fialla-Grøs.,51,66,"Lichen Islandicus, Muscus catharticus sive Islandicus. Cryptogamia.",latin phrase match,
-272,— foliaceus imbricatus,Lichen foliaceus imbricatus,47,false,47,XLVII,Geita-skóf.,73,88,"Lichen foliaceus imbricatus niger, gelatinosus subtus lacunosus. Cryptogamia.",latin phrase match,
-273,Lichen fruticulosus perforatus,Lichen fruticulosus perforatus,65,false,65,LXV,Hreina eda Hrein-dyra mosi.,95,110,"Lichen fruticulosus, perforatus, ramosissimus. Muscus rangiferinus. Cryptogamia.",latin phrase match,"G-R001 (2026-12-02): r after f remains unclear in register PDF273; candidate fruticulosus retained with explicit editorial annotation. Body PDF110 supports word identity, not secure visibility of this register letter. See reference/character-glossary.md and retained register-273-fruticulosus.png crop."
-273,— saxalitis imbricatus,Lichen saxalitis imbricatus,98,false,98,XCVIII,Litunar-mosi.,134,149,"Lichen, Saxatilis imbricatus. Cryptogamia.",actual printing difference,Register saxalitis has -alitis; body Saxatilis has -atilis. Both source spellings clear. Preserve both.
-273,— coralloides,Lichen coralloides,86,false,86,LXXXVI,Kræda.,119,134,"Lichen, Coralloides, tenuissimus nigricans. Cryptogamia.",latin phrase match,
+272,Lichen Iſlandicus,Lichen Iſlandicus,32,false,32,XXXII,Fialla-Grøs.,51,66,"Lichen Islandicus, Muſcus catharticus ſive Islandicus. Cryptogamia.",latin phrase match,
+272,— foliaceus imbricatus,Lichen foliaceus imbricatus,47,false,47,XLVII,Geita-ſkóf.,73,88,"Lichen foliaceus imbricatus niger, gelatinoſus ſubtus lacunoſus. Cryptogamia.",latin phrase match,
+273,Lichen fruticuloſus perforatus,Lichen fruticuloſus perforatus,65,false,65,LXV,Hreina eda Hrein-dyra moſi.,95,110,"Lichen fruticuloſus, perforatus, ramoſiſſimus. Muſcus rangiferinus. Cryptogamia.",latin phrase match,"G-R001 (2026-12-02): r after f remains unclear in register PDF273; candidate fruticulosus retained with explicit editorial annotation. Body PDF110 supports word identity, not secure visibility of this register letter. See reference/character-glossary.md and retained register-273-fruticulosus.png crop."
+273,— ſaxalitis imbricatus,Lichen saxalitis imbricatus,98,false,98,XCVIII,Litunar-moſi.,134,149,"Lichen, Saxatilis imbricatus. Cryptogamia.",actual printing difference,Register saxalitis has -alitis; body Saxatilis has -atilis. Both source spellings clear. Preserve both.
+273,— coralloides,Lichen coralloides,86,false,86,LXXXVI,Kræda.,119,134,"Lichen, Coralloides, tenuiſſimus nigricans. Cryptogamia.",latin phrase match,
 273,— foliis eringii,Lichen foliis eringii,82,false,82,LXXXII,Klóungr.,115,130,"Lichen lichenoides, foliis eringii. Cryptogamia.",abbreviated designation,Register omits lichenoides; remaining foliis eringii agrees exactly. No edit.
 273,— arcticus grönlandicus,Lichen arcticus grönlandicus,27,false,27,XXVII,Engia-Skóf.,44,59,"Lichen arcticus, Grönlandicus. Cryptogamia.",latin phrase match,
-273,— geogrophicus,Lichen geogrophicus,99,false,99,XCIX,Annar Litunar-mosi.,135,150,"Lichen leprosus, flavescens mappam referens.",actual printing difference / body-paragraph synonym,"Body first paragraph explicitly calls it Lichen Geographicus (line-broken Geo-/graphicus), although inventory captured only Latin header. Register geogrophicus prints o in place of a. Preserve both."
-273,— crustaceus,Lichen crustaceus,100,false,100,C,Þridie Litunar-mosi.,135,150,"Lichen crustaceus, ex albido virescens, scutellis flavescentibus.",latin phrase match,
-273,— pulmonarius,Lichen pulmonarius,103,false,103,CIII,Lúnga-mosi.,137,152,Lichen pulmonarius foliaceus. Cryptogamia.,latin phrase match,
-273,— nivalis,Lichen nivalis,110,false,110,CX,Mariu-grøs.,145,160,"Lichen nivalis, sinubus dædaleis Cryptogamia.",latin phrase match,
+273,— geogrophicus,Lichen geogrophicus,99,false,99,XCIX,Annar Litunar-moſi.,135,150,"Lichen leproſus, flaveſcens mappam referens.",actual printing difference / body-paragraph synonym,"Body first paragraph explicitly calls it Lichen Geographicus (line-broken Geo-/graphicus), although inventory captured only Latin header. Register geogrophicus prints o in place of a. Preserve both."
+273,— cruſtaceus,Lichen crustaceus,100,false,100,C,Þridie Litunar-moſi.,135,150,"Lichen cruſtaceus, ex albido vireſcens, ſcutellis flaveſcentibus.",latin phrase match,
+273,— pulmonarius,Lichen pulmonarius,103,false,103,CIII,Lúnga-moſi.,137,152,Lichen pulmonarius foliaceus. Cryptogamia.,latin phrase match,
+273,— nivalis,Lichen nivalis,110,false,110,CX,Mariu-grøs.,145,160,"Lichen nivalis, ſinubus dædaleis Cryptogamia.",latin phrase match,
 273,— coacervatus edulis,Lichen coacervatus edulis,119,false,119,CXIX,Munda-grøs.,155,170,"Lichen coacervatus, edulis.",latin phrase match,
-273,— gelidus crustaceus,Lichen gelidus crustaceus,148,false,148,CXLVIII,Skelia-mosi.,186,201,"Lichen gelidus, crustaceus. Cryptogamia.",latin phrase match,
+273,— gelidus cruſtaceus,Lichen gelidus crustaceus,148,false,148,CXLVIII,Skelia-moſi.,186,201,"Lichen gelidus, cruſtaceus. Cryptogamia.",latin phrase match,
 273,— albus perforatus,Lichen albus perforatus,167,false,167,CLXVII,Trølla-grøs.,209,224,"Lichen albus, perforatus, maximus. Cryptogamia.",latin phrase match,
-273,— parietinus,Lichen parietinus,179,false,179,CLXXIX,Vidar-mosi.,222,237,"Lichen parietinus, imbricatus. Cryptogamia.",latin phrase match,
-273,Linagrostis,Linagrostis,35,false,35,XXXV,Fífa.,56,71,"Eriophorum polystachium, Linagrostis. Triandria monogynia.",latin phrase match,
+273,— parietinus,Lichen parietinus,179,false,179,CLXXIX,Vidar-moſi.,222,237,"Lichen parietinus, imbricatus. Cryptogamia.",latin phrase match,
+273,Linagroſtis,Linagroſtis,35,false,35,XXXV,Fífa.,56,71,"Eriophorum polyſtachium, Linagroſtis. Triandria monogynia.",latin phrase match,
 273,Linum maris,Linum maris,114,false,114,CXIV,Mar-þrádr.,148,163,"Linum Maris, Fucus filiformis. Cryptogamia.",latin phrase match,
-273,Lycoperdon,Lycoperdon,45,false,45,XLV,Físi-sveppr.,70,85,"Lycoperdon, Crepitus lupi, Bovista Cryptogamia.",latin phrase match,
-273,Lycopodium caule erecto,Lycopodium caule erecto,74,false,74,LXXIV,Jafna-bródir.,107,122,"Lycopodium, caule erecto, dichotomo. Muscus clavatus. Pes ursinus. Cryptogamia.",latin phrase match,
-273,— complanatum,Lycopodium complanatum,75,false,75,LXXV,Jafni.,108,123,"Lycopodium complanatum. Sabina sylvestris, repens. Cryptogamia.",latin phrase match,
-273,Lysimachia siliqvosa,Lysimachia siliqvosa,29,false,29,XXIX,Eyra-Rós.,46,61,"Epilobium latifolium. Lysimachia siliqvosa, semina papposa. Octandria Monogynia.",latin phrase match,
-273,Magistrantia,Magistrantia,163,false,163,CLXIII,Sæ-hvønn.,205,220,"Imperatoria, Astrantia, Ostratium, Magistrantia. Pentandria, digynia.",latin phrase match,
-273,Matricaria inodora,Matricaria inodora,5,false,5,V,Balldurs-brá.,10,25,"Cotula fætida. Anthemis, Cotula matricaria inodora. Koenigii Syngenesia Polygynia superflua.",latin phrase match,
-273,Menianthes trifoliata,Menianthes trifoliata,62,false,62,LXII,Hor-blaka.,91,106,"Menianthes trifoliata. Trifolium fibrinum, palustre, sive aqvaticum. Pentandria monogynia.",latin phrase match,
-273,Millefolium,Millefolium,170,false,170,CLXX,Vall-humall.,211,226,"Millefolium, Tonacetum, Achillea. Supercilium Veneris. Syngenesia. Polygamia superflua.",latin phrase match,
-273,Morsus gallinæ,Morsus gallinæ,2,false,2,II,Arbi.,5,20,"Alsine media, Morsus Gallinæ, Decandria Trigynia.",latin phrase match,
-274,Morsus diaboli,Morsus diaboli,161,false,161,CLXI,Stúfa.,201,216,"Scabiosa. Morsus diaboli. Tetrandria, Monogynia.",latin phrase match,
+273,Lycoperdon,Lycoperdon,45,false,45,XLV,Fíſi-ſveppr.,70,85,"Lycoperdon, Crepitus lupi, Boviſta Cryptogamia.",latin phrase match,
+273,Lycopodium caule erecto,Lycopodium caule erecto,74,false,74,LXXIV,Jafna-bródir.,107,122,"Lycopodium, caule erecto, dichotomo. Muſcus clavatus. Pes urſinus. Cryptogamia.",latin phrase match,
+273,— complanatum,Lycopodium complanatum,75,false,75,LXXV,Jafni.,108,123,"Lycopodium complanatum. Sabina ſylveſtris, repens. Cryptogamia.",latin phrase match,
+273,Lyſimachia ſiliqvoſa,Lyſimachia ſiliqvoſa,29,false,29,XXIX,Eyra-Rós.,46,61,"Epilobium latifolium. Lyſimachia ſiliqvoſa, ſemina pappoſa. Octandria Monogynia.",latin phrase match,
+273,Magiſtrantia,Magiſtrantia,163,false,163,CLXIII,Sæ-hvønn.,205,220,"Imperatoria, Aſtrantia, Oſtratium, Magiſtrantia. Pentandria, digynia.",latin phrase match,
+273,Matricaria inodora,Matricaria inodora,5,false,5,V,Balldurs-brá.,10,25,"Cotula fætida. Anthemis, Cotula matricaria inodora. Koenigii Syngeneſia Polygynia ſuperflua.",latin phrase match,
+273,Menianthes trifoliata,Menianthes trifoliata,62,false,62,LXII,Hor-blaka.,91,106,"Menianthes trifoliata. Trifolium fibrinum, paluſtre, ſive aqvaticum. Pentandria monogynia.",latin phrase match,
+273,Millefolium,Millefolium,170,false,170,CLXX,Vall-humall.,211,226,"Millefolium, Tonacetum, Achillea. Supercilium Veneris. Syngeneſia. Polygamia ſuperflua.",latin phrase match,
+273,Morſus gallinæ,Morſus gallinæ,2,false,2,II,Arbi.,5,20,"Alſine media, Morſus Gallinæ, Decandria Trigynia.",latin phrase match,
+274,Morſus diaboli,Morſus diaboli,161,false,161,CLXI,Stúfa.,201,216,"Scabioſa. Morſus diaboli. Tetrandria, Monogynia.",latin phrase match,
 274,"Mucor, Mucedo","Mucor, Mucedo",122,false,122,CXXII,Mygla.,158,173,"Mucor, Mucedo. Cryptogamia.",latin phrase match,
-274,Muscus,Muscus,118,false,118,CXVIII,Mosi. Er Margslags.,153,168,Muscus. Cryptogamia.,latin phrase match,
-274,— rangiferinus,Muscus rangiferinus,65,false,65,LXV,Hreina eda Hrein-dyra mosi.,95,110,"Lichen fruticulosus, perforatus, ramosissimus. Muscus rangiferinus. Cryptogamia.",latin phrase match,
-274,— catharticus,Muscus catharticus,32,false,32,XXXII,Fialla-Grøs.,51,66,"Lichen Islandicus, Muscus catharticus sive Islandicus. Cryptogamia.",latin phrase match,
-274,— clavatus,Muscus clavatus,74,false,74,LXXIV,Jafna-bródir.,107,122,"Lycopodium, caule erecto, dichotomo. Muscus clavatus. Pes ursinus. Cryptogamia.",latin phrase match,
-274,Myosotis Scorpioides,Myosotis Scorpioides,49,false,49,XLIX,"Gleymdu mer ecki, edr Arbi med bláu blómstri.",75,90,"Echium vulgare, Myosotis Scorpioides. Pentandria monogynia.",latin phrase match,
-274,— arvensis,Myosotis arvensis,173,false,173,CXXIII,Veg-arbi.,215,230,"Cerastium vulgatum, Myosotis arvensis. Pentandria Monogynia.",latin phrase match,
+274,Muſcus,Muſcus,118,false,118,CXVIII,Moſi. Er Margſlags.,153,168,Muſcus. Cryptogamia.,latin phrase match,
+274,— rangiferinus,Muscus rangiferinus,65,false,65,LXV,Hreina eda Hrein-dyra moſi.,95,110,"Lichen fruticuloſus, perforatus, ramoſiſſimus. Muſcus rangiferinus. Cryptogamia.",latin phrase match,
+274,— catharticus,Muscus catharticus,32,false,32,XXXII,Fialla-Grøs.,51,66,"Lichen Islandicus, Muſcus catharticus ſive Islandicus. Cryptogamia.",latin phrase match,
+274,— clavatus,Muscus clavatus,74,false,74,LXXIV,Jafna-bródir.,107,122,"Lycopodium, caule erecto, dichotomo. Muſcus clavatus. Pes urſinus. Cryptogamia.",latin phrase match,
+274,Myoſotis Scorpioides,Myoſotis Scorpioides,49,false,49,XLIX,"Gleymdu mer ecki, edr Arbi med bláu blómſtri.",75,90,"Echium vulgare, Myoſotis Scorpioides. Pentandria monogynia.",latin phrase match,
+274,— arvenſis,Myosotis arvensis,173,false,173,CXXIII,Veg-arbi.,215,230,"Ceraſtium vulgatum, Myoſotis arvenſis. Pentandria Monogynia.",latin phrase match,
 274,Myrtillus,Myrtillus,10,false,10,X,Bláberia-lyng.,22,37,"Vaccinium Vulgare, Myrtillus, Vaccinium nigrum, Gunnero. Octandria Monogynia.",latin phrase match,
-274,— sempervirens,Myrtillus sempervirens,1,false,1,I,Adal-bláberia-lyng.,[1],16,"Vaccinium uliginosum, vitis idæ Anophorum, Myrtillus sempervivens. Octandria monogynia.",actual printing difference,Register sempervirens; body sempervivens. r/v difference is clearly in the printed sources. Preserve both.
+274,— ſempervirens,Myrtillus sempervirens,1,false,1,I,Adal-bláberia-lyng.,[1],16,"Vaccinium uliginoſum, vitis idæ Anophorum, Myrtillus ſempervivens. Octandria monogynia.",actual printing difference,Register sempervirens; body sempervivens. r/v difference is clearly in the printed sources. Preserve both.
 274,— repens,Myrtillus repens,123,false,123,CXXIII,Myra-bláber.,159,174,"Vaccinium oxycoccos, Myrtillus repens. Octandria Monogynia.",latin phrase match,
-274,Napus,Napus,129,false,129,CXXIX,Næpa.,164,179,Napus. Tedradynamia siliqvosa.,latin phrase match,
-274,Nardus stricta,Nardus stricta,39,false,39,XXXIX,"Finnungr, Tødu-finnungr, Sinu-finnungr.",63,78,Nardus stricta. Triandria. Digynia.,latin phrase match,
-274,Nasturtium aqvaticum,Nasturtium aqvaticum,63,false,63,LXIII,Hrafna-klucka.,93,108,"Sisymbrium Islandicum. Nasturtium aqvaticum, Cardamine amara. Tetradynamia siliqvosa.",latin phrase match,
-274,— pratense,Nasturtium pratense,64,false,64,LXIV,Hrafna-klucka.,94,109,Nasturtium pratense. Cardamine pratensis. Tetradynamia siliqvosa.,latin phrase match,
-274,Oenophorum,Oenophorum,1,false,1,I,Adal-bláberia-lyng.,[1],16,"Vaccinium uliginosum, vitis idæ Anophorum, Myrtillus sempervivens. Octandria monogynia.",actual printing difference,Register Oenophorum; body Anophorum. Body initial A and following n are clear. Preserve both.
-274,Olus,Olus,80,false,80,LXXX,Kál.,114,129,"Brassica, crambe, olus. Tetradynamia siliqvosa.",latin phrase match,
-274,Orchis odoratissima,Orchis odoratissima,18,false,18,XVIII,Brønu-grøs.,31,46,"Orchis bifolia, Satyrium albidum, Gynandria, Diandria; Syngenesia Koeningii.",additional register designation,"Register adds odoratissima under Orchis at reference18. Body lists Orchis bifolia and Satyrium albidum; no missing Latin source text. Extra register designation, botanical identity not asserted. No edit."
-274,Osmunda lunaria,Osmunda lunaria,168,false,168,CLXVIII,Túngl-urt.,210,225,Osmunda lunaria. Cryptogamia.,latin phrase match,
-274,Ostratium,Ostratium,163,false,163,CLXIII,Sæ-hvønn.,205,220,"Imperatoria, Astrantia, Ostratium, Magistrantia. Pentandria, digynia.",latin phrase match,
+274,Napus,Napus,129,false,129,CXXIX,Næpa.,164,179,Napus. Tedradynamia ſiliqvoſa.,latin phrase match,
+274,Nardus ſtricta,Nardus ſtricta,39,false,39,XXXIX,"Finnungr, Tødu-finnungr, Sinu-finnungr.",63,78,Nardus ſtricta. Triandria. Digynia.,latin phrase match,
+274,Naſturtium aqvaticum,Naſturtium aqvaticum,63,false,63,LXIII,Hrafna-klucka.,93,108,"Siſymbrium Islandicum. Naſturtium aqvaticum, Cardamine amara. Tetradynamia ſiliqvoſa.",latin phrase match,
+274,— pratenſe,Nasturtium pratense,64,false,64,LXIV,Hrafna-klucka.,94,109,Naſturtium pratenſe. Cardamine pratenſis. Tetradynamia ſiliqvoſa.,latin phrase match,
+274,Oenophorum,Oenophorum,1,false,1,I,Adal-bláberia-lyng.,[1],16,"Vaccinium uliginoſum, vitis idæ Anophorum, Myrtillus ſempervivens. Octandria monogynia.",actual printing difference,Register Oenophorum; body Anophorum. Body initial A and following n are clear. Preserve both.
+274,Olus,Olus,80,false,80,LXXX,Kál.,114,129,"Braſſica, crambe, olus. Tetradynamia ſiliqvoſa.",latin phrase match,
+274,Orchis odoratiſſima,Orchis odoratiſſima,18,false,18,XVIII,Brønu-grøs.,31,46,"Orchis bifolia, Satyrium albidum, Gynandria, Diandria; Syngeneſia Koeningii.",additional register designation,"Register adds odoratissima under Orchis at reference18. Body lists Orchis bifolia and Satyrium albidum; no missing Latin source text. Extra register designation, botanical identity not asserted. No edit."
+274,Oſmunda lunaria,Oſmunda lunaria,168,false,168,CLXVIII,Túngl-urt.,210,225,Oſmunda lunaria. Cryptogamia.,latin phrase match,
+274,Oſtratium,Oſtratium,163,false,163,CLXIII,Sæ-hvønn.,205,220,"Imperatoria, Aſtrantia, Oſtratium, Magiſtrantia. Pentandria, digynia.",latin phrase match,
 274,Oxylapathum,Oxylapathum,58,false,58,LVIII,"Himin-nióli, Himis-nióli, Heimilis-nióli.",85,100,"Rumex acutus, lapathum. Patientia, oxylapathum. Hexandria Trigynia.",latin phrase match,
-274,Papaver alpinum,Papaver alpinum,115,false,115,CXV,Mela-sól.,149,164,Papaver alpinum. Polyandria Monogynia.,latin phrase match,
-274,Paris qvadrifolia,Paris qvadrifolia,41,false,41,XLI,Fiógra-laufa smári.,65,80,Paris qvadrifolia. Herba Paris. Uva inversa. Aconitum salutiferum. Octandria Trigynia.,latin phrase match,
-275,Parnassia palustris,Parnassia palustris,96,false,96,XCVI,Lifrar urt med hvítu blómstri.,132,147,"Parnassia palustris, Hepatica alba. Polyandria Polygynia.",latin phrase match,
+274,Papaver alpinum,Papaver alpinum,115,false,115,CXV,Mela-ſól.,149,164,Papaver alpinum. Polyandria Monogynia.,latin phrase match,
+274,Paris qvadrifolia,Paris qvadrifolia,41,false,41,XLI,Fiógra-laufa ſmári.,65,80,Paris qvadrifolia. Herba Paris. Uva inverſa. Aconitum ſalutiferum. Octandria Trigynia.,latin phrase match,
+275,Parnaſſia paluſtris,Parnaſſia paluſtris,96,false,96,XCVI,Lifrar urt med hvítu blómſtri.,132,147,"Parnaſſia paluſtris, Hepatica alba. Polyandria Polygynia.",latin phrase match,
 275,Patientia,Patientia,58,false,58,LVIII,"Himin-nióli, Himis-nióli, Heimilis-nióli.",85,100,"Rumex acutus, lapathum. Patientia, oxylapathum. Hexandria Trigynia.",latin phrase match,
 275,Pentaphyllum argenteum,Pentaphyllum argenteum,97,false,97,XCVII,"Lións-lappi, Lións-lumma.",133,148,"Alchemilla montana vel alpina, Leontopus, Pentaphyllum argenteum. Tetandria Monogynia.",latin phrase match,
-275,— palustre,Pentaphyllum palustre,73,false,73,LXXIII,Hús-laukr.,106,121,Sempervivum Tectorum. Sedum majus vulgare. Decandria Pentagynia.,wrong printed reference,"Register Pentaphyllum palustre prints73, which reaches Hús-laukr/Sempervivum. Pentaphyllum sive Qvinqvefolium palustre is entry37, printed61/PDF76. Actual printed73 retained; index explanation may point37."
-275,Pes ursinus,Pes ursinus,74,false,74,LXXIV,Jafna-bródir.,107,122,"Lycopodium, caule erecto, dichotomo. Muscus clavatus. Pes ursinus. Cryptogamia.",latin phrase match,
-275,Pedicularis palustris,Pedicularis palustris,104,false,104,CIV,Lúsa-jurt.,138,153,"Pedicularis palustris, Caule ramoso. Flammea. Didynamia. Angiospermia.",latin phrase match,
-275,Pilosella caule repente,Pilosella caule repente,121,false,121,CXXI,Músar-eyra.,158,173,"Hieracium, Pilosella, caule repente Auricula muris officinarum. Syngenesia Polygamia.",latin phrase match,
-275,Pingvicula vulgaris,Pingvicula vulgaris,94,false,94,XCIV,Lysia-gras.,129,144,Pingvicula vulgaris. Diandria monogynia.,latin phrase match,
-275,Pisum marinum,Pisum marinum,28,false,28,XXVIII,"Ertur, villí-Ertur.",45,60,"Pisum marinum, spontaneum perenne: Pisum arvense, petiolis tetraphyllis. Diadelphia, Decandria.",latin phrase match,
-275,Plantago latifolia,Plantago latifolia,54,false,54,LIV,Grædi-súra.,80,95,Plantago maior latifolia. Tetandria monogynia.,abbreviated designation,Register Plantago latifolia omits body maior. Reference54 reaches same Grædi-súra. No edit.
-275,— angustifolia,Plantago angustifolia,146,false,146,CXLVI,Sel-gresi.,182,197,"Plantago angustifolia, lanceolata, coronopus. Tetrandria Monogynia.; Gramen exsuccum, Carex exsucca.",latin phrase match,
+275,— paluſtre,Pentaphyllum palustre,73,false,73,LXXIII,Húſs-laukr.,106,121,Sempervivum Tectorum. Sedum majus vulgare. Decandria Pentagynia.,wrong printed reference,"Register Pentaphyllum palustre prints73, which reaches Hús-laukr/Sempervivum. Pentaphyllum sive Qvinqvefolium palustre is entry37, printed61/PDF76. Actual printed73 retained; index explanation may point37."
+275,Pes urſinus,Pes urſinus,74,false,74,LXXIV,Jafna-bródir.,107,122,"Lycopodium, caule erecto, dichotomo. Muſcus clavatus. Pes urſinus. Cryptogamia.",latin phrase match,
+275,Pedicularis paluſtris,Pedicularis paluſtris,104,false,104,CIV,Lúſa-jurt.,138,153,"Pedicularis paluſtris, Caule ramoſo. Flammea. Didynamia. Angioſpermia.",latin phrase match,
+275,Piloſella caule repente,Piloſella caule repente,121,false,121,CXXI,Múſar-eyra.,158,173,"Hieracium, Piloſella, caule repente Auricula muris officinarum. Syngeneſia Polygamia.",latin phrase match,
+275,Pingvicula vulgaris,Pingvicula vulgaris,94,false,94,XCIV,Lyſia-gras.,129,144,Pingvicula vulgaris. Diandria monogynia.,latin phrase match,
+275,Piſum marinum,Piſum marinum,28,false,28,XXVIII,"Ertur, villí-Ertur.",45,60,"Piſum marinum, ſpontaneum perenne: Piſum arvenſe, petiolis tetraphyllis. Diadelphia, Decandria.",latin phrase match,
+275,Plantago latifolia,Plantago latifolia,54,false,54,LIV,Grædi-ſúra.,80,95,Plantago maior latifolia. Tetandria monogynia.,abbreviated designation,Register Plantago latifolia omits body maior. Reference54 reaches same Grædi-súra. No edit.
+275,— anguſtifolia,Plantago angustifolia,146,false,146,CXLVI,Sel-greſi.,182,197,"Plantago angustifolia, lanceolata, coronopus. Tetrandria Monogynia.; Gramen exsuccum, Carex exsucca.",latin phrase match,
 275,— maritima,Plantago maritima,160,false,160,CLX,Strand-kál.,199,214,Plantago maritima. Gunneri. Crambe maritima. Triandria Monogynia.,latin phrase match,
-275,Podagraria,Podagraria,152,false,152,CLII,Snóka edr Snáka-hvønn.,190,205,"Aegopodium, Podagraria. Herba Sti Gerhardi. Angelica sylvestris.",latin phrase match,
-275,Polygonum viviparum,Polygonum viviparum,83,false,83,LXXXIII,Korn-súra.,116,131,"Polygonum viviparum. Bistorta, foliis lanceolatis alternis. Octandria Trigynia.",latin phrase match,
+275,Podagraria,Podagraria,152,false,152,CLII,Snóka edr Snáka-hvønn.,190,205,"Aegopodium, Podagraria. Herba Sti Gerhardi. Angelica ſylveſtris.",latin phrase match,
+275,Polygonum viviparum,Polygonum viviparum,83,false,83,LXXXIII,Korn-ſúra.,116,131,"Polygonum viviparum. Biſtorta, foliis lanceolatis alternis. Octandria Trigynia.",latin phrase match,
 275,— aviculare,Polygonum aviculare,174,false,174,CLXXIV,Veggia-arbi.,216,231,Polygonum aviculare. Centum-nodia officinarum. Octandria Trigynia.,latin phrase match,
-275,— persicaria,Polygonum persicaria,44,false,44,XLIV,Flóar-urt.,69,84,Polygonum Persicaria. Hexandria digynia.,latin phrase match,
+275,— perſicaria,Polygonum persicaria,44,false,44,XLIV,Flóar-urt.,69,84,Polygonum Perſicaria. Hexandria digynia.,latin phrase match,
 275,Polypodium,Polypodium,19,false,19,XIX,"Burkni, Stóri-Burkni.",33,48,"Filix foemina, ramosa, frutescens Polipodium dryopteris Est inter classes epiphyllospermatorum Cryptogamia.; Neglectis urenda Filix innascitur agris.",actual printing difference,Register Polypodium; body Polipodium dryopteris (printed33/PDF48). Printed y/i variant; no edit.
 275,Polytrichum commune,Polytrichum commune,43,false,43,XLIII,Freyu-hár.,67,82,"Polytrichum commune, aureum. Adiantum aureum. Cryptogamia.",latin phrase match,
-275,Potentilla reptans,Potentilla reptans,120,false,120,CXX,Mura. Muru-gras.,155,170,"Argentina, Anserina, Potentilla reptans. Pentaphyllum. Icosandria Polygynia.",latin phrase match,
+275,Potentilla reptans,Potentilla reptans,120,false,120,CXX,Mura. Muru-gras.,155,170,"Argentina, Anſerina, Potentilla reptans. Pentaphyllum. Icoſandria Polygynia.",latin phrase match,
 275,Pteris aqvilina,Pteris aqvilina,20,false,20,XX,Burknari.,35,50,Pteris aqvilina. Cryptogamia.,latin phrase match,
-275,Pyrola major racemosa,Pyrola major racemosa,178,false,178,CLXXVIII,Vetrar-laukr.,221,236,Pyrola minor ramosa. Pyrola floribus racemosis. Decandria Monogynia.,actual printing difference,"Register major racemosa; body minor ramosa, followed by Pyrola floribus racemosis. Both major/minor and racemosa/ramosa are real source differences. Preserve."
-275,Qvinqvefolium palustre,Qvinqvefolium palustre,37,false,37,XXXVII,Fim-fingra-jurt.,61,76,"Comarum palustre, Pentaphyllum sive Qvinqvefolium palustre. Icosandria Polygynia.",latin phrase match,
-275,Radix Rhodia,Radix Rhodia,21,false,21,XXI,"Burn, Burni-rót.",36,51,"Rhodiola rosea, rosa montana, radix rhodia. Koeningio, dioecia; aliis Hermaphrodito mascula.",latin phrase match,
+275,Pyrola major racemoſa,Pyrola major racemoſa,178,false,178,CLXXVIII,Vetrar-laukr.,221,236,Pyrola minor ramoſa. Pyrola floribus racemoſis. Decandria Monogynia.,actual printing difference,"Register major racemosa; body minor ramosa, followed by Pyrola floribus racemosis. Both major/minor and racemosa/ramosa are real source differences. Preserve."
+275,Qvinqvefolium paluſtre,Qvinqvefolium paluſtre,37,false,37,XXXVII,Fim-fingra-jurt.,61,76,"Comarum paluſtre, Pentaphyllum ſive Qvinqvefolium paluſtre. Icoſandria Polygynia.",latin phrase match,
+275,Radix Rhodia,Radix Rhodia,21,false,21,XXI,"Burn, Burni-rót.",36,51,"Rhodiola roſea, roſa montana, radix rhodia. Koeningio, dioecia; aliis Hermaphrodito maſcula.",latin phrase match,
 275,Ranunculus nivalis,Ranunculus nivalis,23,false,23,XXIII,Dvergs Sóleyg.,38,53,"Ranunculus nivalis, Pygmæus. Polyandria, Polygynia.",latin phrase match,
 276,Ranunculus acris,Ranunculus acris,153,false,153,CLIII,Sóley.,190,205,Ranunculus acris. Polyandria Polygynia.,latin phrase match,
-276,— aqvaticus,Ranunculus aqvaticus,169,false,169,CLXIX,Vatna-sóley.,210,225,"Ranunculus aqvaticus, capillaceus. Polyandria polygynia.",latin phrase match,
-276,"Rapa, Rapum","Rapa, Rapum",138,false,138,CXXXVIII,Rófa.,174,189,"Rapa, Rapum. Tetradynamia siliqvosa.",latin phrase match,
-276,Raphanus rusticanus,Raphanus rusticanus,131,false,131,CXXXI,Pípar-rót.,166,181,Raphanus rusticanus. Tetradynamia siliqvosa.,latin phrase match,
-276,Regina prati,Regina prati,117,false,117,CXVII,Miad-urt.,152,167,"Spirea ulmaria, Regina prati, Filipendula. Icosandria Pentagynia.",latin phrase match,
-276,Rhinantus,Rhinantus,101,false,101,CI,Loka-siódr.,136,151,"Rhinanthus, Crista galli, Alectorolophus. Didynamia Angiospermia.",actual printing difference,Register Rhinantus lacks h after t; body Rhinanthus includes it. Both source spellings clear; no edit.
-276,Rhodiola,Rhodiola,21,false,21,XXI,"Burn, Burni-rót.",36,51,"Rhodiola rosea, rosa montana, radix rhodia. Koeningio, dioecia; aliis Hermaphrodito mascula.",latin phrase match,
-276,Rosa rhodia montana,Rosa rhodia montana,21,false,21,XXI,"Burn, Burni-rót.",36,51,"Rhodiola rosea, rosa montana, radix rhodia. Koeningio, dioecia; aliis Hermaphrodito mascula.",word order / combined synonym,"Register Rosa rhodia montana combines elements of body Rhodiola rosea, rosa montana, radix rhodia. Reference21 correctly reaches Burn. No edit."
-276,Ros solis,Ros solis,61,false,61,LXI,Hol-urt.,90,105,"Cucubalus major, Behen album. Decandria digynia.",wrong printed reference,"Printed61 reaches Hol-urt, which lacks Ros solis. Explicit Ros solis occurs in Hríng-orma græs, printed97/PDF112, source heading LXVI duplicated after Hrínga-stør LXVI, inventory ordinal67; register Drosera and Rorella both point67. Preserve printed61 and annotate crosslink67 separately."
-276,Rorella,Rorella,67,false,67,LXVI,Hríng-orma græs.,97,112,"Drosera rotundifolia. Ros solis, Rorella. Pentandria Pentagynia.",latin phrase match,
-276,Rubus saxatilis,Rubus saxatilis,70,false,70,LXX,Hrúta-beria lyng.,101,116,"Rubus saxatilis, flagellis herbaceis. Icosandria, Polygynia.",latin phrase match,
-276,Rumex acutus crispus,Rumex acutus crispus,58,false,58,LVIII,"Himin-nióli, Himis-nióli, Heimilis-nióli.",85,100,"Rumex acutus, lapathum. Patientia, oxylapathum. Hexandria Trigynia.",additional register designation,"Register adds crispus after acutus; body names Rumex acutus, lapathum, Patientia, oxylapathum. Reference58 reaches Himin-nióli correctly. No source omission or unreadable letters."
-276,— foliis orbiculatis,Rumex foliis orbiculatis,130,false,130,CXXX,Olafs-súra.,165,180,"Rumex didymus, Acetosa Britannica. Hexandria Trigynia.",descriptive register designation,"Body printed165/PDF180 header has Rumex didymus / Acetosa Britannica; first prose sentence describes kringlóttum blødum, corresponding to register foliis orbiculatis. Descriptive phrase absent from header, not a transcription loss. Botanical synonymy not independently asserted."
-276,— vulgaris,Rumex vulgaris,162,false,162,CLXII,Súra.,203,218,"Rumex vulgaris, Acetosa vulgaris. Hexandria Trigynia.",latin phrase match,
-276,Ruppia,Ruppia,108,false,108,CVIII,Mar-hálmr.,143,158,"Zostera marina, Alga vitriariorum, Ruppia alga graminea. Gynandria, Polyandria.",latin phrase match,
-276,Sabina sylvestris,Sabina sylvestris,75,false,75,LXXV,Jafni.,108,123,"Lycopodium complanatum. Sabina sylvestris, repens. Cryptogamia.",latin phrase match,
+276,— aqvaticus,Ranunculus aqvaticus,169,false,169,CLXIX,Vatna-ſóley.,210,225,"Ranunculus aqvaticus, capillaceus. Polyandria polygynia.",latin phrase match,
+276,"Rapa, Rapum","Rapa, Rapum",138,false,138,CXXXVIII,Rófa.,174,189,"Rapa, Rapum. Tetradynamia ſiliqvoſa.",latin phrase match,
+276,Raphanus ruſticanus,Raphanus ruſticanus,131,false,131,CXXXI,Pípar-rót.,166,181,Raphanus ruſticanus. Tetradynamia ſiliqvoſa.,latin phrase match,
+276,Regina prati,Regina prati,117,false,117,CXVII,Miad-urt.,152,167,"Spirea ulmaria, Regina prati, Filipendula. Icoſandria Pentagynia.",latin phrase match,
+276,Rhinantus,Rhinantus,101,false,101,CI,Loka-ſiódr.,136,151,"Rhinanthus, Criſta galli, Alectorolophus. Didynamia Angioſpermia.",actual printing difference,Register Rhinantus lacks h after t; body Rhinanthus includes it. Both source spellings clear; no edit.
+276,Rhodiola,Rhodiola,21,false,21,XXI,"Burn, Burni-rót.",36,51,"Rhodiola roſea, roſa montana, radix rhodia. Koeningio, dioecia; aliis Hermaphrodito maſcula.",latin phrase match,
+276,Roſa rhodia montana,Roſa rhodia montana,21,false,21,XXI,"Burn, Burni-rót.",36,51,"Rhodiola roſea, roſa montana, radix rhodia. Koeningio, dioecia; aliis Hermaphrodito maſcula.",word order / combined synonym,"Register Rosa rhodia montana combines elements of body Rhodiola rosea, rosa montana, radix rhodia. Reference21 correctly reaches Burn. No edit."
+276,Ros ſolis,Ros ſolis,61,false,61,LXI,Hol-urt.,90,105,"Cucubalus major, Behen album. Decandria digynia.",wrong printed reference,"Printed61 reaches Hol-urt, which lacks Ros solis. Explicit Ros solis occurs in Hríng-orma græs, printed97/PDF112, source heading LXVI duplicated after Hrínga-stør LXVI, inventory ordinal67; register Drosera and Rorella both point67. Preserve printed61 and annotate crosslink67 separately."
+276,Rorella,Rorella,67,false,67,LXVI,Hríng-orma græs.,97,112,"Droſera rotundifolia. Ros ſolis, Rorella. Pentandria Pentagynia.",latin phrase match,
+276,Rubus ſaxatilis,Rubus ſaxatilis,70,false,70,LXX,Hrúta-beria lyng.,101,116,"Rubus ſaxatilis, flagellis herbaceis. Icoſandria, Polygynia.",latin phrase match,
+276,Rumex acutus criſpus,Rumex acutus criſpus,58,false,58,LVIII,"Himin-nióli, Himis-nióli, Heimilis-nióli.",85,100,"Rumex acutus, lapathum. Patientia, oxylapathum. Hexandria Trigynia.",additional register designation,"Register adds crispus after acutus; body names Rumex acutus, lapathum, Patientia, oxylapathum. Reference58 reaches Himin-nióli correctly. No source omission or unreadable letters."
+276,— foliis orbiculatis,Rumex foliis orbiculatis,130,false,130,CXXX,Olafs-ſúra.,165,180,"Rumex didymus, Acetoſa Britannica. Hexandria Trigynia.",descriptive register designation,"Body printed165/PDF180 header has Rumex didymus / Acetosa Britannica; first prose sentence describes kringlóttum blødum, corresponding to register foliis orbiculatis. Descriptive phrase absent from header, not a transcription loss. Botanical synonymy not independently asserted."
+276,— vulgaris,Rumex vulgaris,162,false,162,CLXII,Súra.,203,218,"Rumex vulgaris, Acetoſa vulgaris. Hexandria Trigynia.",latin phrase match,
+276,Ruppia,Ruppia,108,false,108,CVIII,Mar-hálmr.,143,158,"Zoſtera marina, Alga vitriariorum, Ruppia alga graminea. Gynandria, Polyandria.",latin phrase match,
+276,Sabina ſylveſtris,Sabina ſylveſtris,75,false,75,LXXV,Jafni.,108,123,"Lycopodium complanatum. Sabina ſylveſtris, repens. Cryptogamia.",latin phrase match,
 276,Salix,Salix,180,false,180,CLXXX,Vidir.,223,238,Salix. Dioecia diandria.,latin phrase match,
 276,— herbacea,Salix herbacea,52,false,52,LII,Gras-vidir.,78,93,Salix herbacea. Dioecia diandria.,latin phrase match,
 276,— arenaria,Salix arenaria,141,false,141,CXL,Sand-vidir.,176,191,Salix anervaria. Dioecia diandria.,actual printing difference,"Body printed176/PDF191 clearly prints Salix anervaria; register has arenaria. Preserve the body spelling and register spelling. Source body Roman CXL is another numbering discrepancy, but mapped logical ordinal141 identifies this Sand-vidir."
-276,— repens pumila,Salix repens pumila,144,false,144,CXLIV,Saud-qvistr.,180,195,"Salix repens, pumila, graminea, herbacea. Dioecia diandria.",latin phrase match,
-276,Satyrium albidum,Satyrium albidum,18,false,18,XVIII,Brønu-grøs.,31,46,"Orchis bifolia, Satyrium albidum, Gynandria, Diandria; Syngenesia Koeningii.",latin phrase match,
+276,— repens pumila,Salix repens pumila,144,false,144,CXLIV,Saud-qviſtr.,180,195,"Salix repens, pumila, graminea, herbacea. Dioecia diandria.",latin phrase match,
+276,Satyrium albidum,Satyrium albidum,18,false,18,XVIII,Brønu-grøs.,31,46,"Orchis bifolia, Satyrium albidum, Gynandria, Diandria; Syngeneſia Koeningii.",latin phrase match,
 276,Saxifraga,Saxifraga,158,false,158,CLVIII,"Stein-brytill, Steint-briótr.",197,212,"Saxifraga. Decandria, digynia.",latin phrase match,
-276,— oppositifolia,Saxifraga oppositifolia,177,false,177,CLXXVII,Vetrar-blóm.,220,235,Saxifraga oppositifolia. Decandria digynia.,latin phrase match,
-276,Scabiosa succisa,Scabiosa succisa,161,false,161,CLXI,Stúfa.,201,216,"Scabiosa. Morsus diaboli. Tetrandria, Monogynia.",additional register designation,"Register Scabiosa succisa; source body has Scabiosa and Morsus diaboli. Reference161 reaches Stúfa correctly. Register supplies epithet omitted by body, not missing transcription."
+276,— oppoſitifolia,Saxifraga oppositifolia,177,false,177,CLXXVII,Vetrar-blóm.,220,235,Saxifraga oppoſitifolia. Decandria digynia.,latin phrase match,
+276,Scabioſa ſucciſa,Scabioſa ſucciſa,161,false,161,CLXI,Stúfa.,201,216,"Scabioſa. Morſus diaboli. Tetrandria, Monogynia.",additional register designation,"Register Scabiosa succisa; source body has Scabiosa and Morsus diaboli. Reference161 reaches Stúfa correctly. Register supplies epithet omitted by body, not missing transcription."
 277,Schoenus,Schoenus,145,false,145,CXLV,Sef.,181,196,"Juncus, Schænus, Triandria Monogynia.",actual printing difference / ligature variant,Register Schoenus; body printed181/PDF196 Schænus. Printed oe versus æ difference is real. Keep both source spellings.
-277,Scirpus palustris,Scirpus palustris,125,false,125,CXXV,Myra-sef.,160,175,Scirpus palustris sive cæspitosus. Triandria Monogynia.,latin phrase match,
-277,— eqviseti capitulo,Scirpus eqviseti capitulo,171,false,171,CLXXI,Vatna-sef.,213,228,"Scirpus palustris, culmo tereti, Scirpus eqviseti capitulo majori. Cryptogamia.",latin phrase match,
-277,Scorodoprasum,Scorodoprasum,92,false,92,CXII,"Laukr, Villi-laukr.",127,142,"Allium oleraceum, Scorodoprasum. Hexandria monogynia.",phrase match,Body and register both print Scorodoprasum.
+277,Scirpus paluſtris,Scirpus paluſtris,125,false,125,CXXV,Myra-ſef.,160,175,Scirpus paluſtris ſive cæſpitoſus. Triandria Monogynia.,latin phrase match,
+277,— eqviſeti capitulo,Scirpus eqviseti capitulo,171,false,171,CLXXI,Vatna-ſef.,213,228,"Scirpus paluſtris, culmo tereti, Scirpus eqviſeti capitulo majori. Cryptogamia.",latin phrase match,
+277,Scorodopraſum,Scorodopraſum,92,false,92,CXII,"Laukr, Villi-laukr.",127,142,"Allium oleraceum, Scorodopraſum. Hexandria monogynia.",phrase match,Body and register both print Scorodoprasum.
 277,Secale,Secale,139,false,139,CXXXIX,Rúgr.,175,190,Secale. Triandria digynia.,latin phrase match,
-277,Sedum acre,Sedum acre,56,false,56,LVI,Hellu-hnodri.,82,97,"Sedum acre, minus vermiculare. Illecebra minor, sempervivum. Decandria, pentagynia.",latin phrase match,
-277,— majus vulgare,Sedum majus vulgare,73,false,73,LXXIII,Hús-laukr.,106,121,Sempervivum Tectorum. Sedum majus vulgare. Decandria Pentagynia.,latin phrase match,
-277,Sempervivum,Sempervivum,56,false,56,LVI,Hellu-hnodri.,82,97,"Sedum acre, minus vermiculare. Illecebra minor, sempervivum. Decandria, pentagynia.",latin phrase match,
-277,— tectorum,Sempervivum tectorum,73,false,73,LXXIII,Hús-laukr.,106,121,Sempervivum Tectorum. Sedum majus vulgare. Decandria Pentagynia.,latin phrase match,
-277,Senecio,Senecio,76,false,76,LXXVI,Jacobs-fifill.,109,124,Senecio Jacobæa. Syngenesia Polyandria superflua.,latin phrase match,
-277,Serpillum,Serpillum,14,false,14,XIV,"Blódberg, Blódbiórg, Brádberg.",26,41,"Serpillum, Erpillum, Thymus, Didynamia, Gymnospermia.",latin phrase match,
+277,Sedum acre,Sedum acre,56,false,56,LVI,Hellu-hnodri.,82,97,"Sedum acre, minus vermiculare. Illecebra minor, ſempervivum. Decandria, pentagynia.",latin phrase match,
+277,— majus vulgare,Sedum majus vulgare,73,false,73,LXXIII,Húſs-laukr.,106,121,Sempervivum Tectorum. Sedum majus vulgare. Decandria Pentagynia.,latin phrase match,
+277,Sempervivum,Sempervivum,56,false,56,LVI,Hellu-hnodri.,82,97,"Sedum acre, minus vermiculare. Illecebra minor, ſempervivum. Decandria, pentagynia.",latin phrase match,
+277,— tectorum,Sempervivum tectorum,73,false,73,LXXIII,Húſs-laukr.,106,121,Sempervivum Tectorum. Sedum majus vulgare. Decandria Pentagynia.,latin phrase match,
+277,Senecio,Senecio,76,false,76,LXXVI,Jacobs-fifill.,109,124,Senecio Jacobæa. Syngeneſia Polyandria ſuperflua.,latin phrase match,
+277,Serpillum,Serpillum,14,false,14,XIV,"Blódberg, Blódbiórg, Brádberg.",26,41,"Serpillum, Erpillum, Thymus, Didynamia, Gymnoſpermia.",latin phrase match,
 277,Sertularia abietina,Sertularia abietina,84,false,84,LXXXIV,Króka-mari.,118,133,Sertularia abietina. Cryptogamia lithophyta.,latin phrase match,
 277,Silene acaulis,Silene acaulis,91,false,91,XCI,Lamba-blómi.,126,141,"Cucubalus (minor) acaulis, Silene acaulis. Decandria digynia.",latin phrase match,
-277,Sisarum peruvianum,Sisarum peruvianum,73,false,73,LXXIII,Hús-laukr.,106,121,Sempervivum Tectorum. Sedum majus vulgare. Decandria Pentagynia.,wrong printed reference,"Printed73 reaches Hús-laukr. Explicit Sisarum Peruvianum is under Jard-eple LXXVIII, printed111/PDF126, logical ordinal78; register Solanum tuberosum points78. Keep printed73; separately annotate target78."
-277,Sisimbrium islandicum,Sisimbrium islandicum,63,false,63,LXIII,Hrafna-klucka.,93,108,"Sisymbrium Islandicum. Nasturtium aqvaticum, Cardamine amara. Tetradynamia siliqvosa.",actual printing difference,"Register Sisimbrium islandicum; body printed93/PDF108 Sisymbrium Islandicum. Source i/y difference is clear, not an OCR error. Keep both."
-277,Solanum tuberosum,Solanum tuberosum,78,false,78,LXXVIII,Jard-eple.,111,126,Solanum tuberosum esculentum americanum. Sisarum Peruvianum.,latin phrase match,
-277,Sorbus,Sorbus,135,false,135,CXXXV,Reynir.,171,186,Sorbus acuparia. Icosandria Trigynia.,latin phrase match,
-277,Sphagnum palustre,Sphagnum palustre,6,false,6,VI,Barna-mosi.,13,28,"Sphagnum palustre, molle, ramis deflexis sqvamis capillaceis. Cryptogamia.",latin phrase match,
-277,Spirea filipendula,Spirea filipendula,117,false,117,CXVII,Miad-urt.,152,167,"Spirea ulmaria, Regina prati, Filipendula. Icosandria Pentagynia.",word order / combined synonym,"Body printed152/PDF167 has Spirea ulmaria, Regina prati, Filipendula. Register combines genus Spirea with the later name filipendula. Reference117 correct. No edit."
+277,Siſarum peruvianum,Siſarum peruvianum,73,false,73,LXXIII,Húſs-laukr.,106,121,Sempervivum Tectorum. Sedum majus vulgare. Decandria Pentagynia.,wrong printed reference,"Printed73 reaches Hús-laukr. Explicit Sisarum Peruvianum is under Jard-eple LXXVIII, printed111/PDF126, logical ordinal78; register Solanum tuberosum points78. Keep printed73; separately annotate target78."
+277,Siſimbrium islandicum,Siſimbrium islandicum,63,false,63,LXIII,Hrafna-klucka.,93,108,"Siſymbrium Islandicum. Naſturtium aqvaticum, Cardamine amara. Tetradynamia ſiliqvoſa.",actual printing difference,"Register Sisimbrium islandicum; body printed93/PDF108 Sisymbrium Islandicum. Source i/y difference is clear, not an OCR error. Keep both."
+277,Solanum tuberoſum,Solanum tuberoſum,78,false,78,LXXVIII,Jard-eple.,111,126,Solanum tuberoſum eſculentum americanum. Siſarum Peruvianum.,latin phrase match,
+277,Sorbus,Sorbus,135,false,135,CXXXV,Reynir.,171,186,Sorbus acuparia. Icoſandria Trigynia.,latin phrase match,
+277,Sphagnum paluſtre,Sphagnum paluſtre,6,false,6,VI,Barna-moſi.,13,28,"Sphagnum paluſtre, molle, ramis deflexis ſqvamis capillaceis. Cryptogamia.",latin phrase match,
+277,Spirea filipendula,Spirea filipendula,117,false,117,CXVII,Miad-urt.,152,167,"Spirea ulmaria, Regina prati, Filipendula. Icoſandria Pentagynia.",word order / combined synonym,"Body printed152/PDF167 has Spirea ulmaria, Regina prati, Filipendula. Register combines genus Spirea with the later name filipendula. Reference117 correct. No edit."
 277,Spongia,Spongia,128,false,128,CXXVIII,Niardar-vøttr.,163,178,Spongia officinalis-,latin phrase match,
 277,Statice armeria,Statice armeria,48,false,48,XLVIII,Gelldinga-hnappr.,74,89,"Statice armeria. Cariophyllus marinus. Pentandria, Pentagynia.",latin phrase match,
-277,Suillus,Suillus,134,false,134,CXXXIV,Reydi-kúla.,169,184,"Boletus luteus, Gunneri. Agaricus, pileo convexo, suillus, von Aphelens. Fungus Divi Georgii. Amanita campestris. Cryptogamia.",latin phrase match,
-277,Supercilium veneris,Supercilium veneris,170,false,170,CLXX,Vall-humall.,211,226,"Millefolium, Tonacetum, Achillea. Supercilium Veneris. Syngenesia. Polygamia superflua.",latin phrase match,
+277,Suillus,Suillus,134,false,134,CXXXIV,Reydi-kúla.,169,184,"Boletus luteus, Gunneri. Agaricus, pileo convexo, ſuillus, von Aphelens. Fungus Divi Georgii. Amanita campeſtris. Cryptogamia.",latin phrase match,
+277,Supercilium veneris,Supercilium veneris,170,false,170,CLXX,Vall-humall.,211,226,"Millefolium, Tonacetum, Achillea. Supercilium Veneris. Syngeneſia. Polygamia ſuperflua.",latin phrase match,
 278,Talietrum alpinum,Talietrum alpinum,175,false,175,CLXXV,Velants-urt.,217,232,Valeriana officinalis. Triandria Monogynia.,actual printing difference / body-paragraph synonym,"Body printed217/PDF232 paragraph explicitly says some call this Talistrum alpinum; inventory only captured Valeriana officinalis header. Register Talietrum alpinum has e where prose has long s. Source distinction clear; preserve both, do not replace with modern Thalictrum."
-278,Tanacetum,Tanacetum,170,false,170,CLXX,Vall-humall.,211,226,"Millefolium, Tonacetum, Achillea. Supercilium Veneris. Syngenesia. Polygamia superflua.",actual printing difference,"Register Tanacetum; body printed211/PDF226 Tonacetum with o. Source has o as transcribed, so preserve historical printing difference."
-278,Taraxacum,Taraxacum,36,false,36,XXXVI,Fífill.,58,73,"Dens Leonis Taraxacum, Leontodon. Syngenesia Polygamia æqvalis.",latin phrase match,
+278,Tanacetum,Tanacetum,170,false,170,CLXX,Vall-humall.,211,226,"Millefolium, Tonacetum, Achillea. Supercilium Veneris. Syngeneſia. Polygamia ſuperflua.",actual printing difference,"Register Tanacetum; body printed211/PDF226 Tonacetum with o. Source has o as transcribed, so preserve historical printing difference."
+278,Taraxacum,Taraxacum,36,false,36,XXXVI,Fífill.,58,73,"Dens Leonis Taraxacum, Leontodon. Syngeneſia Polygamia æqvalis.",latin phrase match,
 278,The europæum,The europæum,176,false,176,CLXXVI,Veróníka.,219,234,"Veronica officinalis. Thee Europæum vel norvegicum. Diandria, Monogynia.",actual printing difference / abbreviation,Register The europæum; body printed219/PDF234 Thee Europæum vel norvegicum. Register has single e and abbreviated designation. Source clear; no edit.
-278,Thlaspi,Thlaspi,37,false,37,XXXVII,Fim-fingra-jurt.,61,76,"Comarum palustre, Pentaphyllum sive Qvinqvefolium palustre. Icosandria Polygynia.",wrong printed reference,"Printed37 reaches Fim-fingra-jurt. Thlaspi occurs under Hiart-arbi, printed83/PDF98, logical ordinal57, though source erroneously prints Roman LVIII. Register Bursa pastoris points57. Keep printed37; annotate logical target57 separately."
-278,Thymus,Thymus,14,false,14,XIV,"Blódberg, Blódbiórg, Brádberg.",26,41,"Serpillum, Erpillum, Thymus, Didynamia, Gymnospermia.",latin phrase match,
-278,Tremella Nostoch,Tremella Nostoch,149,false,149,CXXLIX,Skya-fall edr Skya-blóm.,186,201,"Flos coeli. Tremella Nostoc, plicata, undulata. Cryptogamia fungorum.",actual printing difference,"Register Nostoch ends ch; body printed186/PDF201 Nostoc ends c. Same Tremella description, real source difference. Preserve."
-278,Trifolium fibrinum,Trifolium fibrinum,62,false,62,LXII,Hor-blaka.,91,106,"Menianthes trifoliata. Trifolium fibrinum, palustre, sive aqvaticum. Pentandria monogynia.",latin phrase match,
-278,— pratense,Trifolium pratense,151,false,151,CLI,Smári.,189,204,"Trifolium pratense, flore albo. Diadelphia, decandria.",latin phrase match,
-278,Triglochin maritimum,Triglochin maritimum,143,false,143,CXLIII,Saud-laukr.,179,194,"Triglochin maritimum perenne, palustre. Hexandria Trigynia.",latin phrase match,
-278,Ulmaria,Ulmaria,81,false,81,LXXXI,Kerlingar-eyra.,115,130,"Fucus, folio latissimo, crassissimo. Cryptogamia.",wrong printed reference,"Printed81 reaches Kerlingar-eyra/Fucus at printed115/PDF130. Ulmaria is explicit in Spirea ulmaria, Miad-urt CXVII, printed152/PDF167. Register Regina prati and Filipendula both point117. Keep81, annotate target117 separately."
+278,Thlaspi,Thlaspi,37,false,37,XXXVII,Fim-fingra-jurt.,61,76,"Comarum paluſtre, Pentaphyllum ſive Qvinqvefolium paluſtre. Icoſandria Polygynia.",wrong printed reference,"Printed37 reaches Fim-fingra-jurt. Thlaspi occurs under Hiart-arbi, printed83/PDF98, logical ordinal57, though source erroneously prints Roman LVIII. Register Bursa pastoris points57. Keep printed37; annotate logical target57 separately."
+278,Thymus,Thymus,14,false,14,XIV,"Blódberg, Blódbiórg, Brádberg.",26,41,"Serpillum, Erpillum, Thymus, Didynamia, Gymnoſpermia.",latin phrase match,
+278,Tremella Noſtoch,Tremella Noſtoch,149,false,149,CXXLIX,Skya-fall edr Skya-blóm.,186,201,"Flos coeli. Tremella Noſtoc, plicata, undulata. Cryptogamia fungorum.",actual printing difference,"Register Nostoch ends ch; body printed186/PDF201 Nostoc ends c. Same Tremella description, real source difference. Preserve."
+278,Trifolium fibrinum,Trifolium fibrinum,62,false,62,LXII,Hor-blaka.,91,106,"Menianthes trifoliata. Trifolium fibrinum, paluſtre, ſive aqvaticum. Pentandria monogynia.",latin phrase match,
+278,— pratenſe,Trifolium pratense,151,false,151,CLI,Smári.,189,204,"Trifolium pratenſe, flore albo. Diadelphia, decandria.",latin phrase match,
+278,Triglochin maritimum,Triglochin maritimum,143,false,143,CXLIII,Saud-laukr.,179,194,"Triglochin maritimum perenne, paluſtre. Hexandria Trigynia.",latin phrase match,
+278,Ulmaria,Ulmaria,81,false,81,LXXXI,Kerlingar-eyra.,115,130,"Fucus, folio latiſſimo, craſſiſſimo. Cryptogamia.",wrong printed reference,"Printed81 reaches Kerlingar-eyra/Fucus at printed115/PDF130. Ulmaria is explicit in Spirea ulmaria, Miad-urt CXVII, printed152/PDF167. Register Regina prati and Filipendula both point117. Keep81, annotate target117 separately."
 278,Urtica urens,Urtica urens,17,false,17,XVII,Brenni-netla.,30,45,"Urtica urens, Monæcia Tetrandria.",latin phrase match,
 278,— dioica,Urtica dioica,126,false,126,CXVI,Netla. Stóra Netlan.,161,176,Urtica dioica. Monoecia Tetrandria.,latin phrase match,
 278,— mortua,Urtica mortua,127,false,127,CXXVII,Netlan daufa eda blinda.,163,178,"Lamium album, Urtica mortua. Monoecia Tetrandria.",latin phrase match,
-278,Uva inversa,Uva inversa,41,false,41,XLI,Fiógra-laufa smári.,65,80,Paris qvadrifolia. Herba Paris. Uva inversa. Aconitum salutiferum. Octandria Trigynia.,latin phrase match,
-278,Uva ursi,Uva ursi,154,false,154,CXLIV,Sortu Lyng.,191,206,"Uva ursi. Arbutus, caulibus procumbentibus, foliis integerrimis, sempervivens. Decandria Monogynia.",latin phrase match,
-278,Vaccinium uliginosum,Vaccinium uliginosum,1,false,1,I,Adal-bláberia-lyng.,[1],16,"Vaccinium uliginosum, vitis idæ Anophorum, Myrtillus sempervivens. Octandria monogynia.",latin phrase match,
+278,Uva inverſa,Uva inverſa,41,false,41,XLI,Fiógra-laufa ſmári.,65,80,Paris qvadrifolia. Herba Paris. Uva inverſa. Aconitum ſalutiferum. Octandria Trigynia.,latin phrase match,
+278,Uva urſi,Uva urſi,154,false,154,CXLIV,Sortu Lyng.,191,206,"Uva urſi. Arbutus, caulibus procumbentibus, foliis integerrimis, ſempervivens. Decandria Monogynia.",latin phrase match,
+278,Vaccinium uliginoſum,Vaccinium uliginoſum,1,false,1,I,Adal-bláberia-lyng.,[1],16,"Vaccinium uliginoſum, vitis idæ Anophorum, Myrtillus ſempervivens. Octandria monogynia.",latin phrase match,
 278,— nigrum vulgare,Vaccinium nigrum vulgare,10,false,10,X,Bláberia-lyng.,22,37,"Vaccinium Vulgare, Myrtillus, Vaccinium nigrum, Gunnero. Octandria Monogynia.",word order / combined synonym,"Body printed22/PDF37 lists Vaccinium Vulgare, Myrtillus, Vaccinium nigrum; register combines nigrum vulgare under Vaccinium. Reference10 correct. No edit."
 278,— oxycoccos,Vaccinium oxycoccos,123,false,123,CXXIII,Myra-bláber.,159,174,"Vaccinium oxycoccos, Myrtillus repens. Octandria Monogynia.",latin phrase match,
 278,Valeriana officinalis,Valeriana officinalis,175,false,175,CLXXV,Velants-urt.,217,232,Valeriana officinalis. Triandria Monogynia.,latin phrase match,
 278,Veronica vulgaris,Veronica vulgaris,176,false,176,CLXXVI,Veróníka.,219,234,"Veronica officinalis. Thee Europæum vel norvegicum. Diandria, Monogynia.",additional / differing register designation,Register Veronica vulgaris and body Veronica officinalis are genuinely different printed epithets. Reference176 reaches Veróníka. No transcription error; botanical synonymy or misidentification not determined by this lettering audit.
 278,— anagallis aqvatica,Veronica anagallis aqvatica,30,false,30,XXX,Fergin.,48,63,"Veronica, Anagallis aqvatica, caule erecto. Diandria Koenigii, aliis Octandria Trigynia.",latin phrase match,
 279,Veronica beccabunga,Veronica beccabunga,172,false,172,CLXXII,Vats-arbi.,214,229,"Anagallis aqvatica minor, Veronica Beccabunga. Diandria Trigynia.",latin phrase match,
-279,Vicia serpens,Vicia serpens,181,false,181,CLXXXI,Umfedming-gras.,224,239,"Vicia serpens, Cracca. Diadelphia decandria.",latin phrase match,
-279,Viola biflora,Viola biflora,40,false,40,XL,Fióla.,64,79,"Viola biflora, sylvestris, flore luteo. Syngenesia monogamia.",latin phrase match,
-279,— tricolor,Viola tricolor,186,false,186,CLXXXVI,Þrenníngar-gras.,229,244,"Viola tricolor, foliis oblongis incisis. Herba & flos Trinitatis. Synegenesia monogamia.",latin phrase match,
-279,— canina,Viola canina,71,false,71,LXXI,Hunda-fióla.,102,117,Viola canina. Viola martis inodora. Syngenesia Monogamia.,latin phrase match,
-279,"— palustris, acalis","Viola palustris, acalis",124,false,124,CXXIV,Myra-fióla.,160,175,"Viola palustris, acaulis. Syngenesia Monogamia.",actual printing difference,"Register palustris, acalis lacks u; body printed160/PDF175 palustris, acaulis includes u. Both source spellings clear. Keep historical register acalis."
-279,Vitis idæa,Vitis idæa,1,false,1,I,Adal-bláberia-lyng.,[1],16,"Vaccinium uliginosum, vitis idæ Anophorum, Myrtillus sempervivens. Octandria monogynia.",actual printing difference,Register Vitis idæa includes final a; body first page/PDF16 vitis idæ lacks it. Both source spellings clear. Do not silently repair body Latin.
-279,Zostera,Zostera,108,false,108,CVIII,Mar-hálmr.,143,158,"Zostera marina, Alga vitriariorum, Ruppia alga graminea. Gynandria, Polyandria.",latin phrase match,
+279,Vicia ſerpens,Vicia ſerpens,181,false,181,CLXXXI,Umfedming-gras.,224,239,"Vicia ſerpens, Cracca. Diadelphia decandria.",latin phrase match,
+279,Viola biflora,Viola biflora,40,false,40,XL,Fióla.,64,79,"Viola biflora, ſylveſtris, flore luteo. Syngeneſia monogamia.",latin phrase match,
+279,— tricolor,Viola tricolor,186,false,186,CLXXXVI,Þrenníngar-gras.,229,244,"Viola tricolor, foliis oblongis inciſis. Herba & flos Trinitatis. Synegeneſia monogamia.",latin phrase match,
+279,— canina,Viola canina,71,false,71,LXXI,Hunda-fióla.,102,117,Viola canina. Viola martis inodora. Syngeneſia Monogamia.,latin phrase match,
+279,"— paluſtris, acalis","Viola palustris, acalis",124,false,124,CXXIV,Myra-fióla.,160,175,"Viola paluſtris, acaulis. Syngeneſia Monogamia.",actual printing difference,"Register palustris, acalis lacks u; body printed160/PDF175 palustris, acaulis includes u. Both source spellings clear. Keep historical register acalis."
+279,Vitis idæa,Vitis idæa,1,false,1,I,Adal-bláberia-lyng.,[1],16,"Vaccinium uliginoſum, vitis idæ Anophorum, Myrtillus ſempervivens. Octandria monogynia.",actual printing difference,Register Vitis idæa includes final a; body first page/PDF16 vitis idæ lacks it. Both source spellings clear. Do not silently repair body Latin.
+279,Zoſtera,Zoſtera,108,false,108,CVIII,Mar-hálmr.,143,158,"Zoſtera marina, Alga vitriariorum, Ruppia alga graminea. Gynandria, Polyandria.",latin phrase match,

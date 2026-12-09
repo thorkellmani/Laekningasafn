@@ -3,3 +3,6 @@ __pycache__/
 *.py[cod]
 .cache/
 /TASKS.md
+/data/transcription-depot.sqlite3
+/books/*/transcription/complete.md
+/dist/

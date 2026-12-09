@@ -10,10 +10,12 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--root', type=Path, default=ROOT, help='repository root')
     parser.add_argument('--check', action='store_true', help='report stale output without writing')
     args = parser.parse_args()
+    root = args.root.resolve()
     failed = False
-    for manifest in sorted((ROOT / 'books').glob('*/book.json')):
+    for manifest in sorted((root / 'books').glob('*/book.json')):
         metadata = json.loads(manifest.read_text())
         folder = manifest.parent / 'transcription'
         parts = metadata['transcription']['parts']
@@ -30,7 +32,7 @@ def main():
             failed |= not matches
         else:
             output.write_bytes(text)
-            print(f'{manifest.parent.name}: assembled {len(parts)} parts into {output.relative_to(ROOT)}')
+            print(f'{manifest.parent.name}: assembled {len(parts)} parts into {output.relative_to(root)}')
     return int(failed)
 
 

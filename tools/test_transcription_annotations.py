@@ -104,7 +104,7 @@ class ExportAnnotationTests(unittest.TestCase):
                 result = subprocess.run([sys.executable, str(ROOT/'tools'/f'extract_{book}.py')],
                                         check=True, capture_output=True, text=True)
                 database.executescript(result.stdout)
-            ids, = database.execute("SELECT editorial_annotation_ids FROM plant_names WHERE name='Lichen fruticulosus perforatus'").fetchone()
+            ids, = database.execute("SELECT editorial_annotation_ids FROM plant_names WHERE name='Lichen fruticuloſus perforatus'").fetchone()
             self.assertEqual(json.loads(ids), ['G-R001'])
             blocks = [b for row in database.execute('SELECT section_content FROM laekningabok_sections')
                       for b in json.loads(row[0])['blocks'] if b.get('editorial_annotation_ids')]
@@ -120,7 +120,7 @@ class ExportAnnotationTests(unittest.TestCase):
         self.assertEqual(sum(len(r['readings']) for r in annotations),
                          sum(len(r['readings']) for r in registered))
         records = build_indexes.source_records(ROOT)
-        name = next(r for r in records['plant_names'] if r['name'] == 'Lichen fruticulosus perforatus')
+        name = next(r for r in records['plant_names'] if r['name'] == 'Lichen fruticuloſus perforatus')
         self.assertEqual(json.loads(name['editorial_annotation_ids']), ['G-R001'])
         self.assertNotIn('[editorial:', name['name'])
         self.assertNotIn('[editorial:', name['source_text'])

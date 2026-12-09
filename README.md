@@ -1,23 +1,19 @@
-# Transcription Depot
+# Lækningasafn
 
-Historical Icelandic books about plants, remedies and medical understanding, with AI-assisted transcriptions, original scans and indexes linked to source passages.
+A linked collection of medical and botanical knowledge from two historical Icelandic books.
 
 | Book | Author | Edition | Read | Scan |
 | --- | --- | --- | --- | --- |
-| **Grasnytjar** | Björn Halldórsson | 1783 | [Contents](books/grasnytjar/transcription/README.md) · [Complete text](books/grasnytjar/transcription/complete.md) | [Bækur.is](https://baekur.is/bok/5a8eb85a-396f-4a31-90c0-0ba113c2c581) |
-| **Lækningabók fyrir almúga** | Jón Pétursson | 1834 | [Contents](books/laekningabok/transcription/README.md) · [Complete text](books/laekningabok/transcription/complete.md) | [Bækur.is](https://baekur.is/bok/48e797f0-2c3d-412f-ba22-c6a9884fb3cf) |
+| **Grasnytjar** | Björn Halldórsson | 1783 | [Contents](books/grasnytjar/transcription/README.md) · [Complete text](https://github.com/thorkellmani/transcription-depot/releases/latest/download/grasnytjar.md) | [Bækur.is](https://baekur.is/bok/5a8eb85a-396f-4a31-90c0-0ba113c2c581) |
+| **Lækningabók fyrir almúga** | Jón Pétursson | 1834 | [Contents](books/laekningabok/transcription/README.md) · [Complete text](https://github.com/thorkellmani/transcription-depot/releases/latest/download/laekningabok.md) | [Bækur.is](https://baekur.is/bok/48e797f0-2c3d-412f-ba22-c6a9884fb3cf) |
 
 Edition details and review histories: [Grasnytjar](books/grasnytjar/README.md) · [Lækningabók](books/laekningabok/README.md).
 
 ## Data
 
-[**Download the SQLite database**](https://github.com/thorkellmani/transcription-depot/raw/refs/heads/main/data/transcription-depot.sqlite3) containing the transcriptions, metadata and cited indexes. It can be downloaded without the PDFs or Git LFS.
+[**Download the SQLite database**](https://github.com/thorkellmani/transcription-depot/releases/latest/download/transcription-depot.sqlite3) containing the transcriptions, metadata and cited indexes. It is built from the sources for each release and can be downloaded without the PDFs or Git LFS.
 
-The [catalogue](catalogue/README.md) explains the historical terms, associations and selected remedies, with their evidence and interpretation limits.
-
-## Methodology
-
-The [methodology](METHODOLOGY.md) describes transcription choices, uncertainty and review limits. Overall transcription accuracy has not been measured, and independent specialist review of the complete texts has not been established.
+The [catalogue](catalogue/README.md) documents historical terms, associations and selected remedies, with supporting passages and qualifications.
 
 ## Source scans
 

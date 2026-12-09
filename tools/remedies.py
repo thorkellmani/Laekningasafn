@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
-"""Validate the small curated remedy pilot against existing source units."""
+"""Validate curated remedies against existing source units."""
 import json
 import re
 import uuid
@@ -22,7 +22,7 @@ def load_remedies(root):
     root = Path(root).resolve()
     path = root/'catalogue/remedies.json'
     if not path.exists():
-        return []  # Small validator fixtures may have no remedy catalogue.
+        raise ValueError('Missing remedy catalogue: catalogue/remedies.json')
     rows = json.loads(path.read_text())
     if not isinstance(rows, list):
         raise ValueError('Remedies must be a list')
@@ -100,7 +100,7 @@ def load_remedies(root):
             if material['quantity_quote'] is not None:
                 quoted(material['quantity_quote'])
         if row['discourse'] not in {'instruction', 'remedy_claim', 'attributed_recommendation'}:
-            raise ValueError('Unsupported pilot discourse classification: '+rid)
+            raise ValueError('Unsupported remedy discourse classification: '+rid)
         if (row['review_status'] not in {'reviewed—open', 'reviewed—no open findings in scope'}
                 or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', row['review_date'])
                 or not row['reviewer'].strip()

@@ -2,51 +2,51 @@ id,sequence,name,name_text,latin_text,see_target,entry_text,printed_page_number,
 6eee0797-a00b-5660-a80d-d34e91c31182,1,Arfi,"Arfi, hauga, hladarfi",*Alcine media*,,"Arfi, hauga, hladarfi, (*Alcine media*).",239,252
 9ae0ff98-25e3-597a-b693-d39f298e9e81,2,Augnarót,"Augnarót, Baldrían",*Valeriana officinalis*,,"Augnarót, Baldrían, (*Valeriana officinalis*).",239,252
 c990067d-79a2-5a1d-88a8-211b63c09627,3,Baldursbrá,Baldursbrá,"*Anthemis cotula, Hornem. Matricaria inodora. Mohr. Chrysanthem. inodor. annara*",,"Baldursbrá, (*Anthemis cotula, Hornem. Matricaria inodora. Mohr. Chrysanthem. inodor. annara*).",239,252
-bdcbf0e6-088f-5e24-8f49-1172559fa303,4,Blódarfi,"Blódarfi, Fuglarfi",*Polygonum aviculare*,Hrísarfi,"Blódarfi, Fuglarfi, (*Polygonum aviculare*), sjá Hrísarfi.",239,252
+bdcbf0e6-088f-5e24-8f49-1172559fa303,4,Blódarfi,"Blódarfi, Fuglarfi",*Polygonum aviculare*,Hríſarfi,"Blódarfi, Fuglarfi, (*Polygonum aviculare*), ſjá Hríſarfi.",239,252
 f902c366-1365-560a-8c4c-bde3bbe13775,5,Blódberg,"Blódberg, Brúdberg",*Thymus Serpyllum*,,"Blódberg, Brúdberg, (*Thymus Serpyllum*).",239,252
 a6a0d4a6-7ef9-5a71-844c-6796a4ff2abf,6,Blódrót,"Blódrót, Burne, Høfudrót",*Rhodiola rosea*,,"Blódrót, Burne, Høfudrót, (*Rhodiola rosea*).",239,252
 64deb95c-d6a7-5e12-88f3-b31ef4e419da,7,Brenninetla,"Brenninetla, Daufa-netla, Notrugras",*Urtica dioica*,,"Brenninetla, Daufa-netla, Notrugras, (*Urtica dioica* \*)).",239,252
-3693bdfa-150e-59a9-83c6-69ed419b0588,8,Brenni-sóley,Brenni-sóley,*Ranunculus acris*,,"Brenni-sóley, (*Ranunculus acris*).",240,253
-5511b308-3380-5363-9eee-a9ecf2f3df69,9,Burkni,Burkni,,Skarpsætu-rót,"Burkni, sjá Skarpsætu-rót.",240,253
-7cef5d5f-69f1-54ac-96eb-9346ba79cbb2,10,Engjaskóf,Engjaskóf,*Lichen caninus*,,"Engjaskóf, (*Lichen caninus*).",240,253
+3693bdfa-150e-59a9-83c6-69ed419b0588,8,Brenni-ſóley,Brenni-ſóley,*Ranunculus acris*,,"Brenni-ſóley, (*Ranunculus acris*).",240,253
+5511b308-3380-5363-9eee-a9ecf2f3df69,9,Burkni,Burkni,,Skarpſætu-rót,"Burkni, ſjá Skarpſætu-rót.",240,253
+7cef5d5f-69f1-54ac-96eb-9346ba79cbb2,10,Engjaſkóf,Engjaſkóf,*Lichen caninus*,,"Engjaſkóf, (*Lichen caninus*).",240,253
 d9383f30-a476-5c8a-ba3e-2355cd1cd499,11,Einir,Einir,*Juniperus communis*,,"Einir, (*Juniperus communis*).",240,253
 f8c3bcd8-5af3-562d-90f8-dbdf6a3e8cd4,12,Fálkapúngur,"Fálkapúngur, Púngagras, Holurt",*Cucubalus behen*,,"Fálkapúngur, Púngagras, Holurt, (*Cucubalus behen*).",240,253
 64b7b21e-d509-567f-87d3-4b17393f3434,13,Fjallagrøs,Fjallagrøs,*Lichen islandicus*,,"Fjallagrøs, (*Lichen islandicus*).",240,253
 49bf1eb7-bdd1-53ef-afdf-c595a47b4f60,14,Fjørugrøs,Fjørugrøs,*Fucus ciliatus* og *Fucus crispus*,,"Fjørugrøs, (*Fucus ciliatus* og *Fucus crispus*).",240,253
 83c5a31d-d718-53a6-bcbf-cf14f0ee69d3,15,Grájurt,Grájurt,*Gnaphalium alpinum* og *aliginosum*,,"Grájurt, (*Gnaphalium alpinum* og *aliginosum*).",240,253
-0083406e-dcc2-5dd3-9ea2-358867400a53,16,Grædisúra,Grædisúra,*Plantago major*,,"Grædisúra, (*Plantago major*).",240,253
+0083406e-dcc2-5dd3-9ea2-358867400a53,16,Grædiſúra,Grædiſúra,*Plantago major*,,"Grædiſúra, (*Plantago major*).",240,253
 a5d8d4ff-98be-5ce9-8842-5eaf1e7df0ea,17,Gulmadra,Gulmadra,*Galium verum*,,"Gulmadra, (*Galium verum*).",240,253
 be32fa3e-2a3a-5bfb-b10d-c0c3cf7c2de9,18,Hálsbruna-jurt,"Hálsbruna-jurt, Blákolla","*Prunella officinalis, s. vulg.*",,"Hálsbruna-jurt, Blákolla, (*Prunella officinalis, s. vulg.*)",240,253
 b3af9c86-ce41-5a04-8a78-eca9ac56104d,19,Heimilis-njóli,"Heimilis-njóli, Heimulá",*Rumex acutus*,,"Heimilis-njóli, Heimulá, (*Rumex acutus*).",240,253
-5b18895b-8ded-5d83-b944-4608c2a531a8,20,Helluhnodri,Helluhnodri,,Steinpipar,"Helluhnodri, sjá Steinpipar.",240,253
+5b18895b-8ded-5d83-b944-4608c2a531a8,20,Helluhnodri,Helluhnodri,,Steinpipar,"Helluhnodri, ſjá Steinpipar.",240,253
 41a13dfd-e575-5faa-ab17-2c90de41cf21,21,Hófbladka,"Hófbladka, Sóleyar-hófur",*Caltha palustris*,,"Hófbladka, Sóleyar-hófur, (*Caltha palustris*).",240,253
 cba5c0ff-0007-590c-9534-5a683849217e,22,Horbladka,"Horbladka, Þríblada og Mýrarhófur",*Menyanthes trifoliata*,,"Horbladka, Þríblada og Mýrarhófur, (*Menyanthes trifoliata*).",240,253
 73d0e08c-06d3-55f1-8153-404d2451d715,23,Hrafnaklucka,Hrafnaklucka,*Cardamine pratensis*,,"Hrafnaklucka, (*Cardamine pratensis*).",240,253
-2debb2f0-3da4-51ec-bf0b-fddd3c28ed97,24,Hrís,"Hrís, eda Hjartarfi",*Thlapsi bursa pastoris*,,"Hrís, eda Hjartarfi, (*Thlapsi bursa pastoris*).",240,253
-fd1883e9-286f-5927-b0ec-8ae5f6f2d352,25,Hundagras,Hundagras,,Qvikróta-puntur,"Hundagras, sjá Qvikróta-puntur.",240,253
-329c3b08-a591-58ff-84d1-3b545b0c063d,26,Hvønn,"Hvønn, Brjósthvønn, Erkihvønn",*Angelica archangelica*,,"Hvønn, Brjósthvønn, Erkihvønn, (*Angelica archangelica*).",240,253
+2debb2f0-3da4-51ec-bf0b-fddd3c28ed97,24,Hríſ,"Hríſ, eda Hjartarfi",*Thlapsi bursa pastoris*,,"Hríſ, eda Hjartarfi, (*Thlapsi bursa pastoris*).",240,253
+fd1883e9-286f-5927-b0ec-8ae5f6f2d352,25,Hundagras,Hundagras,,Qvikróta-puntur,"Hundagras, ſjá Qvikróta-puntur.",240,253
+329c3b08-a591-58ff-84d1-3b545b0c063d,26,Hvønn,"Hvønn, Brjóſthvønn, Erkihvønn",*Angelica archangelica*,,"Hvønn, Brjóſthvønn, Erkihvønn, (*Angelica archangelica*).",240,253
 ea7349f4-cac7-55ac-8d9c-e8d195fc0838,27,Jakobs-fífill,Jakobs-fífill,*Senecio vulgaris*,,"Jakobs-fífill, (*Senecio vulgaris*).",240,253
-46df83f3-2816-5ec1-a28a-384189ceaf79,28,Jardar-skóf,Jardar-skóf,*Lichen apthosus*,,"Jardar-skóf, (*Lichen apthosus*).",240,253
-59975a58-8deb-5125-8b80-aa84d5a3b73c,29,Kross-urt,Kross-urt,,Jakobs-fífill,"Kross-urt, sjá Jakobs-fífill.",240,253
+46df83f3-2816-5ec1-a28a-384189ceaf79,28,Jardar-ſkóf,Jardar-ſkóf,*Lichen apthosus*,,"Jardar-ſkóf, (*Lichen apthosus*).",240,253
+59975a58-8deb-5125-8b80-aa84d5a3b73c,29,Kroſs-urt,Kroſs-urt,,Jakobs-fífill,"Kroſs-urt, ſjá Jakobs-fífill.",240,253
 8200ff9d-f7e0-5d7b-af4b-4585ba2dd692,30,Kúmen,Kúmen,*Carum carvi*,,"Kúmen, (*Carum carvi*).",240,253
-8f5f815c-4850-5bcf-bdf6-90f7f100578b,31,Laxér-arfi,Laxér-arfi,,Fálkapúngur,"Laxér-arfi, sjá Fálkapúngur.",240,253
+8f5f815c-4850-5bcf-bdf6-90f7f100578b,31,Laxér-arfi,Laxér-arfi,,Fálkapúngur,"Laxér-arfi, ſjá Fálkapúngur.",240,253
 4f66f7ee-1d1f-5406-a2b8-356233fe5e29,32,Laxér-lín,Laxér-lín,*Linum catharcticum*,,"Laxér-lín, (*Linum catharcticum*).",240,253
 f84bb48b-eb0f-5959-8991-8808a466ce47,33,Lifrar-urt,Lifrar-urt,*Parnassia palustris*,,"Lifrar-urt, (*Parnassia palustris*).",240,253
 5313f99e-cb20-5c6d-80c6-6a57ab1e0934,34,Ljónslappi,Ljónslappi,*Alchemilla alpina*,,"Ljónslappi, (*Alchemilla alpina*).",240,253
 a5638ea9-f27c-500f-9c3d-53e9fab2665f,35,Lyfjagras,Lyfjagras,*Pingvicnla vulgaris*,,"Lyfjagras, (*Pingvicnla vulgaris*).",240,253
-d329492a-45a8-54d0-a348-d8b837f51470,36,Maríu-stakkur,Maríu-stakkur,*Alchemilla vulgaris*,,"Maríu-stakkur, (*Alchemilla vulgaris*).",240,253
+d329492a-45a8-54d0-a348-d8b837f51470,36,Maríu-ſtakkur,Maríu-ſtakkur,*Alchemilla vulgaris*,,"Maríu-ſtakkur, (*Alchemilla vulgaris*).",240,253
 cc3ee314-5c50-5be6-b990-67f818cd0021,37,Maríu-vøndur,Maríu-vøndur,*Gentiana campestris*,,"Maríu-vøndur, (*Gentiana campestris*).",240,253
 d7da15b4-0339-5cbd-9172-4cd395236bf4,38,Mjadurt,Mjadurt,*Spiræa ulmaria*,,"Mjadurt, (*Spiræa ulmaria*).",240,253
 01c44180-ff1a-56eb-a517-0015ec842c5e,39,Rjúpnalauf,Rjúpnalauf,*Dryas octopetala*,,"Rjúpnalauf, (*Dryas octopetala*).",240,253
 5e00e7e3-d470-5067-b793-8bac734e440e,40,Skarfakál,Skarfakál,*Cochlearia officinalis*,,"Skarfakál, *Cochlearia officinalis*).",240,253
-8dd3b092-5ca2-5542-a7ce-95b4dac1b7fc,41,Skarpsætu-rót,"Skarpsætu-rót, Burkni",*Polypodium vulgare*,,"Skarpsætu-rót, Burkni (*Polypodium vulgare*).",240,253
+8dd3b092-5ca2-5542-a7ce-95b4dac1b7fc,41,Skarpſætu-rót,"Skarpſætu-rót, Burkni",*Polypodium vulgare*,,"Skarpſætu-rót, Burkni (*Polypodium vulgare*).",240,253
 c32fdf84-c2c3-5b83-bc05-68b67a15a399,42,Smári,"Smári, Smæra",*Trifelium repens*,,"Smári, Smæra, (*Trifelium repens*).",240,253
 e7031a12-64b5-5c14-86e4-aeb579fe6178,43,Sortulýng,Sortulýng,*Arbutus uva ursi*,,"Sortulýng, (*Arbutus uva ursi*).",240,253
 a2680d8e-8a7f-5497-8b80-a36d2cbac260,44,Steinpipar,"Steinpipar, Helluhnodri",*Sedum acre*,,"Steinpipar, Helluhnodri, (*Sedum acre*).",240,253
-496d3c1e-52cc-50ad-b8c3-b76568a1cd70,45,Súra,"Súra, vallar og túnsúra",*Rumex acetosa*,,"Súra, vallar og túnsúra, *Rumex acetosa*).",240,253
+496d3c1e-52cc-50ad-b8c3-b76568a1cd70,45,Súra,"Súra, vallar og túnſúra",*Rumex acetosa*,,"Súra, vallar og túnſúra, *Rumex acetosa*).",240,253
 cad21832-38d4-5fd6-b4af-67b04cab9498,46,Søl,Søl,*Fucus ovinus* og *Saccharinus*,,"Søl, (*Fucus ovinus* og *Saccharinus*).",240,253
 4abf0376-dafe-544f-9166-108345071dab,47,Umfedmíngs-gras,Umfedmíngs-gras,*Vicia cracca*,,"Umfedmíngs-gras, (*Vicia cracca*).",240,253
 e303b1ff-a6fa-5c76-9676-0c844e0fb1b2,48,Vallar-rót,"Vallar-rót, Skarifífill",*Leontodon taraxacum*,,"Vallar-rót, Skarifífill, (*Leontodon taraxacum*).",240,253
 b311565b-9074-523d-a721-e0e4c0aafdb6,49,Vallhumall,"Vallhumall, Millefolia","*Ashillea, millefolium*",,"Vallhumall, Millefolia, (*Ashillea, millefolium*).",240,253
-29e2598c-cbb0-5d4c-a3f0-2b38724a66e8,50,Vegbreid,Vegbreid,,Grædisúra,"Vegbreid, sjá Grædisúra.",240,253
+29e2598c-cbb0-5d4c-a3f0-2b38724a66e8,50,Vegbreid,Vegbreid,,Grædiſúra,"Vegbreid, ſjá Grædiſúra.",240,253
 8ee5566a-4cbe-5548-8064-0466a599b592,51,Vélants-urt,"Vélants-urt, Qverkagras",*Thalictrum alpinum*,,"Vélants-urt, Qverkagras, (*Thalictrum alpinum*).",240,253
