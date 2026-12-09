@@ -9,9 +9,9 @@ An attributed claim retains:
 - Negation, uncertainty, conditions, alternatives and sequence.
 - The distinction between historical wording and modern interpretation.
 
-For example, Grasnytjar's report that Zinche praises a remedy remains Zinche's reported claim. Its warning about a harmful eye application is distinct from the unnamed adviser's recommendation and the patient's subsequent improvement. Neither example establishes efficacy or the prevalence of a practice. [G-H001](../../books/grasnytjar/reference/review-records.md#g-h001--reported-authority-warning-and-semantic-deferral) records the comparisons.
+For example, Grasnytjar's report that Zinche praises a remedy remains Zinche's reported claim. Its warning about a harmful eye application is distinct from the unnamed adviser's recommendation and the patient's subsequent improvement. Neither example establishes efficacy or the prevalence of a practice. [G-H001](../../corpus/books/grasnytjar/reference/review-records.md#g-h001--reported-authority-warning-and-semantic-deferral) records the comparisons.
 
-Lækningabók's preface supplies an attribution key for P. and Th. notes. This supports the edition's ascription of the sampled notes; it does not authenticate every unsigned passage. A note may object to the main text, and its physical position may differ from the passage it answers. [L-H001](../../books/laekningabok/reference/review-records.md#l-h001--voices-explanations-and-semantic-deferral) records examples and the attribution evidence.
+Lækningabók's preface supplies an attribution key for P. and Th. notes. This supports the edition's ascription of the sampled notes; it does not authenticate every unsigned passage. A note may object to the main text, and its physical position may differ from the passage it answers. [L-H001](../../corpus/books/laekningabok/reference/review-records.md#l-h001--voices-explanations-and-semantic-deferral) records examples and the attribution evidence.
 
 A book's age, intended readership or household ingredients alone do not establish folk transmission. Likewise, a proposed historical cause is not an established modern explanation.
 

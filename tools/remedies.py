@@ -27,7 +27,7 @@ def load_remedies(root):
     if not isinstance(rows, list):
         raise ValueError('Remedies must be a list')
     units, books = {}, {}
-    for manifest in (root/'books').glob('*/book.json'):
+    for manifest in (root/'corpus/books').glob('*/book.json'):
         book = manifest.parent.name
         books[book] = json.loads(manifest.read_text())
         for filename in ['plant_entries.json', 'sections.json']:
@@ -47,7 +47,7 @@ def load_remedies(root):
         unit = units.get((book, row['source_unit_id']))
         if book not in books or unit is None:
             raise ValueError('Remedy has an unknown book/source unit: '+rid)
-        folder = root/'books'/book
+        folder = root/'corpus/books'/book
         part = (root/row['source_file']).resolve()
         parts = [(folder/'transcription'/p).resolve()
                  for p in books[book]['transcription']['parts']]

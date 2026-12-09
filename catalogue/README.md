@@ -21,6 +21,6 @@ CSV holds tables; JSON holds records with nested lists and annotations.
 - [Evidence, associations and page labels](docs/evidence.md)
 - [Selected remedies](docs/remedies.md)
 - [Historical claims and attribution](docs/attribution.md)
-- [Editorial annotation format](../books/reference/annotations.md)
+- [Editorial annotation format](../corpus/reference/annotations.md)
 
-These are historical source descriptions; catalogue labels and relationships are editorial interpretations. See the [transcription methodology](../books/METHODOLOGY.md).
+These are historical source descriptions; catalogue labels and relationships are editorial interpretations. See the [transcription methodology](../corpus/METHODOLOGY.md).

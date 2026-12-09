@@ -3,7 +3,7 @@
     "id": "1b66bd87-53ba-5dac-a285-29d11bd34742",
     "book": "grasnytjar",
     "source_unit_id": "f7199ee0-8acf-58cb-91bb-ef6825144597",
-    "source_file": "books/grasnytjar/transcription/plant-entries.md",
+    "source_file": "corpus/books/grasnytjar/transcription/plant-entries.md",
     "pdf_page": 108,
     "printed_page_label": "93",
     "source_excerpt": "líka þat, at meria urtina, og leggia yfir haulin; þanninn er hún brúkud vid allann þrota, til at eyda hønum og dreifa.",
@@ -39,14 +39,14 @@
     "review_date": "2026-12-03",
     "reviewer": "Codex (AI-assisted; no independent human check)",
     "review_status": "reviewed—no open findings in scope",
-    "review_file": "books/grasnytjar/reference/review-records.md",
+    "review_file": "corpus/books/grasnytjar/reference/review-records.md",
     "review_anchor": "g-med001--remedy-pilot-topical-branch"
   },
   {
     "id": "6e82abfa-c647-52fe-a516-b080cc9a6124",
     "book": "laekningabok",
     "source_unit_id": "212cdf2d-5f00-565d-abdb-29b191131367",
-    "source_file": "books/laekningabok/transcription/back-matter/recipes.md",
+    "source_file": "corpus/books/laekningabok/transcription/back-matter/recipes.md",
     "pdf_page": 254,
     "printed_page_label": "241",
     "source_excerpt": "### No. 8.\n\n℞ *Saponis Venetæ* ʒj\n\n*Fellis tauri inspissati* *gr. x*\n\n*pulveris radicis ari* ʒß\n\n*Misce fiat pillulæ pondere.* *gr. j*\n\n*Consperge Pulvere Cinnamomi.*\n\n*S.* Róſenſteens Barnapillur.",
@@ -91,14 +91,14 @@
     "review_date": "2026-12-03",
     "reviewer": "Codex (AI-assisted; no independent human check)",
     "review_status": "reviewed—open",
-    "review_file": "books/laekningabok/reference/review-records.md",
+    "review_file": "corpus/books/laekningabok/reference/review-records.md",
     "review_anchor": "l-med001--remedy-pilot-three-passages"
   },
   {
     "id": "983b2cbb-82c0-51f8-bddc-0594ead6b0a4",
     "book": "laekningabok",
     "source_unit_id": "df392743-c333-5c9e-a8c5-212224c23d9d",
-    "source_file": "books/laekningabok/transcription/chapters/02.md",
+    "source_file": "corpus/books/laekningabok/transcription/chapters/02.md",
     "pdf_page": 75,
     "printed_page_label": "62",
     "source_excerpt": "Tak: hálfmørk **bygg-grjóna**, ſjód þau í 2ur pottum vatns uns þau ſprínga, med 2ur qvintínum **Saltpéturs**, ſía ſvo grjónin frá, en blanda vid ſeydid 6 matſkeidum af gódu Vínediki \\*) og 3ur lódum af **hunángi** \\*\\*); þetta er ágætur kjælandi dryckur.",
@@ -149,14 +149,14 @@
     "review_date": "2026-12-03",
     "reviewer": "Codex (AI-assisted; no independent human check)",
     "review_status": "reviewed—no open findings in scope",
-    "review_file": "books/laekningabok/reference/review-records.md",
+    "review_file": "corpus/books/laekningabok/reference/review-records.md",
     "review_anchor": "l-med001--remedy-pilot-three-passages"
   },
   {
     "id": "185fba20-83e0-5276-85a0-3075cf629ce8",
     "book": "laekningabok",
     "source_unit_id": "5c98d804-960e-5d6c-aa51-0d11ac985d04",
-    "source_file": "books/laekningabok/transcription/chapters/02.md",
+    "source_file": "corpus/books/laekningabok/transcription/chapters/02.md",
     "pdf_page": 73,
     "printed_page_label": "60",
     "source_excerpt": "> \\*\\*) **Blódbergs-ſeydi** eda theevatn af **Blódbergi** (*Thymas Serpillum*), mætti vel brúka fyrir **Einirberja-ſeydi**; þad er bædi blódþynnandi og blódleyſandi, og hjálpar mørgum eingaungu yduglega druckid, jafnframt volgu fótabadi, eda einkum því í Skír. gr. til §. 78, umtalada **Gufubadi**. Th.",
@@ -202,14 +202,14 @@
     "review_date": "2026-12-03",
     "reviewer": "Codex (AI-assisted; no independent human check)",
     "review_status": "reviewed—no open findings in scope",
-    "review_file": "books/laekningabok/reference/review-records.md",
+    "review_file": "corpus/books/laekningabok/reference/review-records.md",
     "review_anchor": "l-med001--remedy-pilot-three-passages"
   },
   {
     "id": "d1cd141b-12e1-54cb-a2e7-f8aab77b88ee",
     "book": "grasnytjar",
     "source_unit_id": "f7199ee0-8acf-58cb-91bb-ef6825144597",
-    "source_file": "books/grasnytjar/transcription/plant-entries.md",
+    "source_file": "corpus/books/grasnytjar/transcription/plant-entries.md",
     "pdf_page": 108,
     "printed_page_label": "93",
     "source_excerpt": "drepr orma i mønnum, og er þá beſt ad ſeyda urtina i míſu, og dreka ſídan;",
@@ -249,14 +249,14 @@
     "review_date": "2026-12-03",
     "reviewer": "Codex (AI-assisted; no independent human check)",
     "review_status": "reviewed—no open findings in scope",
-    "review_file": "books/grasnytjar/reference/review-records.md",
+    "review_file": "corpus/books/grasnytjar/reference/review-records.md",
     "review_anchor": "g-med002--remedy-batch-2-oral-preparation"
   },
   {
     "id": "9b639e78-86f5-5c5d-b824-8480898429db",
     "book": "laekningabok",
     "source_unit_id": "f91568b0-02da-590b-bebd-ec895295af66",
-    "source_file": "books/laekningabok/transcription/back-matter/recipes.md",
+    "source_file": "corpus/books/laekningabok/transcription/back-matter/recipes.md",
     "pdf_page": 254,
     "printed_page_label": "241",
     "source_excerpt": "### No. 4.\n\n℞ *Olei ricini Americani. qvantum sat.*\n\n*S.* Orma-olía (af henni takiſt hálf, 1 eda allt ad 2ur matſkeidum í einu, eptir aldri.)",
@@ -290,7 +290,7 @@
     "review_date": "2026-12-03",
     "reviewer": "Codex (AI-assisted; no independent human check)",
     "review_status": "reviewed—no open findings in scope",
-    "review_file": "books/laekningabok/reference/review-records.md",
+    "review_file": "corpus/books/laekningabok/reference/review-records.md",
     "review_anchor": "l-med002--remedy-batch-2-recipe-4"
   }
 ]

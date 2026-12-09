@@ -23,9 +23,9 @@ def search_text(text):
 
 def load_modern_spellings(root):
     root = Path(root).resolve()
-    table = root/'books/modern-spelling.csv'
+    table = root/'corpus/modern-spelling.csv'
     if not table.is_file():
-        raise ValueError('Missing modern-spelling table: books/modern-spelling.csv')
+        raise ValueError('Missing modern-spelling table: corpus/modern-spelling.csv')
     with table.open(encoding='utf-8', newline='') as stream:
         reader = csv.DictReader(stream)
         if reader.fieldnames != list(FIELDS):
@@ -33,7 +33,7 @@ def load_modern_spellings(root):
         rows = list(reader)
     annotations = load_annotations(root)
     manifests = {}
-    for path in sorted((root/'books').glob('*/book.json')):
+    for path in sorted((root/'corpus/books').glob('*/book.json')):
         metadata = json.loads(path.read_text())
         parts = [(path.parent/'transcription'/part).resolve()
                  for part in metadata['transcription']['parts']]

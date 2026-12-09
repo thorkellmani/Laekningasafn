@@ -23,7 +23,7 @@ class ModernSpellingTests(unittest.TestCase):
         directory = tempfile.TemporaryDirectory()
         self.addCleanup(directory.cleanup)
         self.root = Path(directory.name)
-        book = self.root/'books/example'
+        book = self.root/'corpus/books/example'
         (book/'transcription').mkdir(parents=True)
         (book/'reference').mkdir()
         (book/'book.json').write_text(json.dumps({
@@ -38,10 +38,10 @@ class ModernSpellingTests(unittest.TestCase):
         (book/'reference/review-records.md').write_text('### X-S001 — spellings\n\n### X-R001 — unclear\n')
         self.rows = [{
             'id': 'f191df56-bcee-44d7-97da-e8a211ac9747', 'book_id': 'example',
-            'source_file': 'books/example/transcription/text.md', 'pdf_page': 1,
+            'source_file': 'corpus/books/example/transcription/text.md', 'pdf_page': 1,
             'source_text': self.context, 'span_start': 7, 'span_end': 10,
             'source_form': 'vid', 'modern_form': 'við', 'review_date': '2026-12-06',
-            'reviewer': 'Test fixture', 'review_file': 'books/example/reference/review-records.md',
+            'reviewer': 'Test fixture', 'review_file': 'corpus/books/example/reference/review-records.md',
             'review_anchor': 'x-s001--spellings',
         }]
 
@@ -51,7 +51,7 @@ class ModernSpellingTests(unittest.TestCase):
         self.assembled.write_text(text)
 
     def save(self):
-        with (self.root/'books/modern-spelling.csv').open('w', newline='') as stream:
+        with (self.root/'corpus/modern-spelling.csv').open('w', newline='') as stream:
             writer = csv.DictWriter(stream, fieldnames=FIELDS)
             writer.writeheader()
             writer.writerows(self.rows)
@@ -98,7 +98,7 @@ class ModernSpellingTests(unittest.TestCase):
         self.rejected('source/page backing')
 
     def test_same_text_in_another_part_does_not_prove_the_cited_page(self):
-        book = self.root/'books/example'
+        book = self.root/'corpus/books/example'
         metadata = json.loads((book/'book.json').read_text())
         metadata['transcription']['parts'].append('later.md')
         (book/'book.json').write_text(json.dumps(metadata))
@@ -106,7 +106,7 @@ class ModernSpellingTests(unittest.TestCase):
         later = book/'transcription/later.md'
         later.write_text('\n## PDF page 2\n\n'+self.context+'\n')
         self.assembled.write_text(self.source.read_text()+later.read_text())
-        self.rows[0]['source_file'] = 'books/example/transcription/later.md'
+        self.rows[0]['source_file'] = 'corpus/books/example/transcription/later.md'
         self.rejected('source/page backing')
 
     def test_stale_context_is_rejected(self):
@@ -118,7 +118,7 @@ class ModernSpellingTests(unittest.TestCase):
         self.rejected('source/page backing')
 
     def test_generated_source_is_rejected(self):
-        self.rows[0]['source_file'] = 'books/example/transcription/complete.md'
+        self.rows[0]['source_file'] = 'corpus/books/example/transcription/complete.md'
         self.rejected('editable part')
 
     def test_overlapping_spans_are_rejected(self):
@@ -138,7 +138,7 @@ class ModernSpellingTests(unittest.TestCase):
             'readings': [{'start': 3, 'end': 6, 'text': 'ſár', 'kind': 'supplied'}],
             'review_file': self.rows[0]['review_file'], 'review_anchor': 'x-r001--unclear',
         }]
-        (self.root/'books/example/reference/transcription-annotations.json').write_text(json.dumps(registry))
+        (self.root/'corpus/books/example/reference/transcription-annotations.json').write_text(json.dumps(registry))
         self.rows[0].update(span_start=3, span_end=6, source_form='ſár', modern_form='sár')
         self.save()
         row = load_modern_spellings(self.root)[0]

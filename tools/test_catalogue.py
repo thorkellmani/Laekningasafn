@@ -40,10 +40,10 @@ class PageLocatorTests(unittest.TestCase):
         # Deliberately small fictional text: test locator integrity, not admission.
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            book = root/'books/grasnytjar'
+            book = root/'corpus/books/grasnytjar'
             (book/'transcription').mkdir(parents=True)
             (book/'book.json').write_text(json.dumps({'source': {'pdf_pages': 2}}))
-            source = 'books/grasnytjar/transcription/sample.md'
+            source = 'corpus/books/grasnytjar/transcription/sample.md'
             (root/source).write_text('## PDF page 1 — printed page IV\n\nLost sight.\n\n'
                                      '## PDF page 2\n\nLost sight again.\n')
             folder = root/'catalogue'
@@ -206,7 +206,7 @@ class SourceReviewValidationTests(unittest.TestCase):
 
     def test_preface_evidence_cannot_move_to_another_unsectioned_unit(self):
         row = next(r for r in self.rows if 'Haldór' in r['notes'])
-        units = json.loads((ROOT/'books/laekningabok/indexes/sections.json').read_text())
+        units = json.loads((ROOT/'corpus/books/laekningabok/indexes/sections.json').read_text())
         row['source_unit_id'] = next(u['id'] for u in units
                                      if u['section_number'] is None and u['id'] != row['source_unit_id'])
         self.assertTrue(any('outside its source unit' in e for e in self.errors()))

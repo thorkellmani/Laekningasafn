@@ -18,7 +18,7 @@ def main():
     failed = False
     checked = skipped = 0
     root = args.root.resolve()
-    for book_metadata in sorted((root / 'books').glob('*/book.json')):
+    for book_metadata in sorted((root / 'corpus/books').glob('*/book.json')):
         manifest = book_metadata.parent/'checksums.sha256'
         if not manifest.is_file():
             print(f'MISSING CHECKSUM MANIFEST: {book_metadata.parent.name}')

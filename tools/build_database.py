@@ -296,11 +296,11 @@ def expected_rows(root):
         values = dict(annotation)
         values['readings'] = json.dumps(values['readings'],ensure_ascii=False)
         records['editorial_annotations'].append(tuple(values[c] for c in COLUMNS['editorial_annotations']))
-    for manifest in sorted((root / 'books').glob('*/book.json')):
+    for manifest in sorted((root / 'corpus/books').glob('*/book.json')):
         metadata = json.loads(manifest.read_text())
         book = manifest.parent.name
         source = metadata['source']
-        records['books'].append((book,metadata['title'],metadata['author'],metadata['edition_year'],metadata['language'],source['url'],f'books/{book}/'+source['pdf'],source['sha256'],source['pdf_pages'],json.dumps(metadata,ensure_ascii=False,sort_keys=True)))
+        records['books'].append((book,metadata['title'],metadata['author'],metadata['edition_year'],metadata['language'],source['url'],f'corpus/books/{book}/'+source['pdf'],source['sha256'],source['pdf_pages'],json.dumps(metadata,ensure_ascii=False,sort_keys=True)))
         for position, relative in enumerate(metadata['transcription']['parts'],1):
             path = manifest.parent / 'transcription' / relative
             records['text_parts'].append((book,position,path.relative_to(root).as_posix(),path.read_text()))

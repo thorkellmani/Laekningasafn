@@ -13,7 +13,7 @@
 
 Each record links to the source passage and its review. Materials, quantities, preparation, administration, alternatives, claims and attribution remain literal quotations. Grouping these into fields is editorial interpretation.
 
-Quantities retain their original strings, including `ʒß`, `gr. x`, `hálfmørk` and `qvantum sat.`; no modern unit conversion is supplied. The ß representation follows [Lækningabók's conventions](../../books/laekningabok/METHODOLOGY.md).
+Quantities retain their original strings, including `ʒß`, `gr. x`, `hálfmørk` and `qvantum sat.`; no modern unit conversion is supplied. The ß representation follows [Lækningabók's conventions](../../corpus/books/laekningabok/METHODOLOGY.md).
 
 Empty fields mean unstated or outside the selected scope. Qualitative instructions do not establish numerical doses or daily schedules. Review notes and unresolved interpretations accompany the quotations. These six records establish neither whole-book remedy coverage nor efficacy.
 

@@ -18,7 +18,7 @@ class RemedyTests(unittest.TestCase):
         self.directory = tempfile.TemporaryDirectory()
         self.addCleanup(self.directory.cleanup)
         self.root = Path(self.directory.name)
-        (self.root/'books').symlink_to(ROOT/'books', target_is_directory=True)
+        (self.root/'corpus').symlink_to(ROOT/'corpus', target_is_directory=True)
         (self.root/'catalogue').mkdir()
         self.rows = json.loads((ROOT/'catalogue/remedies.json').read_text())
 

@@ -1,6 +1,6 @@
 # Editorial annotation format
 
-Localized reading records have machine-readable companions: [Grasnytjar](../grasnytjar/reference/transcription-annotations.json) and [Lækningabók](../laekningabok/reference/transcription-annotations.json). Label clauses include `initial “Hey” unclear`, `following “a” unclear`, or `“r” after “f” unclear` (and `supplied`/`illegible` as appropriate), followed by the record ID.
+Localized reading records have machine-readable companions: [Grasnytjar](../books/grasnytjar/reference/transcription-annotations.json) and [Lækningabók](../books/laekningabok/reference/transcription-annotations.json). Label clauses include `initial “Hey” unclear`, `following “a” unclear`, or `“r” after “f” unclear` (and `supplied`/`illegible` as appropriate), followed by the record ID.
 
 Each registry record identifies the source file, PDF page, exact source line without its editorial label, visible label and review-file anchor. Its `readings` list localizes affected text using **zero-based, end-exclusive Unicode character offsets in `source_text`**, including Markdown syntax. These are not UTF-8 byte offsets, rendered-text offsets or scan coordinates. Each span has its candidate `text` and `kind` (`unclear`, `supplied` or `illegible`). A label-free line still contains the candidate/restored reading; removing the editorial label does not make that reading certain.
 

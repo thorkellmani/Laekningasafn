@@ -27,7 +27,7 @@ def validate_associations(root, associations, evidence, page_cache):
     units = {}
     unit_books = {}
     sections = {}
-    for folder in sorted((root / 'books').iterdir()):
+    for folder in sorted((root / 'corpus/books').iterdir()):
         path = folder / 'indexes/ailment_attestations.csv'
         if path.is_file():
             attestations.update({row['id']: row for row in read_csv(path)})
@@ -138,7 +138,7 @@ def validate_source_reviews(root, reviews, evidence, associations):
     """Validate the bounded extraction ledger; missing units imply no review claim."""
     errors = []
     units = {}
-    for book in (root / 'books').iterdir():
+    for book in (root / 'corpus/books').iterdir():
         for name in ['sections.json', 'plant_entries.json']:
             path = book / 'indexes' / name
             if path.is_file():
@@ -226,7 +226,7 @@ def main():
             errors.append(f'Evidence references undefined symptom: {sid}')
         if row['evidence_basis'] not in {'description', 'named_complaint', 'question_prompt'}:
             errors.append(f'Unsupported evidence basis: {eid}')
-        book = root / 'books' / row['book']
+        book = root / 'corpus/books' / row['book']
         if not (book / 'book.json').is_file():
             errors.append(f'Unknown source book: {eid}')
             continue

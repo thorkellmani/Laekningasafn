@@ -74,14 +74,14 @@
     }
   ],
   "editorial": {
-    "methodology": "../METHODOLOGY.md",
+    "methodology": "../../METHODOLOGY.md",
     "declaration": "METHODOLOGY.md",
     "review_records": "reference/review-records.md",
     "reading_annotations": "reference/transcription-annotations.json"
   },
   "licensing": {
     "editorial_contributions": "CC0-1.0",
-    "editorial_license": "../../LICENSE",
+    "editorial_license": "../../../LICENSE",
     "scope": "Transcription and editorial contributions. This does not license third-party source scans."
   }
 }

@@ -8,4 +8,4 @@ Validation rejects stale citations, wrong spans, overlapping replacements and mi
 
 SQLite publishes these records in `modern_spellings`. The separate `page_search_text` view folds only ſ → s and retains the page’s qualification links. Search folding does not modernize spelling.
 
-Current coverage is four occurrences in Grasnytjar’s PDF8 heading and opening clause, reviewed in [G-S001](../grasnytjar/reference/review-records.md#g-s001--long-s-in-the-preface-opening). Unlisted text has no recorded modern form; it is not implicitly modernized.
+Current coverage is four occurrences in Grasnytjar’s PDF8 heading and opening clause, reviewed in [G-S001](../books/grasnytjar/reference/review-records.md#g-s001--long-s-in-the-preface-opening). Unlisted text has no recorded modern form; it is not implicitly modernized.

@@ -15,7 +15,7 @@ def main():
     args = parser.parse_args()
     root = args.root.resolve()
     failed = False
-    for manifest in sorted((root / 'books').glob('*/book.json')):
+    for manifest in sorted((root / 'corpus/books').glob('*/book.json')):
         metadata = json.loads(manifest.read_text())
         folder = manifest.parent / 'transcription'
         parts = metadata['transcription']['parts']

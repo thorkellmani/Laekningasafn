@@ -14,6 +14,6 @@ A register occurrence is located on its register page. `printed_reference` retai
 
 The [Latin cross-reference table](../reference/latin-crossreferences.csv) retains all register rows, including reference errors. Four erroneous source-to-body links are excluded from the associated name index.
 
-Names with `editorial_annotation_ids` retain the qualifications in the [reading registry](../reference/transcription-annotations.json). The [annotation format](../../reference/annotations.md) explains their export treatment.
+Names with `editorial_annotation_ids` retain the qualifications in the [reading registry](../reference/transcription-annotations.json). The [annotation format](../../../reference/annotations.md) explains their export treatment.
 
-An ailment attestation records a name, not a complete symptom profile. Cross-book interpretations and afterword evidence are in the [catalogue](../../../catalogue/README.md); the afterword is outside the plant-entry index.
+An ailment attestation records a name, not a complete symptom profile. Cross-book interpretations and afterword evidence are in the [catalogue](../../../../catalogue/README.md); the afterword is outside the plant-entry index.

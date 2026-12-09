@@ -29,8 +29,8 @@ jobs:
       - name: Prepare complete text downloads
         run: |
           mkdir -p dist
-          cp books/grasnytjar/transcription/complete.md dist/grasnytjar.md
-          cp books/laekningabok/transcription/complete.md dist/laekningabok.md
+          cp corpus/books/grasnytjar/transcription/complete.md dist/grasnytjar.md
+          cp corpus/books/laekningabok/transcription/complete.md dist/laekningabok.md
 
       - name: Attach database and complete texts to release
         env:

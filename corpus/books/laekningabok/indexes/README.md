@@ -14,6 +14,6 @@ Topic headings carry forward until a new topic. This supports navigation; an ail
 
 Plant-register `entry_text` preserves the printed names and Latin wording. `see_target` is an unresolved printed cross-reference, not a modern taxonomic identification. An ailment attestation records a heading or mention, not a complete symptom profile.
 
-Qualified text blocks retain `text`, a label-free `transcribed_text`, and `editorial_annotation_ids` pointing to the [reading registry](../reference/transcription-annotations.json). Removing the visible label does not resolve the reading; see the [annotation format](../../reference/annotations.md).
+Qualified text blocks retain `text`, a label-free `transcribed_text`, and `editorial_annotation_ids` pointing to the [reading registry](../reference/transcription-annotations.json). Removing the visible label does not resolve the reading; see the [annotation format](../../../reference/annotations.md).
 
-Shared symptom evidence, associations and selected remedies are in the [catalogue](../../../catalogue/README.md).
+Shared symptom evidence, associations and selected remedies are in the [catalogue](../../../../catalogue/README.md).

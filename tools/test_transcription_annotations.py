@@ -22,11 +22,11 @@ class AnnotationValidationTests(unittest.TestCase):
         self.directory = tempfile.TemporaryDirectory()
         self.addCleanup(self.directory.cleanup)
         self.root = Path(self.directory.name)
-        self.book = self.root/'books/grasnytjar'
+        self.book = self.root/'corpus/books/grasnytjar'
         (self.book/'reference').mkdir(parents=True)
         (self.book/'transcription').mkdir()
         self.registry = self.book/'reference/transcription-annotations.json'
-        self.rows = json.loads((ROOT/'books/grasnytjar/reference/transcription-annotations.json').read_text())
+        self.rows = json.loads((ROOT/'corpus/books/grasnytjar/reference/transcription-annotations.json').read_text())
         self.source = self.root/self.rows[0]['source_file']
         original = (ROOT/self.rows[0]['source_file']).read_text()
         line = next(line for line in original.splitlines() if self.rows[0]['display_note'] in line)
@@ -78,7 +78,7 @@ class AnnotationValidationTests(unittest.TestCase):
     def test_overlapping_spans_are_rejected(self):
         self.rows[0]['readings'].append(copy.deepcopy(self.rows[0]['readings'][0]))
         self.rows[0]['display_note'] = '[editorial: “r” after “f” unclear; “r” after “f” unclear; G-R001]'
-        old = json.loads((ROOT/'books/grasnytjar/reference/transcription-annotations.json').read_text())[0]['display_note']
+        old = json.loads((ROOT/'corpus/books/grasnytjar/reference/transcription-annotations.json').read_text())[0]['display_note']
         self.source.write_text(self.source.read_text().replace(old, self.rows[0]['display_note']))
         self.assembled.write_text(self.source.read_text())
         self.rejected('Overlapping editorial reading spans')
@@ -108,13 +108,13 @@ class ExportAnnotationTests(unittest.TestCase):
             self.assertEqual(json.loads(ids), ['G-R001'])
             blocks = [b for row in database.execute('SELECT section_content FROM laekningabok_sections')
                       for b in json.loads(row[0])['blocks'] if b.get('editorial_annotation_ids')]
-            registered = json.loads((ROOT/'books/laekningabok/reference/transcription-annotations.json').read_text())
+            registered = json.loads((ROOT/'corpus/books/laekningabok/reference/transcription-annotations.json').read_text())
             self.assertEqual({rid for b in blocks for rid in b['editorial_annotation_ids']},
                              {r['id'] for r in registered})
 
     def test_annotations_survive_indexes_and_database_rows(self):
         annotations = load_annotations(ROOT)
-        registered = [r for path in (ROOT/'books').glob('*/reference/transcription-annotations.json')
+        registered = [r for path in (ROOT/'corpus/books').glob('*/reference/transcription-annotations.json')
                       for r in json.loads(path.read_text())]
         self.assertEqual({r['id'] for r in annotations}, {r['id'] for r in registered})
         self.assertEqual(sum(len(r['readings']) for r in annotations),

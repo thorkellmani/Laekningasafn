@@ -9,4 +9,4 @@ Björn Halldórsson. 305 scan pages, including covers and binding.
 - [Transcription conventions](METHODOLOGY.md)
 - [Character reference](reference/character-glossary.md) · [Review records](reference/review-records.md)
 
-Shared medical terms and associations are in the [catalogue](../../catalogue/README.md).
+Shared medical terms and associations are in the [catalogue](../../../catalogue/README.md).

@@ -1,6 +1,6 @@
 # Grasnytjar transcription conventions
 
-This edition follows the [shared conventions](../METHODOLOGY.md), with these additional representations and source features.
+This edition follows the [shared conventions](../../METHODOLOGY.md), with these additional representations and source features.
 
 | Feature | Treatment |
 | --- | --- |

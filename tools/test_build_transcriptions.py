@@ -16,7 +16,7 @@ class AssemblyTests(unittest.TestCase):
         directory = tempfile.TemporaryDirectory()
         self.addCleanup(directory.cleanup)
         self.root = Path(directory.name)
-        book = self.root/'books/example'
+        book = self.root/'corpus/books/example'
         self.text = book/'transcription'
         self.text.mkdir(parents=True)
         (book/'book.json').write_text(json.dumps({

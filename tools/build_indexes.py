@@ -55,12 +55,12 @@ def source_records(root):
         for row in records[table]:row['section_content']=json.loads(row['section_content'])
     plants={row['id']:row for row in records['plants']}
     register=defaultdict(deque)
-    for row in csv_rows(root/'books/grasnytjar/reference/latin-crossreferences.csv','register'):
+    for row in csv_rows(root/'corpus/books/grasnytjar/reference/latin-crossreferences.csv','register'):
         if row['comparison']=='printed reference error':continue
         register[(int(row['body_entry_order']),row['expanded_name'],row['printed_name'])].append(row)
-    body=root/'books/grasnytjar/transcription/plant-entries.md'
+    body=root/'corpus/books/grasnytjar/transcription/plant-entries.md'
     body_pages=page_texts(body)
-    index=root/'books/grasnytjar/transcription/indexes.md'
+    index=root/'corpus/books/grasnytjar/transcription/indexes.md'
     index_pages=page_texts(index)
     for name in records['plant_names']:
         plant=plants[name['plant_id']]
@@ -93,11 +93,11 @@ def source_records(root):
 def load_published(root):
     records={}
     for table,(book,name) in FILES.items():
-        path=root/'books'/book/'indexes'/name
+        path=root/'corpus/books'/book/'indexes'/name
         records[table]=json.loads(path.read_text()) if name.endswith('.json') else csv_rows(path,table)
     records['ailment_attestations']=[]
     for book in ['grasnytjar','laekningabok']:
-        records['ailment_attestations'].extend(csv_rows(root/'books'/book/'indexes/ailment_attestations.csv','ailment_attestations'))
+        records['ailment_attestations'].extend(csv_rows(root/'corpus/books'/book/'indexes/ailment_attestations.csv','ailment_attestations'))
     return records
 
 
@@ -113,7 +113,7 @@ def validate(root,records):
     for table in ['plants','laekningabok_sections']:
         for row in records[table]:
             book=units[row['id']][0]
-            source=root/'books'/book/'transcription'/('plant-entries.md' if book=='grasnytjar' else 'complete.md')
+            source=root/'corpus/books'/book/'transcription'/('plant-entries.md' if book=='grasnytjar' else 'complete.md')
             if source not in pages:pages[source]=page_texts(source)
             for block in row['section_content']['blocks']:
                 if block['text'] not in pages[source].get(block['pdf_page'],''):
@@ -127,7 +127,7 @@ def validate(root,records):
         reject_editorial(row['name'], 'plant name')
         reject_editorial(row['source_text'], 'printed plant-name label')
         source=(root/row['source_file']).resolve()
-        if not source.is_relative_to((root/'books/grasnytjar/transcription').resolve()):raise ValueError('Invalid name source path')
+        if not source.is_relative_to((root/'corpus/books/grasnytjar/transcription').resolve()):raise ValueError('Invalid name source path')
         if source not in pages:pages[source]=page_texts(source)
         if not row['source_context'] or row['source_context'] not in pages[source].get(row['pdf_page'],''):
             raise ValueError('Plant name missing direct page evidence: '+str(row['id']))
@@ -138,7 +138,7 @@ def validate(root,records):
         expected_ids = [a['id'] for a in matching_annotations(annotations, 'grasnytjar', row['pdf_page'], row['source_context'])]
         if json.loads(row['editorial_annotation_ids']) != expected_ids:
             raise ValueError('Plant name lost editorial annotations: '+str(row['id']))
-    register_source=root/'books/laekningabok/transcription/complete.md'
+    register_source=root/'corpus/books/laekningabok/transcription/complete.md'
     if register_source not in pages:pages[register_source]=page_texts(register_source)
     for row in records['laekningabok_plants']:
         for field in ['name', 'name_text', 'latin_text']:
@@ -158,7 +158,7 @@ def validate(root,records):
         if row['source_unit_id'] not in units:raise ValueError('Unknown source unit for ailment name')
         book,unit=units[row['source_unit_id']]
         if book!=row['book_id']:raise ValueError('Ailment source points at wrong book')
-        expected=f'books/{book}/transcription/'+('plant-entries.md' if book=='grasnytjar' else 'complete.md')
+        expected=f'corpus/books/{book}/transcription/'+('plant-entries.md' if book=='grasnytjar' else 'complete.md')
         if row['source_file']!=expected:raise ValueError('Wrong ailment source file')
         matches=[b for b in unit['section_content']['blocks'] if b['text']==row['source_text'] and b.get('printed_page')==row['printed_page_number'] and b['pdf_page']==row['pdf_page']]
         if not matches or not whole_term(row['historical_name'],row['source_text']):raise ValueError('Historical ailment name lacks exact backing: '+row['id'])
@@ -169,7 +169,7 @@ def validate(root,records):
 
 def write_records(root,records):
     for table,(book,name) in FILES.items():
-        path=root/'books'/book/'indexes'/name;path.parent.mkdir(exist_ok=True)
+        path=root/'corpus/books'/book/'indexes'/name;path.parent.mkdir(exist_ok=True)
         if name.endswith('.json'):path.write_text(json.dumps(records[table],ensure_ascii=False,indent=2)+'\n')
         else:
             with path.open('w',newline='') as stream:

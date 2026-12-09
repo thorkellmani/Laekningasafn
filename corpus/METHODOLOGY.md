@@ -11,7 +11,7 @@ The editorial conventions draw on selected [TEI P5 guidance on documenting edito
 | Feature | Treatment |
 | --- | --- |
 | Wording | Historical spelling, accents, capitalization, punctuation and clear printing errors are retained. |
-| Character representation | Printed ſ and s are retained following occurrence-level scan comparison across both books. Completed s-form review coverage is recorded for [Grasnytjar](grasnytjar/reference/review-records.md#s-form-review-coverage) and [Lækningabók](laekningabok/reference/review-records.md#s-form-review-coverage). Edition-specific treatments of I/J, abbreviation signs, the double-stroke hyphen and apothecary symbols are listed below. |
+| Character representation | Printed ſ and s are retained following occurrence-level scan comparison across both books. Completed s-form review coverage is recorded for [Grasnytjar](books/grasnytjar/reference/review-records.md#s-form-review-coverage) and [Lækningabók](books/laekningabok/reference/review-records.md#s-form-review-coverage). Edition-specific treatments of I/J, abbreviation signs, the double-stroke hyphen and apothecary symbols are listed below. |
 | Hyphenation | Ordinary within-page word divisions are joined; compound hyphens remain. Some words remain split across page markers. |
 | Layout | Paragraphs and headings provide reading structure. Exact spacing and lineation are not reproduced; catchwords, sheet signatures and ornaments are omitted. |
 | Typography | Markdown approximates selected type distinctions. It does not preserve every change of typeface. |
@@ -19,7 +19,7 @@ The editorial conventions draw on selected [TEI P5 guidance on documenting edito
 | Abbreviations and errata | Abbreviations generally remain abbreviated. Printed errata are transcribed separately rather than silently applied. |
 | Editorial additions | Descriptions of blank leaves, binding and layout are distinguished from historical prose. |
 
-Book-specific signs and typography exceptions are documented for [Grasnytjar](grasnytjar/METHODOLOGY.md) and [Lækningabók](laekningabok/METHODOLOGY.md).
+Book-specific signs and typography exceptions are documented for [Grasnytjar](books/grasnytjar/METHODOLOGY.md) and [Lækningabók](books/laekningabok/METHODOLOGY.md).
 
 Modern spellings are separate, occurrence-specific records in [modern-spelling.csv](modern-spelling.csv). The [format and coverage](reference/modern-spelling.md) distinguish modern forms from the transcription and from ſ → s search normalization.
 
@@ -33,7 +33,7 @@ The [annotation format](reference/annotations.md) explains how qualifications ac
 
 ## Scan review and correction procedure
 
-Corrections are based on comparison with the retained scan. The book reference files record locations, evidence, alternatives and unresolved questions: [Grasnytjar](grasnytjar/reference/review-records.md) and [Lækningabók](laekningabok/reference/review-records.md). Earlier reports of complete review are retained as history; their independence has not been established. Automated checks verify assembly, citations and export consistency, not transcription accuracy.
+Corrections are based on comparison with the retained scan. The book reference files record locations, evidence, alternatives and unresolved questions: [Grasnytjar](books/grasnytjar/reference/review-records.md) and [Lækningabók](books/laekningabok/reference/review-records.md). Earlier reports of complete review are retained as history; their independence has not been established. Automated checks verify assembly, citations and export consistency, not transcription accuracy.
 
 ## References
 

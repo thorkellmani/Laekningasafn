@@ -16,7 +16,7 @@ class SourceMetadataTests(unittest.TestCase):
     def verify(self, metadata_hash=None, omit_pdf=False, omit_manifest=False):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            book = root/'books/example'
+            book = root/'corpus/books/example'
             (book/'source').mkdir(parents=True)
             content = b'%PDF - fixture bytes, not a historical source\n'
             digest = hashlib.sha256(content).hexdigest()

@@ -32,7 +32,7 @@ def load_annotations(root):
     """Load per-book registries, failing on stale, missing or unregistered labels."""
     root = Path(root).resolve()
     result, identifiers = [], set()
-    for manifest in sorted((root/'books').glob('*/book.json')):
+    for manifest in sorted((root/'corpus/books').glob('*/book.json')):
         metadata = json.loads(manifest.read_text())
         folder, book = manifest.parent, manifest.parent.name
         parts = {(folder/'transcription'/part).resolve() for part in metadata['transcription']['parts']}

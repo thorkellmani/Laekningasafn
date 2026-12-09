@@ -39,6 +39,6 @@ Section and entry numbers are logical locators; `printed_section_label` and `pri
 
 ## Qualifications and coverage
 
-Unclear or supplied readings retain their [editorial annotations](../../books/reference/annotations.md). Label-free candidate text remains qualified by those records. An empty annotation list does not imply verification.
+Unclear or supplied readings retain their [editorial annotations](../../corpus/reference/annotations.md). Label-free candidate text remains qualified by those records. An empty annotation list does not imply verification.
 
 `source_review.csv` records symptom-extraction decisions for indexed units, including no-addition and deferred cases. This is separate from transcription accuracy and remedy coverage. Validation checks citations and references; it does not establish historical meaning or medical efficacy.

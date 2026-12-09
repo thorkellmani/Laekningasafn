@@ -9,4 +9,4 @@ Jón Pétursson. 261 scan pages, including covers and binding.
 - [Transcription conventions](METHODOLOGY.md)
 - [Character reference](reference/glossary-differences.md) · [Review records](reference/review-records.md)
 
-Shared medical terms and associations are in the [catalogue](../../catalogue/README.md).
+Shared medical terms and associations are in the [catalogue](../../../catalogue/README.md).
