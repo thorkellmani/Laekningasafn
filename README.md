@@ -11,7 +11,7 @@ Edition details and review histories: [Grasnytjar](corpus/books/grasnytjar/READM
 
 ## Data
 
-[**Download the SQLite database**](https://github.com/thorkellmani/transcription-depot/releases/latest/download/transcription-depot.sqlite3) containing the transcriptions, metadata and cited indexes. It is built from the sources for each release and can be downloaded without the PDFs or Git LFS.
+[**Download the SQLite database**](https://github.com/thorkellmani/transcription-depot/releases/latest/download/transcription-depot.sqlite3) with conservative spelling, or download the [modernized spelling edition](https://github.com/thorkellmani/transcription-depot/releases/latest/download/transcription-depot-modernized.sqlite3). Both contain the transcriptions, metadata and cited indexes. Both downloads work without the PDFs or Git LFS.
 
 The [catalogue](catalogue/README.md) documents historical terms, associations and selected remedies, with supporting passages and qualifications.
 

@@ -21,7 +21,7 @@ The editorial conventions draw on selected [TEI P5 guidance on documenting edito
 
 Book-specific signs and typography exceptions are documented for [Grasnytjar](books/grasnytjar/METHODOLOGY.md) and [Lækningabók](books/laekningabok/METHODOLOGY.md).
 
-Modern spelling remains separate from the transcription. The [modern spelling rules](reference/modern-spelling.md) define transformations and exceptions, with occurrence-specific decisions in [modern-spelling.csv](modern-spelling.csv). The [preview tool](../tools/preview_modernization.py) applies approved rules to Icelandic prose, preserves literal quotations, and retains foreign spelling outside the ſ → s rule. Run `python3 tools/preview_modernization.py` after assembling the texts; it writes JSON and CSV reports under `dist/`. The released database does not yet contain a modernized text table.
+Modern spelling remains separate from the transcription. The [modern spelling rules](reference/modern-spelling.md) define transformations and exceptions, with occurrence-specific decisions in [modern-spelling.csv](modern-spelling.csv). The [preview tool](../tools/preview_modernization.py) applies approved rules to Icelandic prose, preserves literal quotations, and retains foreign spelling outside the ſ → s rule. Run `python3 tools/preview_modernization.py` after assembling the texts; it writes JSON and CSV reports under `dist/`. The modernized SQLite edition renders this reading in `pages.content` and `text_parts.content`. Its `modernization_lines` table records changes and qualified readings with line-relative source and output offsets. Both editions retain the literal catalogue evidence and source indexes.
 
 ## Uncertainty
 

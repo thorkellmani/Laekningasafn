@@ -4,5 +4,6 @@ __pycache__/
 .cache/
 /TASKS.md
 /data/transcription-depot.sqlite3
+/data/transcription-depot-modernized.sqlite3
 /corpus/books/*/transcription/complete.md
 /dist/

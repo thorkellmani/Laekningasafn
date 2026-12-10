@@ -12,6 +12,7 @@ import tempfile
 from pathlib import Path
 from contextlib import closing
 import build_indexes
+from preview_modernization import build_preview
 from transcription_annotations import load_annotations
 from source_pages import arabic_number
 from remedies import load_remedies
@@ -289,8 +290,37 @@ def read_csv(path):
         return list(csv.DictReader(stream))
 
 
-def expected_rows(root):
+ALIGNMENT_SCHEMA = """
+CREATE TABLE modernization_lines (
+ source_file TEXT NOT NULL REFERENCES text_parts(source_file),
+ source_line INTEGER NOT NULL,
+ rule_set_version TEXT NOT NULL,
+ changes TEXT NOT NULL,
+ readings TEXT NOT NULL,
+ editorial_annotation_ids TEXT NOT NULL,
+ PRIMARY KEY (source_file, source_line)
+);
+"""
+COLUMNS['modernization_lines'] = ('source_file', 'source_line', 'rule_set_version',
+                                  'changes', 'readings', 'editorial_annotation_ids')
+ORDER['modernization_lines'] = 'source_file, source_line'
+
+
+def expected_rows(root, modernized=False):
     records = {table: [] for table in COLUMNS}
+    by_part = {}
+    if modernized:
+        report = build_preview(root)
+        for line in report['lines']:
+            path = line['source_file']
+            number = line['source_line']
+            by_part.setdefault(path, []).append(line)
+            records['modernization_lines'].append((
+                path, number, report['rule_set_version'],
+                *(json.dumps(line[key], ensure_ascii=False)
+                  for key in ('changes', 'readings', 'editorial_annotation_ids'))))
+    else:
+        del records['modernization_lines']
     annotations = load_annotations(root)
     for annotation in annotations:
         values = dict(annotation)
@@ -301,10 +331,23 @@ def expected_rows(root):
         book = manifest.parent.name
         source = metadata['source']
         records['books'].append((book,metadata['title'],metadata['author'],metadata['edition_year'],metadata['language'],source['url'],f'corpus/books/{book}/'+source['pdf'],source['sha256'],source['pdf_pages'],json.dumps(metadata,ensure_ascii=False,sort_keys=True)))
+        parts = []
         for position, relative in enumerate(metadata['transcription']['parts'],1):
             path = manifest.parent / 'transcription' / relative
-            records['text_parts'].append((book,position,path.relative_to(root).as_posix(),path.read_text()))
-        text = (manifest.parent / 'transcription' / metadata['transcription']['assembled']).read_text()
+            source_file = path.relative_to(root).as_posix()
+            content = path.read_text()
+            if source_file in by_part:
+                lines = content.splitlines(keepends=True)
+                for row in by_part[source_file]:
+                    index = row['source_line'] - 1
+                    source_line = row['source_text']
+                    if lines[index].splitlines() != [source_line]:
+                        raise ValueError(f"Modernization source mismatch: {source_file}:{index+1}")
+                    lines[index] = row['preview_text'] + lines[index][len(source_line):]
+                content = ''.join(lines)
+            records['text_parts'].append((book, position, source_file, content))
+            parts.append(content)
+        text = ''.join(parts)
         headings = list(PAGE.finditer(text))
         seen = set()
         for index, match in enumerate(headings):
@@ -356,7 +399,8 @@ def check_database(path, expected):
             raise ValueError('SQLite integrity check failed')
         if database.execute('PRAGMA foreign_key_check').fetchall():
             raise ValueError('SQLite foreign-key check failed')
-        for table, columns in COLUMNS.items():
+        for table in expected:
+            columns = COLUMNS[table]
             actual = database.execute(f'SELECT {", ".join(columns)} FROM {table} ORDER BY {ORDER[table]}').fetchall()
             indexes = [columns.index(name.strip()) for name in ORDER[table].split(',')]
             ordered = sorted(expected[table],key=lambda row:tuple(row[i] for i in indexes))
@@ -389,18 +433,20 @@ def check_database(path, expected):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root',type=Path,default=ROOT)
+    parser.add_argument('--modernized', action='store_true', help='build the modernized reading edition')
     parser.add_argument('--output',type=Path)
     parser.add_argument('--check',action='store_true',help='verify the published database without rewriting it')
     args = parser.parse_args()
     root = args.root.resolve()
-    output = args.output or root / 'data/transcription-depot.sqlite3'
+    filename = 'transcription-depot-modernized.sqlite3' if args.modernized else 'transcription-depot.sqlite3'
+    output = args.output or root / 'data' / filename
     for tool in ['build_transcriptions.py','validate_catalogue.py','build_indexes.py']:
         command = [sys.executable,str(root / 'tools' / tool)]
         command += ['--root',str(root)]
         if tool=='build_indexes.py' or (tool=='build_transcriptions.py' and args.check):
             command += ['--check']
         subprocess.run(command,check=True)
-    expected = expected_rows(root)
+    expected = expected_rows(root, args.modernized)
     if args.check:
         check_database(output,expected)
         print('Database is current and valid:',output)
@@ -411,7 +457,10 @@ def main():
     try:
         with closing(sqlite3.connect(temporary)) as database:
             database.executescript(SCHEMA+(root/'tools/source_schema.sql').read_text()+ATTESTATION_SCHEMA+ASSOCIATION_SCHEMA+SOURCE_REVIEW_SCHEMA+ANNOTATION_SCHEMA+REMEDY_SCHEMA+MODERN_SPELLING_SCHEMA)
-            for table, columns in COLUMNS.items():
+            if args.modernized:
+                database.executescript(ALIGNMENT_SCHEMA)
+            for table in expected:
+                columns = COLUMNS[table]
                 database.executemany(f'INSERT INTO {table} ({", ".join(columns)}) VALUES ({", ".join("?" for _ in columns)})',expected[table])
             database.commit()
         check_database(temporary,expected)

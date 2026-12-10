@@ -23,8 +23,10 @@ jobs:
       - name: Run tests
         run: python -m unittest discover -s tools -p 'test_*.py'
 
-      - name: Build and validate database
-        run: python tools/build_database.py
+      - name: Build and validate both databases
+        run: |
+          python tools/build_database.py
+          python tools/build_database.py --modernized
 
       - name: Prepare complete text downloads
         run: |
@@ -32,7 +34,7 @@ jobs:
           cp corpus/books/grasnytjar/transcription/complete.md dist/grasnytjar.md
           cp corpus/books/laekningabok/transcription/complete.md dist/laekningabok.md
 
-      - name: Attach database and complete texts to release
+      - name: Attach databases and complete texts to release
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
@@ -40,6 +42,7 @@ jobs:
         run: |
           gh release upload "$RELEASE_TAG" \
             data/transcription-depot.sqlite3 \
+            data/transcription-depot-modernized.sqlite3 \
             dist/grasnytjar.md \
             dist/laekningabok.md \
             --clobber

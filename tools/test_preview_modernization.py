@@ -38,9 +38,9 @@ class RulePreviewTests(unittest.TestCase):
         self.assertEqual(result['preview_text'], 'Wasser qv ck ø dupt')
         self.assertFalse(result['proposals'])
 
-    def test_contextual_words_remain_proposals_in_icelandic(self):
+    def test_approved_contextual_words_apply_in_icelandic(self):
         result = preview_line('dupt opt aptur meria lykſt uppí heﬁr hefir ádr metr sióar', language='is', contextual={k: ('CTX', v) for k, v in {'dupt':'duft','opt':'oft','aptur':'aftur','meria':'merja','lykst':'lýkst','uppí':'upp í'}.items()})
-        self.assertEqual(result['preview_text'], 'duft oft aftur merja lykst upp í heﬁr hefir ádr metr sióar')
+        self.assertEqual(result['preview_text'], 'duft oft aftur merja lýkst upp í heﬁr hefir ádr metr sióar')
         self.assertEqual(len(result['changes']), 6)
         self.assertFalse(result['proposals'])
 
@@ -160,7 +160,7 @@ class CorpusPreviewTests(unittest.TestCase):
         before = {p: hashlib.sha256(p.read_bytes()).hexdigest() for p in [self.first, self.last]}
         report = build_preview(self.root)
         self.assertEqual([r['pdf_page'] for r in report['lines']], [1, 1, 2])
-        self.assertEqual([r['preview_text'] for r in report['lines']], ['sár mocku', 'sár qv', 'ø sár'])
+        self.assertEqual([r['preview_text'] for r in report['lines']], ['sár mokku', 'sár kv', 'ö sár'])
         for path, checksum in before.items():
             self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), checksum)
             self.assertEqual(report['source_sha256'][path.relative_to(self.root).as_posix()], checksum)
@@ -170,7 +170,8 @@ class CorpusPreviewTests(unittest.TestCase):
         with output.with_suffix('.csv').open(newline='') as stream:
             rows = list(csv.DictReader(stream))
         self.assertEqual(len(rows), 3)
-        self.assertIn('needs_language_review', rows[0]['proposals'])
+        self.assertIn('MS-CK', rows[0]['applied'])
+        self.assertEqual(rows[0]['proposals'], '')
 
     def test_approved_contextual_mappings_are_applied_and_csv_backed(self):
         contextual = load_contextual_rules(ROOT)
