@@ -689,3 +689,69 @@ Common metadata for L-M001–L-M003: **2026-12-02; Codex**. All actions are docu
 - **Before → after/evidence:** 53 s → ſ substitutions (PDF256:23, PDF257:30, PDF258:0, PDF259:0, PDF260:0, PDF261:0). PDF256–261 compared with scans: final recipes and attestation, errata, blank leaves, pastedown and back cover. Long s restored occurrence by occurrence, including Lúſaſalve, uppleiſiſt, manuſcriptets, Neſs, Thorſteinſen, Landphyſicus and misſkilníngi. Enlarged PDF257 crops l257-les.png and l257-miss.png confirm short s in les and mixed misſkilníngi. Roman recipe Latin and errata Latin retain short s; errata remain separate from body readings. PDF258–261 have no source s forms to restore. Four semis proxies and localized qualifications retained. No non-s readings or source numbers changed.
 - **Assessment/alternatives:** high confidence in edited forms after same-page glyph comparison; no competing reading retained for these edited positions. Other letters were not freshly collated. Text length and folded text are preserved. See the [shared methodology](../../../METHODOLOGY.md), [book conventions](../METHODOLOGY.md) and [character reference](glossary-differences.md).
 - **Change reference:** editable source parts and matching literal linked quotations, rebuilt outputs. Identifiers, reading qualifications and Unicode annotation offsets are retained. Historical quantities, numbering and the four reviewed semis proxies are unchanged.
+### L-MS001 context-specific modern spelling of *víðar* in the index
+
+- **Date/reviewer:** 2026-12-10, Project maintainer; AI-assisted occurrence search and record preparation.
+- **Scope:** [PDF243](../source/Laekningabok_fyrir.pdf#page=243) and [PDF251](../source/Laekningabok_fyrir.pdf#page=251), `transcription/back-matter/index.md`; the two index endings `og vidar`.
+- **Context and decision:** each phrase follows a list of page references and means “and elsewhere.” Modernize both as `og víðar`. The separate Grasnytjar noun/plant distinctions are recorded in [G-MS001](../../grasnytjar/reference/review-records.md#g-ms001--contextual-modern-forms-for-viðar-víðar-and-viðarmosi).
+- **Before → after/status:** `... og vidar.` → `... og víðar.` at both locations. No source text or page references changed. **Reviewed—no open findings in these two modern-form decisions.**
+- **Change reference:** two occurrence rows in [modern-spelling.csv](../../../modern-spelling.csv).
+
+### L-MS002 — exact-word modernization of *eckért*
+
+- **Date/reviewer:** 2026-12-10, Project maintainer; AI-assisted occurrence search and record preparation.
+- **Scope:** all 60 occurrences of the exact Icelandic word form `eckért` in the editable Lækningabók text.
+- **Context and decision:** the form is used as the negative pronoun/adjective meaning “nothing/no,” including `eckért betra ráð`. Modernize the exact word as `ekkert`; no general accent-removal rule is introduced.
+- **Before → after/status:** `eckért` → `ekkert` in 60 occurrences. **Approved.** The historical transcription remains unchanged.
+- **Change reference:** approved exact-word entry in [contextual-spelling.csv](../../../contextual-spelling.csv); the derived preview is rebuilt from the source text.
+
+### L-MS003 — contextual forms in the three-occurrence spelling review
+
+- **Date/reviewer:** 2026-12-10, Project maintainer; AI-assisted candidate comparison and record preparation.
+- **Scope:** PDF9, 135, 177, 202, 216–217, 246, 253 and 257; occurrences of `Borgarfirdi`, `høndur`, `Mjadurt` and `svørtum` in the editable transcription.
+- **Context and decisions:** `Borgarfirdi` names Borgarfjörður and modernizes to `borgarfirði`. The two body occurrences of `høndur` mean hands and modernize to `hendur`; the printed form quoted in the PDF257 errata table remains literal. `Mjadurt` is the plant *Filipendula ulmaria*, modern *mjaðjurt* ([Náttúrufræðistofnun](https://www.natt.is/is/biota/plantae/tracheophyta/magnoliopsida/rosaceae/mjadjurt-filipendula-ulmaria); [Plöntuheiti](https://plontuheiti.is/4398/mjadjurt)). `svørtum` describes black markings or coloration and modernizes to `svörtum`.
+- **Before → after/status:** `Borgarfirdi` → `Borgarfirði` (1); `høndur` → `hendur` (2 body occurrences); `Mjadurt` → `Mjaðjurt` (3); `svørtum` → `svörtum` (3). The errata quotation remains `høndur`. **Approved.**
+- **Change reference:** exact-word entries in [contextual-spelling.csv](../../../contextual-spelling.csv) and an unchanged occurrence decision for the errata quotation in [modern-spelling.csv](../../../modern-spelling.csv); the source transcription is unchanged.
+
+### L-MS004 — falls and apothecary weight terms
+
+- **Date/reviewer:** 2026-12-10, Project maintainer; AI-assisted contextual and lexical research.
+- **Scope:** [PDF175](../source/Laekningabok_fyrir.pdf#page=175), §230 and [PDF234–235](../source/Laekningabok_fyrir.pdf#page=234), weight instructions; index PDF237 and 243.
+- **Context and decisions:** `biltur` and the doubled variant `billtur` refer to falls, as confirmed by §230 and the index’s `Høgg og biltur … sjá Fall`. Modernize both forms as plural `byltur`, from *bylta* ‘a fall’ ([BÍN/Málið.is](https://malid.is/leit/bylta)). In the apothecary-weight passage, `Drøkmur` is the plural of `drakma`; modern spelling is `drökmur` ([Orðabelgur, apótekarapund](https://ordabelgur.skjalasafn.is/kb/apotekarapund/)).
+- **Before → after/status:** `biltur` → `byltur` (3); `billtur` → `byltur` (2); `Drøkmur` → `Drökmur` (3). **Approved.** Historical transcription and quantities are unchanged.
+- **Change reference:** approved exact-word entries in [contextual-spelling.csv](../../../contextual-spelling.csv); generated modernization preview.
+
+### L-MS005 — approved exact-word candidates from the three-occurrence review
+
+- **Date/reviewer:** 2026-12-10, Project maintainer; AI-assisted candidate comparison and occurrence counting.
+- **Scope:** 150 exact-word candidates with 401 applied occurrences in Lækningabók, selected from the three-occurrence review batch. All unannotated candidates were approved as submitted; commented items were handled separately.
+- **Decision/status:** approved forms are recorded as exact-word mappings in [contextual-spelling.csv](../../../contextual-spelling.csv). They affect only the modernized reading copy; the historical transcription is unchanged.
+
+### L-MS006 — approved exact-word candidates from the follow-up review
+
+- **Date/reviewer:** 2026-12-10, Project maintainer; AI-assisted candidate comparison and occurrence counting.
+- **Scope:** 88 approved exact-word mappings applied 293 times in Lækningabók.
+- **Decision/status:** approved forms are recorded in [contextual-spelling.csv](../../../contextual-spelling.csv). Historical transcription is unchanged.
+- **Change reference:** approved mappings in the follow-up review CSVs under `dist/`.
+
+### L-MS007 — December spelling review
+
+2026-12-10, project maintainer with AI-assisted context comparison. The printed errata pair `børt | burt` confirms the suggested reading in `nema børt`. The modern body reads `nema burt`, and the errata table retains both printed forms. The date reads `20ta Ágúst 1833`. The ordinal `50aſta` takes only long-s normalization.
+
+### L-MS008 — Judgment workbook
+
+2026-12-10, project maintainer with AI-assisted context comparison. The 321-row review supplies exact forms in [contextual-spelling.csv](../../../contextual-spelling.csv). Brandis names the person cited. Skruplar denotes apothecary weights. Literal readings in the errata are protected in [modern-spelling.csv](../../../modern-spelling.csv).
+
+2026-12-10, project maintainer follow-up to L-MS008. On PDF 170, `radir plástranna` reads `raðir plástranna` in the modernized text. On PDF 177, retain `murinn` in `murinn vidlagdur`.
+
+### L-MS009 — Source readings
+
+2026-12-10, project maintainer approval after AI-assisted comparison. On [printed 235 / PDF248](../source/Laekningabok_fyrir.pdf#page=248), the index heading `Reid` modernizes to `Reið`. Sections 79 and 131 both describe riding. On [printed 218 / PDF231](../source/Laekningabok_fyrir.pdf#page=231), §313 prints `vitiſt`, modernized to `vitist`. A middle-voice reading of vita (“is known”) is probable. The printed letters support long-s normalization alone. See [occurrence records](../../../modern-spelling.csv).
+
+### L-MS010 — Final candidate batch
+
+2026-12-10, project maintainer approval with AI-assisted comparison against both transcriptions. The batch includes 1,277 exact Icelandic mappings in [contextual-spelling.csv](../../../contextual-spelling.csv) and 25 decisions to preserve foreign forms. Preserve the Latin tokens in flores tiliæ, Fluor albus and Oleum tartari.
+
+### L-MS011 — Latin phrases
+
+2026-12-10, Codex. In 24 Latin passages, Icelandic spelling rules had changed words in the modernized reading. Preserve the printed Latin apart from long s. Examples include `Spiritus cornu cervi`, `Oxym. Sqvilliticum`, `Oleum tartari per deliqv.`. [Passages and page references](../../../modern-spelling.csv).

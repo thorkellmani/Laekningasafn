@@ -21,7 +21,7 @@ The editorial conventions draw on selected [TEI P5 guidance on documenting edito
 
 Book-specific signs and typography exceptions are documented for [Grasnytjar](books/grasnytjar/METHODOLOGY.md) and [Lækningabók](books/laekningabok/METHODOLOGY.md).
 
-Modern spellings are separate, occurrence-specific records in [modern-spelling.csv](modern-spelling.csv). The [format and coverage](reference/modern-spelling.md) distinguish modern forms from the transcription and from ſ → s search normalization.
+Modern spelling remains separate from the transcription. The [modern spelling rules](reference/modern-spelling.md) define transformations and exceptions, with occurrence-specific decisions in [modern-spelling.csv](modern-spelling.csv). The [preview tool](../tools/preview_modernization.py) applies approved rules to Icelandic prose, preserves literal quotations, and retains foreign spelling outside the ſ → s rule. Run `python3 tools/preview_modernization.py` after assembling the texts; it writes JSON and CSV reports under `dist/`. The released database does not yet contain a modernized text table.
 
 ## Uncertainty
 

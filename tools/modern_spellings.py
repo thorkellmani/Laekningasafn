@@ -77,7 +77,8 @@ def load_modern_spellings(root):
                 or context[start:end] != row['source_form']
                 or not row['source_form'].strip()):
             raise ValueError('Invalid modern-spelling span: '+rid)
-        if not row['modern_form'].strip() or 'ſ' in row['modern_form'] or '[editorial:' in row['modern_form']:
+        if (not row['modern_form'].strip() or '[editorial:' in row['modern_form']
+                or ('ſ' in row['modern_form'] and row['modern_form'] != row['source_form'])):
             raise ValueError('Invalid modern form: '+rid)
         row.update(span_start=start, span_end=end)
         key = (row['book_id'], row['source_file'], page, context)

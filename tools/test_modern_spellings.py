@@ -93,6 +93,12 @@ class ModernSpellingTests(unittest.TestCase):
         self.rows[0]['span_start'] = 6
         self.rejected('Invalid modern-spelling span')
 
+    def test_unchanged_long_s_can_protect_an_occurrence(self):
+        self.rows[0].update(span_start=3, span_end=6, source_form='ſár', modern_form='ſár')
+        self.save()
+        row = load_modern_spellings(self.root)[0]
+        self.assertEqual(row['source_form'], row['modern_form'])
+
     def test_wrong_page_is_rejected(self):
         self.rows[0]['pdf_page'] = 2
         self.rejected('source/page backing')

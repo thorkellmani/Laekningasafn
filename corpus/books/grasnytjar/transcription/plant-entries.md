@@ -2097,7 +2097,7 @@ Hún hefur fimm lauf ſilfur-lit nedan, þar ſem hún hefur leir-jørd; annars 
 
 Urtin þurkud og ſmá ſteytt i dupt, læknar líf ſyki barna, ſe þeim þat dupt inngefid.
 
-Løgr hennar eda vatn af henni brent, er gott at þvo med opin ſár og ſkeidur; ſídan væta dúk i ſama legi og leggia hann utan-yfir, hreinſar bædi og grædir.
+Løgr hennar eda vatn af henni brent, er gott at þvo med opin ſár og fleydur; ſídan væta dúk i ſama legi og leggia hann utan-yfir, hreinſar bædi og grædir.
 
 Sárindi i qverkum med bólgu læknar þeſsi løgr, þegar hann er ſkoladr þar um, edr urtin etin. Secret. Olavius ſegir þat og.
 

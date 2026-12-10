@@ -581,3 +581,68 @@ Adam Lonicerus (Lonitzer), *Naturalis historiae opus novum*, book1, **Sisymbrium
 - **Before → after/evidence:** `húsgángs` → `húſsgángs`, inserting one ſ before the existing first s. A 5200px crop (`gras-010-husgangs.png`, local review cache) shows separate tall and short forms after ú, matching the ſs pair in the [PDF121 heading](../source/Grasnytjar.pdf#page=121) reviewed in G-S024. The final s remains short.
 - **Assessment/alternatives:** high confidence after direct same-edition comparison. A single short s omits the tall stroke; a single ſ omits the adjacent short form. The pair is retained as ſs under the current [character convention](character-glossary.md#long-s-short-s-f-and-double-s); no convention from another book is applied. This resolves the earlier PDF10 question. No fresh collation of other letters is claimed.
 - **Change reference:** source phrase and regenerated reading copy/database. No curated quotation or annotation registry entry cites this passage; no qualification span or identifier changes. This insertion is separate from the s→ſ substitution counts.
+
+### G-MS001 — contextual modern forms for *viðar*, *víðar* and *viðarmosi*
+
+- **Date/reviewer/source:** 2026-12-10, Project maintainer; AI-assisted occurrence search and record preparation. Source readings are the current editable transcriptions; no new glyph collation is claimed.
+- **Scope:** exact occurrences of `vidar` and `Vidar-moſi` identified in both books, plus the spaced plant phrase in Grasnytjar. Grasnytjar PDF149, 169, 187, 237 and index PDF264; Lækningabók index PDF243 and 251.
+- **Evidence and decisions:** Grasnytjar's PDF149 phrase `vidar moſa` and the PDF237 heading `Vidar-moſi` identify the plant name *viðarmosi*. The heading gives *Lichen parietinus, imbricatus* and describes growth on trees; the [Ritmálssafn example for viðarmosi](https://ritmalssafn.arnastofnun.is/daemi/542935) provides a lexical cross-check. The matching index heading on PDF264 receives the same modern form. In `Vidar pløntur` (PDF169) and `vidar kyns` (PDF187), the reading is *viðar*. In the Lækningabók index, `og vidar` follows lists of page references and means “and elsewhere”; both occurrences modernize to *víðar*.
+- **Before → after:** seven occurrence-level forms: `vidar moſa` → `viðarmosa`; `Vidar-moſi` → `Viðarmosi` (PDF237 and PDF264); `Vidar` → `Viðar` (PDF169); `vidar` → `viðar` (PDF187); and `vidar` → `víðar` (Lækningabók PDF243 and PDF251). Historical transcription remains unchanged.
+- **Assessment/status:** decisions are contextual and limited to the cited occurrences. The modernized compound is joined only for this attested plant name; no general compound-joining rule is implied. **Reviewed—no open findings in these seven modern-form decisions.**
+- **Change reference:** seven occurrence rows in [modern-spelling.csv](../../../modern-spelling.csv); the conservative text, source locators and reading qualifications are unchanged.
+
+### G-MS002 — plant-context spelling *pløntur*
+
+- **Date/reviewer:** 2026-12-10, Project maintainer; AI-assisted occurrence search and record preparation.
+- **Scope/evidence:** [PDF169](../source/Grasnytjar.pdf#page=169), `transcription/plant-entries.md`, the single occurrence in `Vidar pløntur geymaz ...`. The surrounding passage is about the named plant and its growth/keeping in winter.
+- **Before → after:** `pløntur` → `plöntur`, applying the reviewed `ø → ö` spelling to this Icelandic occurrence. The source line is unchanged.
+- **Status/change reference:** **Approved.** One occurrence row in [modern-spelling.csv](../../../modern-spelling.csv); this decision does not change foreign-language plant names elsewhere.
+
+### G-MS003 — contextual forms in the three-occurrence spelling review
+
+- **Date/reviewer:** 2026-12-10, Project maintainer; AI-assisted candidate comparison and record preparation.
+- **Scope:** Grasnytjar PDF6, 26, 28, 83, 110, 121, 142 and 180; occurrences of `arid`, `Borgarfirdi`, `midi` and `vøtnum` in the editable transcription.
+- **Context and decisions:** the three `Arid` occurrences give calendar years and modernize to `árið`. `Borgarfirdi` names Borgarfjörður and modernizes to `borgarfirði`. The three `i midi eda víni` contexts refer to mead; modernize the dative as `mjöði`. `vøtnum` refers to lakes and modernizes to `vötnum`.
+- **Before → after/status:** `arid` → `árið` (3); `Borgarfirdi` → `Borgarfirði` (3); `midi` → `mjöði` (3); `vøtnum` → `vötnum` (1). The historical transcription is unchanged. **Approved.**
+- **Change reference:** exact-word entries in [contextual-spelling.csv](../../../contextual-spelling.csv); the derived preview applies them to the reading copy.
+
+### G-MS004 — fífu-seed and joint-pain forms
+
+- **Date/reviewer:** 2026-12-10, Project maintainer; AI-assisted lexical research and occurrence preparation.
+- **Scope:** PDF46, 72, 94, 106 and 122, `transcription/plant-entries.md`; three occurrences of `barid` and three phrases using `lida verk`.
+- **Context and decisions:** `barid` is the seed of fífa, distinct from the cotton-like pappus; Blöndal’s *Íslensk-dönsk orðabók* glosses *bar* as fífa seed ([Eiríkur Rögnvaldsson’s discussion](https://uni.hi.is/eirikur/page/16/?hid=A912CFA59C73A59381B0ABA3C10392CB&wordfence_lh=1)). Modernize the definite form as `barið`. The three `lida verk` phrases occur in lists of joint and limb pains and modernize as the single compound `liðaverk`, with the source inflections retained: `liðaverki`, `liðaverkjum`, `liðaverk` ([Jón Ólafsson úr Grunnavík’s wordlist, liðaverkur](https://www.arnastofnun.is/sites/default/files/2019-04/Or%C3%B0askr%C3%A1%20%C3%BAr%20or%C3%B0ab%C3%B3karhandriti%20J%C3%B3ns%20%C3%93lafssonar%20%C3%BAr%20Grunnav%C3%ADk.pdf#page=86)).
+- **Before → after/status:** `barid` → `barið` (3); `lida verki` → `liðaverki` (1); `lida verkium` → `liðaverkjum` (1); `lida verk` → `liðaverk` (1). **Approved.** Historical transcription is unchanged.
+- **Change reference:** `barid` in [contextual-spelling.csv](../../../contextual-spelling.csv); three exact spans in [modern-spelling.csv](../../../modern-spelling.csv).
+
+### G-MS005 — approved exact-word candidates from the three-occurrence review
+
+- **Date/reviewer:** 2026-12-10, Project maintainer; AI-assisted candidate comparison and occurrence counting.
+- **Scope:** 78 exact-word candidates with 181 applied occurrences in Grasnytjar, selected from the three-occurrence review batch. All unannotated candidates were approved as submitted; commented items were handled separately.
+- **Decision/status:** approved forms are recorded as exact-word mappings in [contextual-spelling.csv](../../../contextual-spelling.csv). They affect only the modernized reading copy; the historical transcription is unchanged.
+
+### G-MS006 — approved exact-word candidates from the follow-up review
+
+- **Date/reviewer:** 2026-12-10, Project maintainer; AI-assisted candidate comparison and occurrence counting.
+- **Scope:** 62 approved exact-word mappings applied 198 times in Grasnytjar. The reviewed batch also included Latin *Viola* and Norwegian/Danish plant-name forms `mour` and `stor`; these retain their source spelling under the foreign-name rule.
+- **Decision/status:** the workbook’s revised `mykia` form is `mýkja`. The other approved forms are recorded in [contextual-spelling.csv](../../../contextual-spelling.csv). Historical transcription is unchanged.
+- **Change reference:** approved mappings and candidate dispositions in the follow-up review CSVs under `dist/`.
+
+### G-MS007 — December spelling review
+
+2026-12-10, project maintainer with AI-assisted context comparison. The names Björn, Daðason and Daði retain capitals. The two Latin titles beginning with Flora retain their spelling. The shared starting letters of `flat brauda` and `Flat ey` require no accent.
+
+### G-MS008 — Judgment workbook
+
+2026-12-10, project maintainer with AI-assisted context comparison. The 321-row review supplies exact forms in [contextual-spelling.csv](../../../contextual-spelling.csv). Latin Fuga and the title Historia retain their spelling.
+
+### G-MS009 — Source readings
+
+2026-12-10, project maintainer approval after AI-assisted scan comparison at revision 42ee34f. In the 1783 edition (scan SHA-256 in book.json), [printed 134 / PDF149](../source/Grasnytjar.pdf#page=149) reads `opin ſár og fleydur`. The initial fl and descending y support correcting the earlier transcription `ſkeidur` to `fleydur` with high confidence. The register has `Fleydr hreinſar og grædir`. The modern reading is `fleiður`. See [occurrence records](../../../modern-spelling.csv).
+
+### G-MS010 — Final candidate batch
+
+2026-12-10, project maintainer approval with AI-assisted comparison against both transcriptions. The batch includes 1,277 exact Icelandic mappings in [contextual-spelling.csv](../../../contextual-spelling.csv) and 25 decisions to preserve foreign forms. The Icelandic label Hófbladka precedes the Latin name Caltha palustris. The [Ýfjar reading](reading-comparisons.md#yfiar--ýfiar-modern-ýfjar) supplies the accent.
+
+### G-MS011 — Latin phrases
+
+2026-12-10, Codex. In 17 Latin passages, Icelandic spelling rules had changed words in the modernized reading. Preserve the printed Latin apart from long s. Examples include `ſqvama æris`, `Anagallis aqvatica`, `Behen album`. [Passages and page references](../../../modern-spelling.csv).
